@@ -1,0 +1,13 @@
+name = "[全周天驾驶舱]Omni Display"
+filename = "omni-display-1.5beta21.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9c444a04524f719fc89584dba9434501927db999"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9219225
+project-id = 1719206

@@ -1,0 +1,22 @@
+{
+    "type":  "create:mechanical_crafting",
+    "category":  "misc",
+    "result":  {
+                   "count":  1,
+                   "id":  "cbc_enhanced_shells:bag_of_grapeshot_mk2"
+               },
+    "accept_mirrored":  false,
+    "key":  {
+                "H":  {
+                          "item":  "cbc_enhanced_shells:bag_of_grapeshot_mk1"
+                      },
+                "C":  {
+                          "tag":  "c:ingots/cast_iron"
+                      }
+            },
+    "pattern":  [
+                    "HHH",
+                    "HCH",
+                    "HHH"
+                ]
+}

@@ -1,0 +1,26 @@
+#What happens to a tree once it has fallen and settled.
+#KEEP: it stays in the world as a physics body (you can walk on it, it floats, it rots).
+#BREAK: 2 seconds after settling it breaks into its logs and whatever its leaves drop.
+#Allowed Values: KEEP, BREAK
+fallenTrees = "KEEP"
+#What the Create mechanical saw cuts when it touches a fallen tree.
+#WHOLE: the whole tree breaks into items at once, like a standing tree.
+#SINGLE: only the block it touches, so you can push a trunk through it like a sawmill.
+#Allowed Values: WHOLE, SINGLE
+sawCut = "SINGLE"
+#What the Create mechanical saw (placed or on a contraption) does to a standing tree.
+#CREATE: like Create, the whole tree breaks into items at once.
+#FELL: the sawn block breaks and the tree above falls as a physics body, like an axe cut.
+#Allowed Values: CREATE, FELL
+sawStanding = "FELL"
+#With sawStanding = FELL: the trunk below the saw cut stays as a stump.
+#Off: the trunk below the cut breaks into items too.
+sawLeavesStump = true
+#With sawStanding = FELL: how hard a saw pushes the tree it fells, toward the side it cuts from.
+#In tenths of the push per unit of mass at the top of the tree: 7 = 0.7. 0 = no push.
+# Default: 7
+# Range: 0 ~ 10
+sawPush = 7
+#Lightning striking a tree knocks the whole tree over as a physics body, with its crown and trunk on fire
+#(fire only with the doFireTick game rule). A lightning rod nearby protects the tree.
+lightningFellsTrees = true

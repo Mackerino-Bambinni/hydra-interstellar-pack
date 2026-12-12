@@ -1,0 +1,8 @@
+{
+  "name": "hydra_skaven.block.skaven_bench.name",
+  "display": "hydra_skaven:skaven_bench",
+  "data": "hydra_skaven:skaven_bench",
+  "tooltip": "hydra_skaven.block.skaven_bench.desc",
+  "id": "tacz:workbench_b",
+  "sort": 50
+}

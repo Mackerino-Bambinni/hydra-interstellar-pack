@@ -1,0 +1,1554 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "nomadic_magi"
+	group: "5A4775CCD6D26C80"
+	icon: {
+		id: "aeronautics:levitite"
+	}
+	id: "04972143884638D5"
+	images: [ ]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3BDFBFDD3D54CCAC"
+			rewards: [
+				{
+					count: 4
+					id: "1B2D94E6C4866CF2"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					type: "item"
+				}
+				{
+					id: "359E192938D7FA16"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "gear"
+			size: 2.5d
+			tasks: [{
+				id: "3872B18054E96059"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3BDFBFDD3D54CCAC"]
+			id: "0CD4926B2BE35A5A"
+			rewards: [
+				{
+					count: 4
+					id: "6B0E175E70014B70"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					type: "item"
+				}
+				{
+					id: "1774BC193023A642"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [{
+				id: "747B170F93BC4FC3"
+				item: { count: 1, id: "simulated:physics_assembler" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["0CD4926B2BE35A5A"]
+			id: "43B641A5BF936838"
+			rewards: [{
+				count: 4
+				id: "45BC85426DEF1A78"
+				item: {
+					count: 1
+					id: "ars_nouveau:source_gem"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 16L
+					id: "671E501ADED75573"
+					item: { count: 1, id: "aeronautics:white_envelope" }
+					type: "item"
+				}
+				{
+					id: "302B90C3F6A343C6"
+					item: { count: 1, id: "aeronautics:adjustable_burner" }
+					type: "item"
+				}
+			]
+			x: 5.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["0CD4926B2BE35A5A"]
+			id: "57CF3CD3AD3732C8"
+			rewards: [{
+				count: 4
+				id: "0AE1110C36119AA6"
+				item: {
+					count: 1
+					id: "ars_nouveau:source_gem"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "1FB4ADE41014E59C"
+					item: { count: 1, id: "aeronautics:propeller_bearing" }
+					type: "item"
+				}
+				{
+					id: "0C41A94FB22A7D69"
+					item: { count: 1, id: "aeronautics:andesite_propeller" }
+					type: "item"
+				}
+			]
+			x: 5.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["57CF3CD3AD3732C8"]
+			id: "2133C028D0ECCC28"
+			rewards: [
+				{
+					count: 6
+					id: "73642A52F72414C5"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					type: "item"
+				}
+				{
+					id: "2B14A6BDD0994A46"
+					item: {
+						count: 1
+						id: "ars_nouveau:air_essence"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "347634176578C03F"
+				item: { count: 1, id: "aeronautics:smart_propeller" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["0CD4926B2BE35A5A"]
+			id: "766CB0F9B98F4774"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "1BDEB39E29999ACF"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					type: "item"
+				}
+				{
+					id: "189897DC6A2C5DD4"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [{
+				id: "102F78BACC665745"
+				item: { count: 1, id: "aeronautics:aviators_goggles" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -4.25d
+		}
+		{
+			dependencies: ["0CD4926B2BE35A5A"]
+			id: "05EDF707A586DA8E"
+			rewards: [
+				{
+					count: 6
+					id: "61C0394C3CFD763A"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					type: "item"
+				}
+				{
+					id: "723A44CCBB97C056"
+					item: {
+						count: 1
+						id: "ars_nouveau:air_essence"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					dimension: "minecraft:the_end"
+					id: "15814EC126556786"
+					type: "dimension"
+				}
+				{
+					count: 64L
+					id: "412DAE359627F2E7"
+					item: { count: 1, id: "minecraft:end_stone" }
+					type: "item"
+				}
+			]
+			x: 5.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["05EDF707A586DA8E"]
+			id: "4215D97CFB0A480E"
+			rewards: [
+				{
+					count: 4
+					id: "551A1C8DF5C0462D"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					type: "item"
+				}
+				{
+					id: "567C051035B47896"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				count: 16L
+				id: "5324FF6D3D451D72"
+				item: { count: 1, id: "aeronautics:end_stone_powder" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"4215D97CFB0A480E"
+				"4F73DC2B44970A99"
+			]
+			id: "47524B5E71A92C94"
+			rewards: [
+				{
+					id: "0B63D66E46D2D88B"
+					item: {
+						count: 1
+						id: "ars_nouveau:air_essence"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6A27AD82D862EC37"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					type: "item"
+				}
+				{
+					id: "434476DDF5F24F49"
+					type: "xp"
+					xp: 150
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				id: "61C64FDFDFA35AE1"
+				item: { count: 1, id: "aeronautics:levitite_blend_bucket" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: -1.25d
+		}
+		{
+			dependencies: ["47524B5E71A92C94"]
+			id: "5034E4A3173E93D9"
+			rewards: [
+				{
+					count: 8
+					id: "7F9CB06F54476B60"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "375A12F43DC85025"
+					item: {
+						count: 1
+						id: "ars_nouveau:air_essence"
+					}
+					type: "item"
+				}
+				{
+					id: "32235D4CD8D8E366"
+					item: {
+						count: 1
+						id: "ars_nouveau:manipulation_essence"
+					}
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				count: 16L
+				id: "090ADB1333D7631E"
+				item: { count: 1, id: "aeronautics:levitite" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5034E4A3173E93D9"]
+			id: "2AE39F28B4D22D31"
+			optional: true
+			rewards: [
+				{
+					count: 6
+					id: "572BE9EC1A465D1E"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					type: "item"
+				}
+				{
+					id: "0392A9DF65C5D215"
+					item: {
+						count: 1
+						id: "ars_nouveau:air_essence"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1959CFCF1F97A518"
+				item: { count: 1, id: "aeronautics:pearlescent_levitite" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: -1.75d
+		}
+		{
+			dependencies: [
+				"5034E4A3173E93D9"
+				"2133C028D0ECCC28"
+			]
+			id: "0723F990C53BE5ED"
+			rewards: [
+				{
+					count: 8
+					id: "6EF2B18377102DAB"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "214C0D766B9AA905"
+					item: {
+						count: 1
+						id: "ars_nouveau:air_essence"
+					}
+					type: "item"
+				}
+				{
+					id: "1DAEB92CE573A414"
+					item: {
+						count: 1
+						id: "ars_nouveau:manipulation_essence"
+					}
+					type: "item"
+				}
+				{
+					id: "695190FCA09D530F"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [{
+				id: "5838C23C58AE0B61"
+				item: { count: 1, id: "aeronautics:gyroscopic_propeller_bearing" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: -3.25d
+		}
+		{
+			dependencies: ["4F73DC2B44970A99"]
+			id: "211D4FC38AB1315E"
+			rewards: [
+				{
+					id: "254C7BDC8F697473"
+					item: {
+						count: 1
+						id: "ars_nouveau:air_essence"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6C65E7385284965F"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				count: 16L
+				id: "1FCA6C72284D15B9"
+				item: { count: 1, id: "create_gravitite_adventures:ender_zinc" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"47524B5E71A92C94"
+				"211D4FC38AB1315E"
+			]
+			id: "05ED00AF2A6A8ECC"
+			rewards: [
+				{
+					count: 2
+					id: "51121B340BE41F79"
+					item: {
+						count: 1
+						id: "ars_nouveau:air_essence"
+					}
+					type: "item"
+				}
+				{
+					id: "34ADAE5DC0EA223E"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem_block"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1341C6B29A9FEA08"
+				item: { count: 1, id: "create_gravitite_adventures:levitite_sphere" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["05ED00AF2A6A8ECC"]
+			id: "56022A4B56C0F777"
+			rewards: [
+				{
+					id: "3A580D17BC4DF13F"
+					item: {
+						count: 1
+						id: "ars_nouveau:air_essence"
+					}
+					type: "item"
+				}
+				{
+					id: "4598E0254B672573"
+					item: {
+						count: 1
+						id: "ars_nouveau:manipulation_essence"
+					}
+					type: "item"
+				}
+				{
+					id: "183E8776CD935529"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "diamond"
+			size: 1.75d
+			tasks: [{
+				id: "3BF9EFEA96CD8196"
+				item: { count: 1, id: "create_gravitite_adventures:levitite_core" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["56022A4B56C0F777"]
+			id: "174F3A36B64DB76B"
+			rewards: [
+				{
+					id: "41F53F093CD367BB"
+					item: {
+						count: 1
+						id: "ars_nouveau:water_essence"
+					}
+					type: "item"
+				}
+				{
+					id: "3E44C9EB839AA128"
+					item: {
+						count: 1
+						id: "ars_nouveau:fire_essence"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3A9D0D97EC866D65"
+				item: { count: 1, id: "create_gravitite_adventures:levitite_gyroscope" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: -0.75d
+		}
+		{
+			dependencies: ["211D4FC38AB1315E"]
+			id: "192194ABF53CE924"
+			rewards: [
+				{
+					count: 2
+					id: "424E157FDAD03406"
+					item: {
+						count: 1
+						id: "ars_nouveau:fire_essence"
+					}
+					type: "item"
+				}
+				{
+					id: "6D33E12858D62E20"
+					item: {
+						count: 1
+						id: "ars_nouveau:air_essence"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5A9EC8F822B6A7A2"
+				item: { count: 1, id: "create_gravitite_adventures:steam_thruster" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["56022A4B56C0F777"]
+			id: "36404F884E8B980F"
+			rewards: [
+				{
+					id: "561C8C3321F8A413"
+					item: {
+						count: 1
+						id: "ars_nouveau:manipulation_essence"
+					}
+					type: "item"
+				}
+				{
+					id: "644E761FB4D6AF71"
+					item: {
+						count: 1
+						id: "ars_nouveau:air_essence"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3F7371B37AF4EF6D"
+				item: { count: 1, id: "create_gravitite_adventures:ender_thruster" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["192194ABF53CE924"]
+			id: "3A85A0475367EE1A"
+			rewards: [
+				{
+					id: "4F453DD11A0213D9"
+					item: {
+						count: 1
+						id: "ars_nouveau:manipulation_essence"
+					}
+					type: "item"
+				}
+				{
+					id: "2C7FC357D26D0585"
+					item: {
+						count: 1
+						id: "ars_nouveau:air_essence"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0063A31A7197B5E0"
+				item: { count: 1, id: "create_gravitite_adventures:blaze_thruster" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"56022A4B56C0F777"
+				"174F3A36B64DB76B"
+			]
+			id: "73E0FDA60C12035F"
+			rewards: [
+				{
+					id: "0063825C4DCEB9BC"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem_block"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "117BC31A0D76AA4E"
+					item: {
+						count: 1
+						id: "ars_nouveau:air_essence"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "4CFAD00D6376AA93"
+				item: { count: 1, id: "create_gravitite_adventures:flight_controller" }
+				type: "item"
+			}]
+			x: 20.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["3BDFBFDD3D54CCAC"]
+			id: "3CD7A8EDB3A482E2"
+			rewards: [{
+				count: 4
+				id: "4F156C9E33852C86"
+				item: {
+					count: 1
+					id: "ars_nouveau:source_gem"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 64L
+				id: "4D2C68EE65FDCD32"
+				item: { count: 1, id: "create:track" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["3CD7A8EDB3A482E2"]
+			id: "24F95C3B203B0E2C"
+			rewards: [
+				{
+					count: 4
+					id: "1E1E599E877ED8C2"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					type: "item"
+				}
+				{
+					id: "54163C5DB820B382"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "0A8FC7814B2AD59C"
+					item: { count: 1, id: "create:track_station" }
+					type: "item"
+				}
+				{
+					id: "58B8243D9C01FE61"
+					item: { count: 1, id: "create:controls" }
+					type: "item"
+				}
+			]
+			x: 5.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["24F95C3B203B0E2C"]
+			id: "617A5EE9C2C9E451"
+			rewards: [
+				{
+					count: 6
+					id: "7016CD1CDF1EB09A"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					type: "item"
+				}
+				{
+					id: "5046ACBBEFD69BC4"
+					item: {
+						count: 1
+						id: "ars_nouveau:air_essence"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "72969DE256935958"
+				item: { count: 1, id: "create:schedule" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["24F95C3B203B0E2C"]
+			id: "2FE6B3E67FBD6CAE"
+			rewards: [{
+				count: 4
+				id: "075B8ED52C2DD916"
+				item: {
+					count: 1
+					id: "ars_nouveau:source_gem"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 4L
+					id: "4156A882CC3F8D32"
+					item: { count: 1, id: "create:track_signal" }
+					type: "item"
+				}
+				{
+					id: "2FF18870C69642F0"
+					item: { count: 1, id: "create:track_observer" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["617A5EE9C2C9E451"]
+			id: "586161C6CB9082CC"
+			rewards: [
+				{
+					count: 8
+					id: "2036A150E90709F4"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4D6F914ECFAF3259"
+					item: {
+						count: 1
+						id: "ars_nouveau:air_essence"
+					}
+					type: "item"
+				}
+				{
+					id: "374624D1242ABE54"
+					item: {
+						count: 1
+						id: "ars_nouveau:manipulation_essence"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "04AED5908802BEF1"
+					item: { count: 1, id: "create:portable_storage_interface" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "10075AA0A1BA32FB"
+					item: { count: 1, id: "create:item_vault" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["2FE6B3E67FBD6CAE"]
+			id: "363C187FFB21B126"
+			optional: true
+			rewards: [
+				{
+					count: 6
+					id: "53F00688A754C5BE"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					type: "item"
+				}
+				{
+					id: "1D8C5D6BDD024403"
+					item: {
+						count: 1
+						id: "ars_nouveau:air_essence"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2B87AE9668DB9C96"
+					item: { count: 1, id: "loconautics:boiler_bogey" }
+					type: "item"
+				}
+				{
+					id: "57841A7E119097D9"
+					item: { count: 1, id: "loconautics:locomotive_valve" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["24F95C3B203B0E2C"]
+			id: "276A10A37D307508"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "7B7B935639A3BF64"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					type: "item"
+				}
+				{
+					id: "0EFA09D78B50ABA6"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [{
+				id: "276E46DC2A180E3A"
+				item: { count: 1, id: "railways:white_conductor_cap" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["3BDFBFDD3D54CCAC"]
+			id: "5B067C8ADC5EC75F"
+			rewards: [{
+				count: 4
+				id: "1734631474AEA1C3"
+				item: {
+					count: 1
+					id: "ars_nouveau:source_gem"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "52B11166BD8DEBE9"
+				item: { count: 1, id: "ars_nouveau:novice_spell_book" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5B067C8ADC5EC75F"]
+			id: "4F73DC2B44970A99"
+			rewards: [
+				{
+					count: 2
+					id: "2B32F094EEB556BB"
+					item: {
+						count: 1
+						id: "ars_nouveau:air_essence"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "0D520C4B3D58C154"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "76A8241B8FFEF08F"
+					item: { count: 1, id: "ars_nouveau:imbuement_chamber" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "443EA3B65698F185"
+					item: { count: 1, id: "ars_nouveau:air_essence" }
+					type: "item"
+				}
+			]
+			x: 5.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5B067C8ADC5EC75F"]
+			id: "1E9E1CFEFF3D26CB"
+			rewards: [
+				{
+					count: 6
+					id: "0A8C756CC3E6C083"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					type: "item"
+				}
+				{
+					id: "45B236C79933D495"
+					item: {
+						count: 1
+						id: "ars_nouveau:air_essence"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1A05AF762F7A305D"
+				item: { count: 1, id: "ars_nouveau:stable_warp_scroll" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["1E9E1CFEFF3D26CB"]
+			id: "776AA3F61FA2A492"
+			rewards: [
+				{
+					count: 8
+					id: "7837890B110437DE"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "55B885AAAD824A8F"
+					item: {
+						count: 1
+						id: "ars_nouveau:air_essence"
+					}
+					type: "item"
+				}
+				{
+					id: "7964596ABAB7534C"
+					item: {
+						count: 1
+						id: "ars_nouveau:manipulation_essence"
+					}
+					type: "item"
+				}
+				{
+					id: "1FB19F81565DD232"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				advancement: "ars_nouveau:create_portal"
+				criterion: ""
+				id: "6F73D2C6EA5E617F"
+				type: "advancement"
+			}]
+			x: 8.0d
+			y: 2.75d
+		}
+		{
+			dependencies: ["5B067C8ADC5EC75F"]
+			id: "519C12AB9E2AE560"
+			rewards: [{
+				count: 4
+				id: "50C7A8115101CD23"
+				item: {
+					count: 1
+					id: "ars_nouveau:source_gem"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "673DF0A49D228FE0"
+				item: { count: 1, id: "ars_additions:ritual_locate_structure" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["5B067C8ADC5EC75F"]
+			id: "20B2D5E5654AEA13"
+			optional: true
+			rewards: [{
+				count: 4
+				id: "18E5B7150BD3C78B"
+				item: {
+					count: 1
+					id: "ars_nouveau:source_gem"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "55639065CFA6F31C"
+					item: { count: 1, id: "explorerscompass:explorerscompass" }
+					type: "item"
+				}
+				{
+					id: "420B9419345AB886"
+					item: { count: 1, id: "naturescompass:naturescompass" }
+					type: "item"
+				}
+			]
+			x: 5.5d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"519C12AB9E2AE560"
+				"20B2D5E5654AEA13"
+			]
+			dependency_requirement: "one_completed"
+			id: "5D5EA5430F949B00"
+			rewards: [
+				{
+					count: 6
+					id: "65D12BD765E9837C"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					type: "item"
+				}
+				{
+					id: "59ED509DD9A6078C"
+					item: {
+						count: 1
+						id: "ars_nouveau:air_essence"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				advancement: "ars_additions:find_ruined_portal"
+				criterion: ""
+				id: "61F7B55D1AC8A530"
+				type: "advancement"
+			}]
+			x: 8.0d
+			y: 4.75d
+		}
+		{
+			dependencies: ["5D5EA5430F949B00"]
+			id: "756DC4A31A84382D"
+			rewards: [
+				{
+					count: 6
+					id: "59EA399A6786DCD3"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					type: "item"
+				}
+				{
+					id: "2706F87CFF287304"
+					item: {
+						count: 1
+						id: "ars_nouveau:air_essence"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "332E20D7DAE7B9A7"
+				item: { count: 1, id: "ars_additions:exploration_warp_scroll" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 4.25d
+		}
+		{
+			dependencies: ["756DC4A31A84382D"]
+			id: "325FC5B1511A4A0C"
+			rewards: [
+				{
+					count: 8
+					id: "155488DAA1D703D2"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "70AAD21FA1D07B27"
+					item: {
+						count: 1
+						id: "ars_nouveau:air_essence"
+					}
+					type: "item"
+				}
+				{
+					id: "2D1E9FBC753C57DB"
+					item: {
+						count: 1
+						id: "ars_nouveau:manipulation_essence"
+					}
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				advancement: "ars_additions:create_ruined_portal"
+				criterion: ""
+				id: "135BB5D27BAB21E6"
+				type: "advancement"
+			}]
+			x: 13.0d
+			y: 4.25d
+		}
+		{
+			dependencies: ["5D5EA5430F949B00"]
+			id: "47BA39145B32E9A2"
+			rewards: [
+				{
+					count: 8
+					id: "362B550B687221EA"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1FA4394DE5C61073"
+					item: {
+						count: 1
+						id: "ars_nouveau:air_essence"
+					}
+					type: "item"
+				}
+				{
+					id: "3158BF46E08315F1"
+					item: {
+						count: 1
+						id: "ars_nouveau:manipulation_essence"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "476B61513C1E6C0C"
+				structure: "ars_additions:nexus_tower"
+				type: "structure"
+			}]
+			x: 10.5d
+			y: 5.75d
+		}
+		{
+			dependencies: ["47BA39145B32E9A2"]
+			id: "5FEAD58696592BE4"
+			rewards: [
+				{
+					count: 8
+					id: "72571FDEBA7D3C44"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "305E8E811E6C3FCB"
+					item: {
+						count: 1
+						id: "ars_nouveau:air_essence"
+					}
+					type: "item"
+				}
+				{
+					id: "2D045350955C1A99"
+					item: {
+						count: 1
+						id: "ars_nouveau:manipulation_essence"
+					}
+					type: "item"
+				}
+				{
+					id: "1A20AFA900D3F6C8"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				id: "206A8DFF9A19E4A8"
+				item: { count: 1, id: "ars_additions:warp_nexus" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["47BA39145B32E9A2"]
+			id: "69F399268766F120"
+			optional: true
+			rewards: [
+				{
+					count: 6
+					id: "0C77660ACA948751"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					type: "item"
+				}
+				{
+					id: "2E3DB1E76CA20C23"
+					item: {
+						count: 1
+						id: "ars_nouveau:air_essence"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3A6F1672DE89A9DA"
+				item: { count: 1, id: "ars_additions:nexus_warp_scroll" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 7.75d
+		}
+		{
+			dependencies: ["519C12AB9E2AE560"]
+			id: "7556A385BC2DBC62"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "5FAD68BBC025D270"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3ADD028F668C4FB5"
+					item: {
+						count: 1
+						id: "ars_nouveau:air_essence"
+					}
+					type: "item"
+				}
+				{
+					id: "4EE7BF448DA96B01"
+					item: {
+						count: 1
+						id: "ars_nouveau:manipulation_essence"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5F31004CF96CEF40"
+				structure: "ars_additions:arcane_library"
+				type: "structure"
+			}]
+			x: 8.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["3BDFBFDD3D54CCAC"]
+			id: "6DEAFD2514FDD21F"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "31EE559D2B610C72"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "30DC1F73AD120F8F"
+					item: {
+						count: 1
+						id: "ars_nouveau:air_essence"
+					}
+					type: "item"
+				}
+				{
+					id: "49CA7AED87AB7A59"
+					item: {
+						count: 1
+						id: "ars_nouveau:manipulation_essence"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7F639427023523C3"
+				item: { count: 1, id: "tempad:tempad" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3BDFBFDD3D54CCAC"]
+			id: "422771ED0685C119"
+			optional: true
+			rewards: [
+				{
+					count: 6
+					id: "4311B60198779E3B"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					type: "item"
+				}
+				{
+					id: "2276E4C6D5C0B6BC"
+					item: {
+						count: 1
+						id: "ars_nouveau:air_essence"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				dimension: "aether:the_aether"
+				id: "0E2C67DAFD28A233"
+				type: "dimension"
+			}]
+			x: -3.0d
+			y: -2.25d
+		}
+		{
+			dependencies: ["3BDFBFDD3D54CCAC"]
+			id: "7CD843BAF941D68B"
+			optional: true
+			rewards: [
+				{
+					count: 6
+					id: "25E08595D4EED6D3"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					type: "item"
+				}
+				{
+					id: "7A0D43163259D24B"
+					item: {
+						count: 1
+						id: "ars_nouveau:air_essence"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				dimension: "undergarden:undergarden"
+				id: "7F32186D047B536D"
+				type: "dimension"
+			}]
+			x: -3.0d
+			y: -0.75d
+		}
+		{
+			dependencies: ["3BDFBFDD3D54CCAC"]
+			id: "2D0CB0EA93534A53"
+			optional: true
+			rewards: [{
+				count: 4
+				id: "7FF3E059F307D3F6"
+				item: {
+					count: 1
+					id: "ars_nouveau:source_gem"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				dimension: "minecraft:the_nether"
+				id: "4205852AE53A70F8"
+				type: "dimension"
+			}]
+			x: -3.0d
+			y: 0.75d
+		}
+		{
+			dependencies: ["3BDFBFDD3D54CCAC"]
+			id: "56BA6E9C36820BE8"
+			optional: true
+			rewards: [
+				{
+					count: 6
+					id: "1F7706E2279BE4B4"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					type: "item"
+				}
+				{
+					id: "5E639A3BD0F87359"
+					item: {
+						count: 1
+						id: "ars_nouveau:air_essence"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				biome: "ars_nouveau:archwood_forest"
+				id: "5CB1A1C1F9D96A2A"
+				type: "biome"
+			}]
+			x: -3.0d
+			y: 2.25d
+		}
+		{
+			dependencies: [
+				"422771ED0685C119"
+				"7CD843BAF941D68B"
+				"2D0CB0EA93534A53"
+				"56BA6E9C36820BE8"
+			]
+			id: "6A6F4970F4B63882"
+			rewards: [
+				{
+					count: 8
+					id: "60B5037B21687E25"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "194D03A0ACF8AF9C"
+					item: {
+						count: 1
+						id: "ars_nouveau:air_essence"
+					}
+					type: "item"
+				}
+				{
+					id: "225BDC42D1D1486E"
+					item: {
+						count: 1
+						id: "ars_nouveau:manipulation_essence"
+					}
+					type: "item"
+				}
+				{
+					id: "278A6DDAC764C0FD"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					biome: "minecraft:mushroom_fields"
+					id: "3366B32AF1D8DE13"
+					type: "biome"
+				}
+				{
+					biome: "minecraft:badlands"
+					id: "0A1DC4D8A16D0534"
+					type: "biome"
+				}
+				{
+					biome: "minecraft:ice_spikes"
+					id: "1CC28F7664D1237F"
+					type: "biome"
+				}
+				{
+					biome: "minecraft:jungle"
+					id: "74CABF6945423BD2"
+					type: "biome"
+				}
+			]
+			x: -5.5d
+			y: 0.0d
+		}
+	]
+}

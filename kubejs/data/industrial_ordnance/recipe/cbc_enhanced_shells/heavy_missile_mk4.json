@@ -1,0 +1,22 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": false,
+  "category": "misc",
+  "result": {
+    "id": "cbc_enhanced_shells:heavy_missile_mk4",
+    "count": 1
+  },
+  "key": {
+    "A": {
+      "item": "cbc_enhanced_shells:heavy_missile_mk3"
+    },
+    "B": {
+      "item": "minecraft:emerald"
+    }
+  },
+  "pattern": [
+    "AB ",
+    "   ",
+    "   "
+  ]
+}

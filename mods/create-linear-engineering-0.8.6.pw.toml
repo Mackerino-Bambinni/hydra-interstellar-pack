@@ -1,0 +1,13 @@
+name = "Create: Linear Engineering"
+filename = "create-linear-engineering-0.8.6.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e8a3822a1bd9d2b9e55c17d03061eba2d0f0b7d5"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9663364
+project-id = 1803669

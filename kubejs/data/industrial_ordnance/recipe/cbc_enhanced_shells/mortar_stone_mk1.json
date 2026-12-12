@@ -1,0 +1,22 @@
+{
+    "type":  "create:mechanical_crafting",
+    "category":  "misc",
+    "result":  {
+                   "count":  1,
+                   "id":  "cbc_enhanced_shells:mortar_stone_mk1"
+               },
+    "accept_mirrored":  false,
+    "key":  {
+                "H":  {
+                          "item":  "createbigcannons:mortar_stone"
+                      },
+                "I":  {
+                          "item":  "minecraft:iron_block"
+                      }
+            },
+    "pattern":  [
+                    "HHH",
+                    "HIH",
+                    "HHH"
+                ]
+}

@@ -1,0 +1,21 @@
+{
+    "type":  "create:mechanical_crafting",
+    "category":  "misc",
+    "result":  {
+                   "count":  4,
+                   "id":  "createbigcannons:ap_autocannon_round"
+               },
+    "accept_mirrored":  false,
+    "key":  {
+                "C":  {
+                          "tag":  "c:ingots/cast_iron"
+                      },
+                "I":  {
+                          "tag":  "c:ingots/iron"
+                      }
+            },
+    "pattern":  [
+                    "C",
+                    "I"
+                ]
+}

@@ -1,0 +1,13 @@
+name = "Breeze's Settlements"
+filename = "settlements-1.0.0-beta.nightly-103126.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8b23f29613890fa7fd0bba20d2ad350606c816cd"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9381326
+project-id = 1608846

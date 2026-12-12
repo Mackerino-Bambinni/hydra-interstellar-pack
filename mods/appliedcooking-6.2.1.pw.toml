@@ -1,0 +1,13 @@
+name = "Applied Cooking"
+filename = "appliedcooking-6.2.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "768e7cd2715cb3e0da1f279cce7b36db43811a9d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8528851
+project-id = 689579

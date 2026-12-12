@@ -1,0 +1,22 @@
+{
+    "type":  "create:mechanical_crafting",
+    "category":  "misc",
+    "result":  {
+                   "count":  1,
+                   "id":  "cbc_enhanced_shells:solid_shot_mk5"
+               },
+    "accept_mirrored":  false,
+    "key":  {
+                "H":  {
+                          "item":  "cbc_enhanced_shells:solid_shot_mk4"
+                      },
+                "N":  {
+                          "item":  "minecraft:diamond_block"
+                      }
+            },
+    "pattern":  [
+                    "HHH",
+                    "HNH",
+                    "HHH"
+                ]
+}

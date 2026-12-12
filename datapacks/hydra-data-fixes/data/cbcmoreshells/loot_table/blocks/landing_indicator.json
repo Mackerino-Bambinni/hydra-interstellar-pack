@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "cbcmoreshells:landing_indicator"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "cbcmoreshells:blocks/landing_indicator",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "cbcmoreshells:landing_indicator"
+    }
+  ]
+}

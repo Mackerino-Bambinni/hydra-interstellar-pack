@@ -1,0 +1,13 @@
+name = "Hydra Interstellar"
+author = "Yorkobi"
+version = "2026.12.12-1"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "138f434d5907c55be3932770367d1b83ae56896f1186636687edaf0166ebeee8"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

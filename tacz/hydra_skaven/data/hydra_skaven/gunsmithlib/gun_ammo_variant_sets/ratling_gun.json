@@ -1,0 +1,14 @@
+{
+  "master": "hydra_skaven:ratling_gun",
+  "priority": "hydra_skaven:main",
+  "parts": [
+    {
+      "name": "main",
+      "priority": "hydra_skaven:main",
+      "variants": [
+        "hydra_skaven:ratling_gun",
+        "hydra_skaven:ratling_gun_refined"
+      ]
+    }
+  ]
+}

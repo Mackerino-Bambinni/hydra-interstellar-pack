@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "diagonalfences:immersiveengineering/alu_fence",
+      "required": false
+    }
+  ]
+}

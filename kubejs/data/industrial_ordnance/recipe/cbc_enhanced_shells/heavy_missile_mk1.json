@@ -1,0 +1,25 @@
+{
+    "type":  "create:mechanical_crafting",
+    "category":  "misc",
+    "result":  {
+                   "id":  "cbc_enhanced_shells:heavy_missile_mk1",
+                   "count":  1
+               },
+    "accept_mirrored":  false,
+    "key":  {
+                "B":  {
+                          "item":  "cbc_enhanced_shells:small_missile_body"
+                      },
+                "P":  {
+                          "item":  "createbigcannons:packed_gunpowder"
+                      },
+                "C":  {
+                          "item":  "createbigcannons:cast_iron_block"
+                      }
+            },
+    "pattern":  [
+                    "BPB",
+                    "BCB",
+                    " P "
+                ]
+}

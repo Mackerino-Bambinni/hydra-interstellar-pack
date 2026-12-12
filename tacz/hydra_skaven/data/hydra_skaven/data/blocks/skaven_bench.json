@@ -1,0 +1,10 @@
+{
+  "filter": "hydra_skaven:skaven_bench",
+  "tabs": [
+    {
+      "id": "hydra_skaven:skaven",
+      "name": "hydra_skaven.type.skaven.name",
+      "icon": { "item": "tacz:modern_kinetic_gun", "nbt": { "GunId": "hydra_skaven:ratling_gun" } }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " S ",
+    "EXE"
+  ],
+  "key": {
+    "S": {
+      "item": "minecraft:iron_nugget"
+    },
+    "E": {
+      "item": "mianbaos_modernwarfare:explosive_charge"
+    },
+    "X": {
+      "item": "minecraft:string"
+    }
+  },
+  "result": {
+    "id": "mianbaos_modernwarfare:explode_grenade",
+    "count": 4
+  }
+}

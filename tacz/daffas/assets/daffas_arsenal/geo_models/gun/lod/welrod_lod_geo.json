@@ -1,0 +1,109 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.unknown",
+				"texture_width": 64,
+				"texture_height": 64,
+				"visible_bounds_width": 2,
+				"visible_bounds_height": 1.5,
+				"visible_bounds_offset": [0, 0.25, 0]
+			},
+			"bones": [
+				{
+					"name": "well",
+					"pivot": [0, -0.61523, 0.0918],
+					"cubes": [
+						{
+							"origin": [0, -0.17133, -4.13668],
+							"size": [0, 2.14063, 3.29688],
+							"uv": {
+								"east": {"uv": [8, 8], "uv_size": [7, 4]},
+								"west": {"uv": [8, 13], "uv_size": [7, 4]}
+							}
+						},
+						{
+							"origin": [-0.67187, 1.36328, -12.01562],
+							"size": [1.34375, 1.34375, 15.02734],
+							"pivot": [0, 2.03516, -3.61719],
+							"rotation": [0, 0, 45],
+							"uv": {
+								"north": {"uv": [18, 18], "uv_size": [3, 3]},
+								"east": {"uv": [0, 0], "uv_size": [30, 3]},
+								"south": {"uv": [20, 8], "uv_size": [3, 3]},
+								"west": {"uv": [0, 4], "uv_size": [30, 3]},
+								"up": {"uv": [3, 38], "uv_size": [-3, -30]},
+								"down": {"uv": [7, 38], "uv_size": [-3, -30]}
+							}
+						},
+						{
+							"origin": [-0.41406, -2.86328, -0.77344],
+							"size": [0.82813, 4.67578, 1.73047],
+							"pivot": [0, -0.61523, 0.0918],
+							"rotation": [12.5, 0, 0],
+							"uv": {
+								"north": {"uv": [12, 18], "uv_size": [2, 9]},
+								"east": {"uv": [16, 8], "uv_size": [3, 9]},
+								"south": {"uv": [15, 18], "uv_size": [2, 9]},
+								"west": {"uv": [8, 18], "uv_size": [3, 9]},
+								"down": {"uv": [22, 15], "uv_size": [-2, -3]}
+							}
+						}
+					]
+				},
+				{
+					"name": "positioning",
+					"pivot": [0, 0, -6.4]
+				},
+				{
+					"name": "thirdperson_hand",
+					"parent": "positioning",
+					"pivot": [0, 1.6, -1.6]
+				},
+				{
+					"name": "ground",
+					"parent": "positioning",
+					"pivot": [0, -3.28125, -4.21094]
+				},
+				{
+					"name": "fixed",
+					"parent": "positioning",
+					"pivot": [0, 0.10938, -3.82031],
+					"rotation": [0, 90, 0]
+				},
+				{
+					"name": "laser_pos",
+					"parent": "positioning",
+					"pivot": [0, 0.97032, -5.71016],
+					"rotation": [0, 0, -180]
+				},
+				{
+					"name": "shell",
+					"parent": "positioning",
+					"pivot": [-4440, 2.66406, 321.6075]
+				},
+				{
+					"name": "muzzle_flash",
+					"parent": "positioning",
+					"pivot": [-0.02, 1.94563, -12.18781]
+				},
+				{
+					"name": "muzzle_pos",
+					"parent": "positioning",
+					"pivot": [-0.02, 2.0636, -11.92375]
+				},
+				{
+					"name": "stock_pos",
+					"parent": "positioning",
+					"pivot": [0, 2.15108, 1.28817]
+				},
+				{
+					"name": "grip_pos",
+					"parent": "positioning",
+					"pivot": [0, 1.14333, -7.08188]
+				}
+			]
+		}
+	]
+}

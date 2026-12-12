@@ -1,0 +1,25 @@
+{
+    "type":  "create:mechanical_crafting",
+    "category":  "misc",
+    "result":  {
+                   "count":  1,
+                   "id":  "cbc_enhanced_shells:cluster_shell_mk4"
+               },
+    "accept_mirrored":  false,
+    "key":  {
+                "S":  {
+                          "item":  "cbc_enhanced_shells:cluster_shell_mk3"
+                      },
+                "G":  {
+                          "item":  "minecraft:gunpowder"
+                      },
+                "C":  {
+                          "item":  "minecraft:diamond"
+                      }
+            },
+    "pattern":  [
+                    "SGS",
+                    "GCG",
+                    "SGS"
+                ]
+}

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SSS",
+    "MZM",
+    "SSS"
+  ],
+  "key": {
+    "S": {
+      "item": "mianbaos_modernwarfare:steel_plate"
+    },
+    "M": {
+      "item": "mianbaos_modernwarfare:mechanical_parts"
+    },
+    "Z": {
+      "item": "minecraft:green_dye"
+    }
+  },
+  "result": {
+    "id": "mianbaos_modernwarfare:tankers_hatch_type_1_green",
+    "count": 1
+  }
+}

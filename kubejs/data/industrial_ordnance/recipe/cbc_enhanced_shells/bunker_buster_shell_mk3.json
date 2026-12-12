@@ -1,0 +1,25 @@
+{
+    "type":  "create:mechanical_crafting",
+    "category":  "misc",
+    "result":  {
+                   "count":  1,
+                   "id":  "cbc_enhanced_shells:bunker_buster_shell_mk3"
+               },
+    "accept_mirrored":  false,
+    "key":  {
+                "S":  {
+                          "item":  "cbc_enhanced_shells:bunker_buster_shell_mk2"
+                      },
+                "O":  {
+                          "item":  "minecraft:obsidian"
+                      },
+                "C":  {
+                          "item":  "createbigcannons:cast_iron_ingot"
+                      }
+            },
+    "pattern":  [
+                    "SOS",
+                    "OCO",
+                    "SOS"
+                ]
+}

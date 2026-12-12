@@ -1,0 +1,22 @@
+{
+    "type":  "create:mechanical_crafting",
+    "category":  "misc",
+    "result":  {
+                   "count":  1,
+                   "id":  "cbc_enhanced_shells:shrapnel_shell_mk3"
+               },
+    "accept_mirrored":  false,
+    "key":  {
+                "H":  {
+                          "item":  "cbc_enhanced_shells:shrapnel_shell_mk2"
+                      },
+                "D":  {
+                          "item":  "minecraft:diamond"
+                      }
+            },
+    "pattern":  [
+                    "HHH",
+                    "HDH",
+                    "HHH"
+                ]
+}

@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    "EXE"
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:gray_dye"
+    },
+    "E": {
+      "item": "mianbaos_modernwarfare:explosive_charge"
+    },
+    "X": {
+      "item": "minecraft:paper"
+    }
+  },
+  "result": {
+    "id": "mianbaos_modernwarfare:smokegrenade",
+    "count": 4
+  }
+}

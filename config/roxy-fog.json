@@ -1,0 +1,6 @@
+{
+  "automatic": true,
+  "start": 512,
+  "weatherRollIn": 25,
+  "terrainEnabled": true
+}

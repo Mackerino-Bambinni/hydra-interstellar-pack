@@ -1,0 +1,22 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": false,
+  "category": "misc",
+  "result": {
+    "id": "cbc_enhanced_shells:small_missile_incendiary_mk1",
+    "count": 1
+  },
+  "key": {
+    "A": {
+      "item": "cbc_enhanced_shells:small_missile_body"
+    },
+    "B": {
+      "item": "minecraft:blaze_powder"
+    }
+  },
+  "pattern": [
+    "AB ",
+    "   ",
+    "   "
+  ]
+}

@@ -1,0 +1,13 @@
+name = "Minecolonies_gun_tweaks"
+filename = "minecolonies_guns_tweaks-0.1.3.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "031effdf6161aa74efbb7c88cdc86bdc51657579"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9216407
+project-id = 1613213

@@ -1,0 +1,13 @@
+name = "Ad Astra: Asteroid Belt"
+filename = "Ad-Astra-Asteroid-Belt-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/VKOed7MV/versions/eRyW8Mxt/Ad%20Astra%20Asteroid%20Belt%201.21.1.jar"
+hash-format = "sha512"
+hash = "34a153e9eb833a9f89b76505b4de4e3b46a373f7e1e1dde65238bfc7b160b13edabf26b1c737281cc162f4eefc93c7a78010486e65d70ed319575f1c050fcd2e"
+
+[update]
+[update.modrinth]
+mod-id = "VKOed7MV"
+version = "eRyW8Mxt"

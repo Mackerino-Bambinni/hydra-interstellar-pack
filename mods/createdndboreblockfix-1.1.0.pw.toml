@@ -1,0 +1,13 @@
+name = "Create: Dreams & Desires (fixed Bore Blocks)"
+filename = "createdndboreblockfix-1.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "636ce3b798ad34b4a69d605beb41b9e4eb40cd5b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8867729
+project-id = 1572229

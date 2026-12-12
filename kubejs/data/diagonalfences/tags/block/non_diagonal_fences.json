@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "diagonalfences:create_connected/wrapped_copycat_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:immersiveengineering/steel_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:immersiveengineering/treated_fence",
+      "required": false
+    }
+  ]
+}

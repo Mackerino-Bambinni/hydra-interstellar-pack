@@ -1,0 +1,22 @@
+{
+    "type":  "create:mechanical_crafting",
+    "category":  "misc",
+    "result":  {
+                   "id":  "cbc_enhanced_shells:cluster_missile_mk2",
+                   "count":  4
+               },
+    "accept_mirrored":  false,
+    "key":  {
+                "M":  {
+                          "item":  "cbc_enhanced_shells:cluster_missile_mk1"
+                      },
+                "C":  {
+                          "item":  "createbigcannons:cast_iron_ingot"
+                      }
+            },
+    "pattern":  [
+                    " M ",
+                    "MCM",
+                    " M "
+                ]
+}

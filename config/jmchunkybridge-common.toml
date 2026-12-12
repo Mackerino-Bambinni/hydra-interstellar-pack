@@ -1,0 +1,28 @@
+#JM Chunky Bridge Configuration
+[general]
+	#Enable or disable JM Chunky Bridge
+	enabled = true
+	#Automatically generate and share JourneyMap data when chunks are generated/loaded by Chunky
+	autoSyncOnChunkLoad = false
+	#If true, only auto-generate for chunks when Chunky is actively running. If false, intercepts any chunk loaded.
+	autoSyncChunkyOnly = true
+	#If true, stream tiles over network to online players in real-time while Chunky is generating. If false, tiles are saved directly to server cache without flooding player network queues.
+	liveRelayDuringChunky = false
+	#If true, stream tiles over network to online players in real-time during /jmchunky generate. If false, tiles are saved to server cache and full catalog sync is triggered when scan completes.
+	liveRelayDuringScan = false
+	#If true, never relays a tile to a player who is already within render distance of that chunk (since their client already maps it).
+	excludeNearbyPlayers = true
+	#Chunk radius around a player considered nearby to skip relaying duplicate tiles.
+	# Default: 12
+	# Range: 1 ~ 64
+	playerExcludeRadiusChunks = 12
+	#Maximum number of chunks to process per server tick during /jmchunky generate
+	# Default: 10
+	# Range: 1 ~ 100
+	chunksPerTick = 10
+	#Interval in seconds between generation progress broadcasts in chat/console
+	# Default: 5
+	# Range: 1 ~ 60
+	notifyIntervalSeconds = 5
+	#Skip chunks that are already present in JMSharedMaps server cache during scanning
+	skipAlreadyCached = true

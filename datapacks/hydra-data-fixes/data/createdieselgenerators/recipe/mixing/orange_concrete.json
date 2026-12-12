@@ -1,0 +1,23 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "type": "neoforge:single",
+      "amount": 100,
+      "fluid": "minecraft:water"
+    },
+    {
+      "item": "minecraft:orange_concrete_powder"
+    }
+  ],
+  "results": [
+    {
+      "id": "createdieselgenerators:orange_cement",
+      "amount": 1000
+    },
+    {
+      "id": "minecraft:orange_concrete_powder",
+      "chance": 0.25
+    }
+  ]
+}

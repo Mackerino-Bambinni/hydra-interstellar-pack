@@ -1,0 +1,22 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": false,
+  "category": "misc",
+  "result": {
+    "count": 1,
+    "id": "cbc_enhanced_shells:powder_charge_mk3"
+  },
+  "key": {
+    "A": {
+      "item": "cbc_enhanced_shells:powder_charge_mk2"
+    },
+    "B": {
+      "item": "createbigcannons:packed_gunpowder"
+    }
+  },
+  "pattern": [
+    "AB ",
+    "   ",
+    "   "
+  ]
+}

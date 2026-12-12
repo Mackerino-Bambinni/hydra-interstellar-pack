@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "function": "minecraft:copy_name",
+              "source": "block_entity"
+            },
+            {
+              "function": "minecraft:copy_components",
+              "source": "block_entity",
+              "include": [
+                "createbigcannons:tracer",
+                "createbigcannons:fuze"
+              ]
+            }
+          ],
+          "name": "cbcmoreshells:light_apbc_shell"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "cbcmoreshells:blocks/light_apbc_shell",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "cbcmoreshells:light_apbc_shell"
+    }
+  ]
+}

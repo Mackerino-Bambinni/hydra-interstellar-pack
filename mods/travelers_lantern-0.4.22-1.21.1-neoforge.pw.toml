@@ -1,0 +1,13 @@
+name = "Traveler's Lantern"
+filename = "travelers_lantern-0.4.22-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "194ffcac105296f3032e16e9fc4343cea5bda46f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10141472
+project-id = 1717907

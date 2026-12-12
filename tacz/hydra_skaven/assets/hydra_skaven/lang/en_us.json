@@ -1,0 +1,11 @@
+{
+  "hydra_skaven.gun.ratling_gun.name": "Ratling Gun",
+  "hydra_skaven.gun.ratling_gun.desc": "Six spinning barrels and a hungry feed pack. Fires warp bolts until it runs hot, then it might not fire at all.",
+  "hydra_skaven.ammo.warp_bolt.name": "Warp Bolt",
+  "hydra_skaven.ammo.refined_warp_bolt.name": "Refined Warp Bolt",
+  "hydra_skaven.gun.ratling_gun_refined.name": "Ratling Gun (Refined Bolts)",
+  "hydra_skaven.gun.ratling_gun_refined.desc": "Loaded with refined warp bolts: a little harder-hitting and far less prone to jamming when hot.",
+  "hydra_skaven.block.skaven_bench.name": "Skaven Gun Bench",
+  "hydra_skaven.block.skaven_bench.desc": "Scrap-built Clan engineer's bench, humming with warp-power. Builds Skaven weapons, and only Skaven weapons.",
+  "hydra_skaven.type.skaven.name": "Skaven"
+}

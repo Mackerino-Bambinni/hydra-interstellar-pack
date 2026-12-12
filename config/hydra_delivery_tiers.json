@@ -1,0 +1,50 @@
+{
+  "rarePrice": 400,
+  "sizes": [
+    {
+      "name": "small",
+      "weight": 40,
+      "budget": 2500,
+      "cargoStacks": 27,
+      "rareCap": 2,
+      "minMinutes": 45,
+      "maxMinutes": 75
+    },
+    {
+      "name": "medium",
+      "weight": 30,
+      "budget": 10000,
+      "cargoStacks": 81,
+      "rareCap": 6,
+      "minMinutes": 60,
+      "maxMinutes": 90
+    },
+    {
+      "name": "large",
+      "weight": 18,
+      "budget": 40000,
+      "cargoStacks": 270,
+      "rareCap": 16,
+      "minMinutes": 90,
+      "maxMinutes": 120
+    },
+    {
+      "name": "huge",
+      "weight": 9,
+      "budget": 120000,
+      "cargoStacks": 810,
+      "rareCap": 32,
+      "minMinutes": 120,
+      "maxMinutes": 180
+    },
+    {
+      "name": "mega",
+      "weight": 3,
+      "budget": 400000,
+      "cargoStacks": 2160,
+      "rareCap": 64,
+      "minMinutes": 180,
+      "maxMinutes": 240
+    }
+  ]
+}

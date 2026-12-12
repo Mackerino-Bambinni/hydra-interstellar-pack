@@ -1,0 +1,50 @@
+#Local display/input switches. / Локальные функции интерфейса и управления.
+[features]
+	#Cannon status and ballistic text / Текст состояния и баллистики
+	hud = true
+	#Third-person white aiming circle / Белый круг от третьего лица
+	reticle = true
+	#Range and effective thickness display / Дальномер и показ толщины
+	rangefinder = true
+	#Aim selected cannon toward the camera target / Сведение за прицелом
+	convergence = true
+	#Free mouse view and steering in Synaxis third person / Мышь в кресле от третьего лица
+	chairMouse = true
+	#F5 cycle through gunner/commander scopes / Оптика в цикле F5
+	seatOptics = true
+	#Projectile picture-in-picture / Окно камеры снаряда
+	shotCamera = true
+	#Actual penetration path and struck blocks in the shot window / Разбор пробития в окне снаряда
+	shotAnalysis = true
+	#Recorded CBC fragment paths in hit analysis / Пути настоящих осколков
+	fragmentRays = true
+	#Visual moving-target lead hint; does not steer the gun / Подсказка упреждения
+	leadIndicator = true
+	#Native large-shell models beyond entity tracking range, up to 2048 blocks / Дальняя прорисовка крупных снарядов
+	distantShells = true
+	#Built-in Sable Crew Voices; mute only these callouts / Встроенная озвучка экипажа
+	crewVoices = true
+	#Show projectile window inside an optical scope; false avoids obscuring scope / Окно снаряда в оптике
+	shotCameraInScope = true
+	#Additional shot recoil on the camera / Добавочная тряска камеры
+	cameraShake = true
+	#Unified world angles, free 360 optics and panoramic display / Панорамная оптика 360 и единые углы
+	panoramicOptics = true
+	#Orbit around the complete construction, including physical attachments / Камера вокруг всей связанной конструкции
+	cameraAutoSize = true
+	#Local ammunition fire and smoke; damage remains server-controlled / Пламя и дым БК на этом клиенте
+	cookoffEffects = true
+
+[camera]
+	#Third-person orbit distance in blocks / Дистанция камеры от третьего лица
+	# Default: 6.0
+	# Range: 2.0 ~ 24.0
+	thirdPersonDistance = 6.0
+	#World vertical offset above optic to clear roof/barrel / Подъём камеры над оптикой
+	# Default: 0.8
+	# Range: 0.0 ~ 4.0
+	opticCameraLift = 0.8
+
+[sights]
+	#PNG filename in config/cannonrangehud/sights; empty uses the built-in reticle
+	customSight = ""

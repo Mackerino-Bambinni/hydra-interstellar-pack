@@ -1,0 +1,25 @@
+{
+    "type":  "create:mechanical_crafting",
+    "category":  "misc",
+    "result":  {
+                   "count":  2,
+                   "id":  "createbigcannons:inertia_fuze"
+               },
+    "accept_mirrored":  false,
+    "key":  {
+                "R":  {
+                          "tag":  "createbigcannons:dusts_redstone"
+                      },
+                "S":  {
+                          "item":  "createbigcannons:recoil_spring"
+                      },
+                "T":  {
+                          "tag":  "createbigcannons:impact_fuze_head"
+                      }
+            },
+    "pattern":  [
+                    "T",
+                    "S",
+                    "R"
+                ]
+}

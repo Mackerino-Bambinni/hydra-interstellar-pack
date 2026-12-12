@@ -1,0 +1,7 @@
+#模组敌对生物生成 / Mod hostile mob spawning
+[spawning]
+	#允许本模组除无人机外的敌对生物在各维度自然生成；无人机始终禁止自然生成。
+	#Allow this mod's other hostile mobs to spawn naturally in all dimensions. Drones never spawn naturally.
+	#Changed and saved immediately by /mianbao DroneSpawn true|false.
+	#Shared by all saves in this game/server instance; existing mobs and manual spawns are unaffected.
+	hostileMobSpawning = false

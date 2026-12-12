@@ -1,0 +1,13 @@
+name = "Create: Parallel Tracks"
+filename = "create_parallel_tracks-1.0-SNAPSHOT.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4e52ffa8c7ff9fde6bbee19f4c6d891a4cc560c2"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8387951
+project-id = 1601431

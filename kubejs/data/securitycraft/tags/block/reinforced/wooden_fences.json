@@ -1,0 +1,49 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "diagonalfences:securitycraft/reinforced_acacia_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:securitycraft/reinforced_bamboo_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:securitycraft/reinforced_birch_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:securitycraft/reinforced_cherry_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:securitycraft/reinforced_crimson_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:securitycraft/reinforced_dark_oak_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:securitycraft/reinforced_jungle_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:securitycraft/reinforced_mangrove_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:securitycraft/reinforced_oak_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:securitycraft/reinforced_spruce_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:securitycraft/reinforced_warped_fence",
+      "required": false
+    }
+  ]
+}

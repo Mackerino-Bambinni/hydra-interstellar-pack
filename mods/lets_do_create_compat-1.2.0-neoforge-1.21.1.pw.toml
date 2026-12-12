@@ -1,0 +1,13 @@
+name = "Let's Do Create Addon"
+filename = "lets_do_create_compat-1.2.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "05af4f9a1384ddb9edfd661ad48eb73e77842c94"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10075970
+project-id = 1556707

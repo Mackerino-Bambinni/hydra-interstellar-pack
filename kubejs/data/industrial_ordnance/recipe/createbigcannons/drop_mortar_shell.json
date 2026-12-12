@@ -1,0 +1,28 @@
+{
+    "type":  "create:mechanical_crafting",
+    "category":  "misc",
+    "result":  {
+                   "count":  1,
+                   "id":  "createbigcannons:drop_mortar_shell"
+               },
+    "accept_mirrored":  false,
+    "key":  {
+                "C":  {
+                          "item":  "createbigcannons:powder_charge"
+                      },
+                "I":  {
+                          "tag":  "c:plates/iron"
+                      },
+                "S":  {
+                          "item":  "create:shaft"
+                      },
+                "X":  {
+                          "tag":  "createbigcannons:high_explosive_materials"
+                      }
+            },
+    "pattern":  [
+                    " X ",
+                    "ISI",
+                    " C "
+                ]
+}

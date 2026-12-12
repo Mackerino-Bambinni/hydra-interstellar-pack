@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "diagonalfences:minecraft/crimson_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:minecraft/dark_oak_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:minecraft/mangrove_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:minecraft/nether_brick_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:minecraft/warped_fence",
+      "required": false
+    }
+  ]
+}

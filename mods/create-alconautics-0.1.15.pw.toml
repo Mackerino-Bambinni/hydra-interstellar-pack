@@ -1,0 +1,13 @@
+name = "[Let's Do] Create: Alconautics"
+filename = "create-alconautics-0.1.15.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f739d4134c5da1ebbfe09e530b559e83d8f307f1"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9758156
+project-id = 1770841

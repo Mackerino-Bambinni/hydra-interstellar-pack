@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "diagonalfences:cataclysm/black_steel_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:cataclysm/obsidian_fence",
+      "required": false
+    }
+  ]
+}

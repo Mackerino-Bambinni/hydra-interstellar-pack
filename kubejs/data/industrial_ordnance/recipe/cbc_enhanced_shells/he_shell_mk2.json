@@ -1,0 +1,25 @@
+{
+    "type":  "create:mechanical_crafting",
+    "category":  "misc",
+    "result":  {
+                   "count":  1,
+                   "id":  "cbc_enhanced_shells:he_shell_mk2"
+               },
+    "accept_mirrored":  false,
+    "key":  {
+                "S":  {
+                          "item":  "cbc_enhanced_shells:he_shell_mk1"
+                      },
+                "G":  {
+                          "item":  "createbigcannons:guncotton"
+                      },
+                "C":  {
+                          "tag":  "c:ingots/cast_iron"
+                      }
+            },
+    "pattern":  [
+                    "SGS",
+                    "GCG",
+                    "SGS"
+                ]
+}

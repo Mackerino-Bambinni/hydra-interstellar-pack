@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "diagonalfences:minecraft/acacia_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:minecraft/jungle_fence",
+      "required": false
+    }
+  ]
+}

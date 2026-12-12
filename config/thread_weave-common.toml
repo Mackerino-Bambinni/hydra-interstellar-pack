@@ -1,0 +1,7 @@
+# Maximal count of active threads (1 - 256)
+# Recommended to set this value equals to your CPU cores
+# Delete this cfg file to automatically set threads count to max CPU cores
+# Warning! Setting more than your CPU cores may highly reduce performance
+# Default: 32
+# Range: 1 ~ 256
+max_threads = 32

@@ -1,0 +1,333 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "toms_storage"
+	group: "1AC60211DE7427FC"
+	icon: {
+		id: "toms_storage:storage_terminal"
+	}
+	id: "7A3F9BA095560D81"
+	images: [ ]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			id: "51C6B6154C64D5BF"
+			rewards: [{
+				id: "3027B7C06DDA1F90"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "2E39D47E3A6FFEC8"
+				item: { count: 1, id: "toms_storage:inventory_connector" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["51C6B6154C64D5BF"]
+			id: "74D0F1155CA5533F"
+			rewards: [{
+				id: "262BCFB073526C29"
+				type: "xp"
+				xp: 25
+			}]
+			size: 1.25d
+			tasks: [{
+				id: "12211913A32D8EE6"
+				item: { count: 1, id: "toms_storage:storage_terminal" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["74D0F1155CA5533F"]
+			id: "06AC4EAD967E1F10"
+			rewards: [{
+				id: "0CEC54D5001C5133"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "03C2900CA7AD4FE6"
+				item: { count: 1, id: "toms_storage:crafting_terminal" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["51C6B6154C64D5BF"]
+			id: "2F20F0FF12CC59EB"
+			optional: true
+			rewards: [{
+				id: "0D0C4A26853D1CC3"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				count: 8L
+				id: "2A26ADA2C6F1C282"
+				item: { count: 1, id: "toms_storage:trim" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["51C6B6154C64D5BF"]
+			id: "6195DD0597FCF12D"
+			rewards: [{
+				id: "71FFEF7A834501E6"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				count: 16L
+				id: "65072A898331BD96"
+				item: { count: 1, id: "toms_storage:inventory_cable" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6195DD0597FCF12D"]
+			id: "5F7525DA3FACC0BF"
+			rewards: [{
+				id: "5B01251E5C0DBF61"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				count: 4L
+				id: "081F879A72ABD73C"
+				item: { count: 1, id: "toms_storage:inventory_cable_connector" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["5F7525DA3FACC0BF"]
+			id: "05C2BD5D15125348"
+			optional: true
+			rewards: [{
+				id: "7B49D45AC0C1DAF2"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					count: 8L
+					id: "63DA77A1B5719B02"
+					item: { count: 1, id: "toms_storage:inventory_cable_framed" }
+					type: "item"
+				}
+				{
+					id: "508E88EBDE598F40"
+					item: { count: 1, id: "toms_storage:inventory_cable_connector_framed" }
+					type: "item"
+				}
+				{
+					id: "795EA889C8649643"
+					item: { count: 1, id: "toms_storage:paint_kit" }
+					type: "item"
+				}
+			]
+			x: -6.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5F7525DA3FACC0BF"]
+			id: "3D026307594CAAD3"
+			rewards: [{
+				id: "7609D4DCB5FDE619"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "66ECBA5DB5621A45"
+				item: { count: 1, id: "toms_storage:inventory_proxy" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["51C6B6154C64D5BF"]
+			id: "1D6C2045FB97D25A"
+			rewards: [{
+				id: "517E3EB9482BDFDF"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "069EE0F2C3422F14"
+				item: { count: 1, id: "toms_storage:item_filter" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1D6C2045FB97D25A"]
+			id: "0C21E9B7BADE9042"
+			rewards: [{
+				id: "77A6D63AD41920C9"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "09C82FFA33E6B3FB"
+				item: { count: 1, id: "toms_storage:tag_item_filter" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["1D6C2045FB97D25A"]
+			id: "7E541ACA0BEEBB73"
+			rewards: [{
+				id: "0DD54173F9AD1126"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "2FDFDF0C02557345"
+				item: { count: 1, id: "toms_storage:polymorphic_item_filter" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["74D0F1155CA5533F"]
+			id: "776B0538651EFD21"
+			rewards: [{
+				id: "520976B6D1D4462D"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "0D4A3E763EF5BF07"
+				item: { count: 1, id: "toms_storage:inventory_interface" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["776B0538651EFD21"]
+			id: "4CE92A2F51F3DF74"
+			rewards: [{
+				id: "6B1B638D4A98CC72"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				count: 2L
+				id: "559A063B41DB404E"
+				item: { count: 1, id: "toms_storage:basic_inventory_hopper" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["776B0538651EFD21"]
+			id: "7065EBF123B6E6C3"
+			rewards: [{
+				id: "2494D4D281E9FE23"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "22C0A8B4B6B7A6C6"
+				item: { count: 1, id: "toms_storage:level_emitter" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7065EBF123B6E6C3"]
+			id: "02DB4EBB86508BD4"
+			optional: true
+			rewards: [{
+				id: "0B6D15B998744C7F"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "1D02DB6F5D4CAA3C"
+				item: { count: 1, id: "toms_storage:inventory_configurator" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["4CE92A2F51F3DF74"]
+			id: "0F5C142D8C90184E"
+			optional: true
+			rewards: [{
+				id: "3E46A2A2E37B7F5C"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "746B92873BD0F258"
+					item: { count: 1, id: "toms_storage:open_crate" }
+					type: "item"
+				}
+				{
+					id: "707657B7C6435910"
+					item: { count: 1, id: "toms_storage:filing_cabinet" }
+					type: "item"
+				}
+			]
+			x: -6.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["06AC4EAD967E1F10"]
+			id: "57F5B928F4919762"
+			rewards: [{
+				id: "1F9583FA6EEB62F2"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "79F1A9E9DED4F1E3"
+				item: { count: 1, id: "toms_storage:wireless_terminal" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["57F5B928F4919762"]
+			id: "0C4F53FAC7C6D974"
+			rewards: [{
+				id: "5181B5562DFB6532"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "524456F6C1CC6647"
+				item: { count: 1, id: "toms_storage:adv_wireless_terminal" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 7.0d
+		}
+	]
+}

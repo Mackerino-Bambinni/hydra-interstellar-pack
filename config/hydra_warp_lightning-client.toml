@@ -1,0 +1,4 @@
+#Multi-strand bolts, sparks, shockwave rings, scorch marks and glow. Off = plain single bolts in the right colours.
+cinematic = true
+#Shake the camera near lightning impacts (needs cinematic).
+cameraShake = true

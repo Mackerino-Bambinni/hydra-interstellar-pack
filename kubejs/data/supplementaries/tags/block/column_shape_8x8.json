@@ -1,0 +1,101 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "diagonalfences:mcwfences/acacia_hedge",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/andesite_grass_topped_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/azalea_hedge",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/birch_hedge",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/blackstone_grass_topped_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/cherry_hedge",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/dark_oak_hedge",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/deepslate_brick_grass_topped_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/deepslate_grass_topped_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/diorite_grass_topped_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/end_brick_grass_topped_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/flowering_azalea_hedge",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/granite_grass_topped_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/jungle_hedge",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/mangrove_hedge",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/mud_brick_grass_topped_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/nether_brick_grass_topped_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/oak_hedge",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/prismarine_grass_topped_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/quartz_grass_topped_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/red_sandstone_grass_topped_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/sandstone_grass_topped_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/spruce_hedge",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/stone_grass_topped_wall",
+      "required": false
+    }
+  ]
+}

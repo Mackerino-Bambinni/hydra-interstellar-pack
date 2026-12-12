@@ -1,0 +1,13 @@
+name = "[NoCube's] Undergarden Delight (A Farmer's Delight Add-on)"
+filename = "undergardendelight-2.0.3-neoforge-1.21.1.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "090ea061b7048fcffdb92c2a3d45127577be17dd"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8595292
+project-id = 960662

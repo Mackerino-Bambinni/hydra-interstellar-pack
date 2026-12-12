@@ -1,0 +1,25 @@
+{
+    "type":  "create:mechanical_crafting",
+    "category":  "misc",
+    "result":  {
+                   "count":  1,
+                   "id":  "cbc_enhanced_shells:plasma_shell_mk5"
+               },
+    "accept_mirrored":  false,
+    "key":  {
+                "P":  {
+                          "item":  "cbc_enhanced_shells:plasma_shell_mk4"
+                      },
+                "N":  {
+                          "item":  "minecraft:wither_skeleton_skull"
+                      },
+                "M":  {
+                          "item":  "cbc_enhanced_shells:he_shell_mk5"
+                      }
+            },
+    "pattern":  [
+                    "NMN",
+                    "MPM",
+                    "NMN"
+                ]
+}

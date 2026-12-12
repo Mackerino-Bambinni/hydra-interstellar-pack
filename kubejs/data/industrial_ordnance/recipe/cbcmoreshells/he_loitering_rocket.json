@@ -1,0 +1,21 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": false,
+  "category": "misc",
+  "result": {
+    "id": "cbcmoreshells:he_loitering_rocket"
+  },
+  "key": {
+    "A": {
+      "item": "cbcmoreshells:he_rocket"
+    },
+    "B": {
+      "item": "create:precision_mechanism"
+    }
+  },
+  "pattern": [
+    "AB ",
+    "   ",
+    "   "
+  ]
+}

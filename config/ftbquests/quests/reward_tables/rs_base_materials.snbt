@@ -1,0 +1,14 @@
+{
+	id: "5B1B065B81883FF5"
+	loot_size: 1
+	order_index: 59
+	rewards: [{
+		count: 5
+		id: "70A9DF7BF87FB983"
+		item: {
+			count: 1
+			id: "ae2:silicon"
+		}
+	}]
+	use_title: true
+}

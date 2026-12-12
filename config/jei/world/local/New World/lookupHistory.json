@@ -1,0 +1,11 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"celestech:oxygen"},"type":"fluid_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"celestech:implante_veta_2"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"planetary_expansion:nav_console"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"tempad:chronon_cell"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"tempad:chronon_battery"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"tempad:tempad"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"tempad:time_steel"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"celestech:implant_table"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

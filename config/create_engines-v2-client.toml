@@ -1,0 +1,47 @@
+#What an engine looks like: particles, flashes, shake and steam. Volumes are in [volume].
+[effects]
+	#Flame, sparks, smoke, steam and the gas drawn through a cylinder. Off, engines run without particles.
+	particles = true
+	#How often each cylinder may bang and puff, against the default. Below 1 thins the
+	#effects out (kind to frame rate on a big engine), above 1 allows more.
+	# Default: 1.0
+	# Range: 0.1 ~ 4.0
+	density = 1.0
+	#Photosensitive mode. Takes out everything that flashes or flickers: the flash and fireball of a
+	#firing, flame and sparks at the exhaust and intake, and the glowing gas and flame tongues drawn inside each
+	#cylinder. Smoke, steam, sound and the rest of the effects are unchanged.
+	photosensitive = false
+	#A rough engine's pistons slap about in their bores and shake dust off the block. Off, they run straight.
+	engineShake = true
+	#Flames, sparks and backfire fireballs at exhaust and intake openings. Off, smoke and sound stay.
+	exhaustFlames = true
+	#Rain boiling off a hot engine, steam from an overheating one and the shimmer over a dry-cooled one.
+	heatSteam = true
+	#Standing beside a big, slow engine under load, the view shakes very slightly. Vanilla's
+	#Distortion Effects slider scales it, and at 0 there is none. Off, the view stays still.
+	cameraRumble = true
+
+#How loud each part of an engine is. Looks are in [effects].
+[volume]
+	#Volume of a cylinder's firing bang. 0 mutes it.
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	bang = 1.0
+	#Volume of the engine's exhaust note, made up from its speed and firing order as it runs.
+	#0 mutes it, and each cylinder's bang plays at full volume instead.
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	engineNote = 1.0
+	#Volume of an engine's own noises besides its exhaust: the squeal of dry bearings,
+	#the cough as it catches and dies, and hot metal ticking as it cools. 0 mutes them.
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	mechanical = 1.0
+	#Volume of turbocharger whistle and blow-off and the supercharger whine. 0 mutes them.
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	boost = 1.0
+
+#Set once the 1.x file has been read. Leave it alone.
+[meta]
+	carriedOver = true

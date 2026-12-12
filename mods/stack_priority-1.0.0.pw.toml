@@ -1,0 +1,13 @@
+name = "Stack Priority"
+filename = "stack_priority-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b927180fb2db17c15deb400d1a46f8d439572395"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8931205
+project-id = 1704377

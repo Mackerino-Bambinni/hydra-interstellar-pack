@@ -1,0 +1,25 @@
+{
+    "type":  "create:mechanical_crafting",
+    "category":  "misc",
+    "result":  {
+                   "count":  1,
+                   "id":  "cbc_enhanced_shells:singularity_shell_mk4"
+               },
+    "accept_mirrored":  false,
+    "key":  {
+                "P":  {
+                          "item":  "cbc_enhanced_shells:singularity_shell_mk3"
+                      },
+                "I":  {
+                          "item":  "minecraft:dragon_breath"
+                      },
+                "M":  {
+                          "item":  "cbc_enhanced_shells:he_shell_mk4"
+                      }
+            },
+    "pattern":  [
+                    "MIM",
+                    "IPI",
+                    "MIM"
+                ]
+}

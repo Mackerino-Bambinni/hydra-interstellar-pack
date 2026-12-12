@@ -1,0 +1,18 @@
+{
+    "type":  "create:mechanical_crafting",
+    "category":  "misc",
+    "result":  {
+                   "count":  2,
+                   "id":  "cbc_at:heavy_autocannon_empty_cartridge"
+               },
+    "accept_mirrored":  false,
+    "key":  {
+                "S":  {
+                          "tag":  "createbigcannons:inexpensive_big_cartridge_sheet"
+                      }
+            },
+    "pattern":  [
+                    "S",
+                    "S"
+                ]
+}

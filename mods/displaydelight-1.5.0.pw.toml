@@ -1,0 +1,13 @@
+name = "Display Delight"
+filename = "displaydelight-1.5.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d6ddb79ce65aebef6dc54144c097b98b3cdc5034"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7783218
+project-id = 1144296

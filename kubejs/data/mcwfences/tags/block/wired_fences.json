@@ -1,0 +1,49 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "diagonalfences:mcwfences/acacia_wired_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/bamboo_wired_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/birch_wired_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/cherry_wired_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/crimson_wired_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/dark_oak_wired_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/jungle_wired_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/mangrove_wired_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/oak_wired_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/spruce_wired_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/warped_wired_fence",
+      "required": false
+    }
+  ]
+}

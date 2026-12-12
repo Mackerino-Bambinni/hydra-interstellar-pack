@@ -1,0 +1,13 @@
+name = "dbw_dashpanels(drive_by_wire)"
+filename = "dbw_dashpanels.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1e6fdba4ec39c208dce0092aab441b8104efb13a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8713900
+project-id = 1664964

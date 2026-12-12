@@ -1,0 +1,22 @@
+{
+    "type":  "create:mechanical_crafting",
+    "category":  "misc",
+    "result":  {
+                   "count":  1,
+                   "id":  "cbc_enhanced_shells:bag_of_grapeshot_mk5"
+               },
+    "accept_mirrored":  false,
+    "key":  {
+                "H":  {
+                          "item":  "cbc_enhanced_shells:bag_of_grapeshot_mk4"
+                      },
+                "N":  {
+                          "item":  "minecraft:diamond_block"
+                      }
+            },
+    "pattern":  [
+                    "HHH",
+                    "HNH",
+                    "HHH"
+                ]
+}

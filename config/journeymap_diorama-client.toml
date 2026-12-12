@@ -1,0 +1,7 @@
+[ui]
+	#Show the 3D button in JourneyMap's fullscreen map.
+	showButton = true
+
+[sync]
+	#Keep JourneyMap and Diorama waypoints in sync. Links are kept while off.
+	enabled = true

@@ -1,0 +1,13 @@
+name = "[TACZ] LesRaisins Tactical Equipements"
+filename = "lrtactical-neoforge-1.21.1-0.4.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3131b5a815e02cc1c7eaaa4322797ff49e7b913e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9627914
+project-id = 1273094

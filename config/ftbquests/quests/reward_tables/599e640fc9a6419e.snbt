@@ -1,0 +1,183 @@
+{
+	icon: {
+		id: "celestech:holotablet"
+	}
+	id: "599E640FC9A6419E"
+	loot_size: 1
+	order_index: 60
+	rewards: [
+		{
+			count: 4
+			id: "06740188F19EE0AC"
+			item: {
+				count: 1
+				id: "celestech:ilmenite"
+			}
+			random_bonus: 4
+			weight: 2.0f
+		}
+		{
+			count: 4
+			id: "3DFA3AFB00347EBC"
+			item: {
+				count: 1
+				id: "celestech:pentlandite"
+			}
+			random_bonus: 4
+			weight: 2.0f
+		}
+		{
+			count: 4
+			id: "2F10B7D172E835BD"
+			item: {
+				count: 1
+				id: "celestech:spodumene"
+			}
+			random_bonus: 4
+			weight: 2.0f
+		}
+		{
+			count: 4
+			id: "24F3ADF1E79464E5"
+			item: {
+				count: 1
+				id: "celestech:iron_dust"
+			}
+			random_bonus: 4
+			weight: 2.0f
+		}
+		{
+			count: 4
+			id: "45EA4BEC0C0733C6"
+			item: {
+				count: 1
+				id: "celestech:copper_dust"
+			}
+			random_bonus: 4
+			weight: 2.0f
+		}
+		{
+			count: 4
+			id: "71E2F0C4150F2624"
+			item: {
+				count: 1
+				id: "celestech:coal_dust"
+			}
+			random_bonus: 4
+			weight: 2.0f
+		}
+		{
+			count: 2
+			id: "66A79A6C3C149F11"
+			item: {
+				count: 1
+				id: "celestech:lithium_dust"
+			}
+			random_bonus: 2
+			weight: 1.5f
+		}
+		{
+			count: 4
+			id: "25F7E8F48FF16C91"
+			item: {
+				count: 1
+				id: "celestech:copper_cable"
+			}
+			random_bonus: 4
+			weight: 2.0f
+		}
+		{
+			count: 4
+			id: "1B83DFBEA0816D58"
+			item: {
+				count: 1
+				id: "celestech:iron_pipe"
+			}
+			random_bonus: 4
+			weight: 1.5f
+		}
+		{
+			id: "7DDC12601B1B90E2"
+			item: {
+				count: 1
+				id: "celestech:copper_coil"
+			}
+			random_bonus: 1
+		}
+		{
+			count: 2
+			id: "72362289F414DE61"
+			item: {
+				count: 1
+				id: "celestech:invar_ingot"
+			}
+			random_bonus: 2
+			weight: 1.5f
+		}
+		{
+			count: 2
+			id: "4B0A0A3BBE5DB17E"
+			item: {
+				count: 1
+				id: "celestech:nickel_ingot"
+			}
+			random_bonus: 2
+			weight: 1.5f
+		}
+		{
+			count: 2
+			id: "558A65630863A0A6"
+			item: {
+				count: 1
+				id: "celestech:steel_ingot"
+			}
+			random_bonus: 2
+			weight: 1.5f
+		}
+		{
+			count: 2
+			id: "4DAAFAD63B0CD82E"
+			item: {
+				count: 1
+				id: "celestech:silicon"
+			}
+			random_bonus: 2
+			weight: 1.5f
+		}
+		{
+			id: "524D12DC26CF9AB3"
+			item: {
+				count: 1
+				id: "celestech:steel_plate"
+			}
+			random_bonus: 2
+		}
+		{
+			id: "7A36D0FD578BAF2A"
+			item: {
+				count: 1
+				id: "celestech:gold_dust"
+			}
+			random_bonus: 2
+			weight: 0.75f
+		}
+		{
+			id: "04E10955E4E9C3C0"
+			item: {
+				count: 1
+				id: "celestech:basic_circuit"
+			}
+			weight: 0.5f
+		}
+		{
+			id: "2AB52A32D18D8716"
+			item: {
+				count: 1
+				id: "celestech:stardust"
+			}
+			random_bonus: 1
+			weight: 0.5f
+		}
+	]
+	use_title: true
+}

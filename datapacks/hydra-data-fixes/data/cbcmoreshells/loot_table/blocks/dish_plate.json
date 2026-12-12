@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "cbcmoreshells:dish_plate"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "cbcmoreshells:blocks/dish_plate",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "cbcmoreshells:dish_plate"
+    }
+  ]
+}

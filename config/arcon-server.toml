@@ -1,0 +1,767 @@
+#Recipe progress per heated server tick. 2 halves processing time; 1 restores the original speed. Door animations are unchanged.
+# Default: 2
+# Range: 1 ~ 16
+industrialFurnaceProcessingSpeed = 2
+
+#Material compatibility; recipe/tag changes require a datapack reload after saving.
+[compatibility]
+
+	#Equivalent chemistry and form only. Save, then /reload; world generation affects new chunks only.
+	[compatibility.materials]
+		#Enable shared material inputs and exports. Save and /reload.
+		enableCrossModMaterials = true
+		#Accept equivalent external ingots in Arcon recipes. Save and /reload.
+		acceptExternalIngots = true
+		#Accept equivalent external plates/sheets in Arcon recipes. Save and /reload.
+		acceptExternalPlates = true
+		#Accept equivalent raw materials, ores and crushed ores. Save and /reload.
+		acceptExternalRawMaterials = true
+		#Accept equivalent pure dusts and coke, keeping alloys separate. Save and /reload.
+		acceptExternalOtherMaterials = true
+		#Publish Arcon materials to c tags. Save and /reload; other mods' tags remain intact.
+		exportArconMaterialsToCommonTags = true
+		#Enable external inputs in Arcon Create processing recipes, with collision protection. Save and /reload.
+		enableCreateProcessingCompatibility = true
+		#Extend verified hard-coded TFMG nickel smelting inputs without changing yields. Save and /reload.
+		enableExternalRecipeCompatibility = true
+		#Partition overlapping Arcon processing inputs and select one equivalent nickel press recipe. Save and /reload.
+		preventDuplicateProcessingRecipes = true
+
+	#Only managed equivalent nickel pressing results are selected; other processing inputs are partitioned.
+	[compatibility.recipes]
+		#DEFAULT/PREFER_ARCON keep Arcon nickel pressing output; PREFER_EXTERNAL selects the lowest-ID installed equivalent external recipe. Save and /reload.
+		#Allowed Values: DEFAULT, PREFER_ARCON, PREFER_EXTERNAL
+		outputPreference = "DEFAULT"
+
+	#Keep registry entries and existing chunks. Save, then /reload or restart before exploring new chunks.
+	[compatibility.oreGeneration]
+		#Generate Arcon ores in new chunks; never unregister blocks or edit existing chunks. Save and /reload.
+		enabled = true
+		#Skip an Arcon deposit only when its exact common ore tag contains an external block. Save and /reload.
+		avoidEquivalentExternalOres = false
+		#Generate chromite deposits. New chunks only; save and /reload.
+		chromium = true
+		#Generate wolframite deposits. New chunks only; save and /reload.
+		tungsten = true
+		#Generate manganese deposits, separately from magnesium. New chunks only; save and /reload.
+		manganese = true
+		#Generate bauxite deposits; bauxite is not pure aluminum. New chunks only; save and /reload.
+		bauxite = true
+		#Generate nickel deposits. New chunks only; save and /reload.
+		nickel = true
+		#Generate magnesite deposits. New chunks only; save and /reload.
+		magnesite = true
+		#Generate rutile deposits. New chunks only; save and /reload.
+		rutile = true
+		#Generate borate deposits. New chunks only; save and /reload.
+		borate = true
+
+#Work scheduling only; effects, damage and persistent physical bodies are retained.
+[performance]
+	#Shared read-only scan, candidate, graph and host query budget across dimensions; blast deadlines are never delayed for preparation.
+	# Default: 16384
+	# Range: 256 ~ 131072
+	cookoffPreparationOperationsPerTick = 16384
+	#Shared bounded thermal contact discovery across dimensions; no chunk loading.
+	# Default: 4096
+	# Range: 64 ~ 65536
+	thermalContactCellsPerTick = 4096
+	#Shared post-blast heat discovery work across server dimensions.
+	# Default: 16384
+	# Range: 64 ~ 131072
+	cookoffHeatDiscoveryNodesPerTick = 16384
+	#Shared thermal update budget; deferred records retain elapsed time.
+	# Default: 4096
+	# Range: 128 ~ 65536
+	thermalUpdatesPerTick = 4096
+	#Shared incremental contraption heat discovery work.
+	# Default: 4096
+	# Range: 128 ~ 65536
+	contraptionDiscoveryCellsPerTick = 4096
+	#Deferred CBC bomb explosions; no queued explosion is discarded.
+	# Default: 4
+	# Range: 1 ~ 32
+	bombDetonationsPerTick = 4
+	#Shared bomb removal/explosion work, preserving separated native lifecycle stages.
+	# Default: 8
+	# Range: 1 ~ 64
+	bombLifecycleOpsPerTick = 8
+
+#Ammunition ignition, local pressure venting and bounded detonation.
+[ammoCookoff]
+	#Orchestrate cook-off explosion audio only; ordinary CBC shell sounds are unchanged.
+	enableVehicleExplosionSounds = true
+	#Send one acoustic event to same-dimension listeners outside source chunk tracking.
+	enableDistantVehicleExplosionAudio = true
+	#Acoustic radius in blocks; never changes damage or loads chunks.
+	# Default: 2048
+	# Range: 256 ~ 4096
+	distantExplosionAudibleRadius = 2048
+	#Finite propagation delay scheduled on the client.
+	enableExplosionSoundDelay = true
+	#Acoustic propagation speed in blocks per second.
+	# Default: 343.0
+	# Range: 100.0 ~ 2000.0
+	explosionSoundSpeedBlocksPerSecond = 343.0
+	#Capped metal sounds on actual detachment and first high-force Rapier contact.
+	enableVehicleDebrisSounds = true
+	#Detach a bounded turret group only across a confirmed mount boundary.
+	enableTurretDetachment = true
+	#Multiplier of seeded strength-dependent turret release probability.
+	# Default: 1.0
+	# Range: 0.0 ~ 5.0
+	turretDetachmentChanceMultiplier = 1.0
+	#Applies only to the independent turret body, never to its parent hull.
+	# Default: 1.0
+	# Range: 0.0 ~ 3.0
+	turretLaunchImpulseMultiplier = 1.0
+	#Maximum added turret launch velocity in meters per second.
+	# Default: 12.0
+	# Range: 0.0 ~ 18.0
+	turretMaximumLaunchVelocity = 12.0
+	#Reference mass in actual Sable units; larger turret groups require stronger blasts for the same launch speed.
+	# Default: 16.0
+	# Range: 0.1 ~ 10000.0
+	turretReferenceMass = 16.0
+	#Exponent reducing launch velocity for mass above the configured reference.
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	turretMassScaling = 0.5
+	#Allow turrets heavier than the configured reference mass to launch.
+	enableHeavySublevelDisplacement = true
+	#Separate turret assembly limit. Oversized groups are rejected whole.
+	# Default: 256
+	# Range: 2 ~ 512
+	maximumTurretBlocks = 256
+	#Local soot radius independent from fire heat, particles and blast damage.
+	# Default: 4
+	# Range: 1 ~ 12
+	cookoffCharringRadius = 4
+	#Maximum additional soot near the ignition source; existing damage is retained.
+	# Default: 0.65
+	# Range: 0.0 ~ 1.0
+	cookoffCharringIntensity = 0.65
+	#Distance falloff exponent inside the local charring radius.
+	# Default: 1.0
+	# Range: 0.25 ~ 4.0
+	cookoffCharringFalloff = 1.0
+	#Server chooses one reaction per hit using a reproducible incident seed.
+	enableImmediateCookoffDetonation = true
+	#Base chance conditional on a successful ignition.
+	# Default: 0.1
+	# Range: 0.0 ~ 1.0
+	baseImmediateDetonationChance = 0.1
+	#Multiplies the immediate chance; failed ignition still produces no incident.
+	# Default: 1.0
+	# Range: 0.0 ~ 5.0
+	immediateDetonationChanceMultiplier = 1.0
+	#Upper bound of the conditional immediate reaction probability.
+	# Default: 0.6
+	# Range: 0.0 ~ 1.0
+	immediateDetonationMaxChance = 0.6
+	#Enable the entire system. Disabled incidents pause without consuming more ammunition.
+	enabled = true
+	#Use actual filler, propellant and fire potential. Reactive single rounds qualify; legacy quantity/fraction gates apply only when disabled.
+	dynamicCookoff = true
+	#Fire/heat multiplier for dynamic cookoff; does not add explosive filler.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	cookoffFireMultiplier = 1.0
+	#Fraction of propellant energy contributing to destructive pressure; kinetic cores have no HE filler.
+	# Default: 0.08
+	# Range: 0.0 ~ 2.0
+	propellantDestructionMultiplier = 0.08
+	#Conversion of total ammunition energy to the bounded blast curve.
+	# Default: 0.25
+	# Range: 0.001 ~ 10.0
+	cookoffEnergyScale = 0.25
+	#Sublinear energy/quantity exponent for the blast radius.
+	# Default: 0.4
+	# Range: 0.1 ~ 1.0
+	cookoffQuantityExponent = 0.4
+	#Minimum pre-multiplier blast strength, only for strictly positive reactive energy.
+	# Default: 0.35
+	# Range: 0.0 ~ 4.0
+	minimumCookoffStrength = 0.35
+	#Amplitude of the dynamic energy-to-blast curve; final radius cap still applies.
+	# Default: 0.45
+	# Range: 0.01 ~ 4.0
+	cookoffBlastCurveScale = 0.45
+	#Fire potential reaching full interior spread/intensity; smooth scaling from one round.
+	# Default: 16.0
+	# Range: 0.1 ~ 100000.0
+	cookoffFireReferenceEnergy = 16.0
+	#Legacy ignition quantity gate, used only when dynamicCookoff is disabled.
+	# Default: 1
+	# Range: 1 ~ 1000000
+	minimumAmmoItems = 1
+	#Legacy ammunition fraction gate, used only when dynamicCookoff is disabled.
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	minimumAmmoFraction = 0.5
+	#Support chests, barrels and shulker boxes.
+	vanillaContainers = true
+	#One incident per connected Item Vault, using its controller.
+	itemVaults = true
+	#Support extractable NeoForge item handlers. Storage blacklist takes precedence.
+	genericItemHandlers = true
+	#CBC cannon and autocannon impacts may ignite ammunition.
+	allowProjectileIgnition = true
+	#CBC shrapnel and fragments may ignite ammunition.
+	allowShrapnelIgnition = true
+	#Destructive CBC explosions may ignite storage they actually remove; proximity and KEEP impacts do not ignite it.
+	allowExplosionIgnition = true
+	#Allow vanilla and other mod explosions.
+	allowVanillaExplosionIgnition = true
+	#Nearby fire and lava may ignite loaded containers. Fire checks are budgeted.
+	allowFireIgnition = true
+	#Additional velocity/spin multiplier for CBC crate structural fragments and turrets. Does not suppress blow-out panel opening or fire/VFX.
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	cbcAmmoCrateCookoffImpulseMultiplier = 1.0
+	#Structural damage from CBC ammunition crates only. Does not scale ammunition, heat, fire, VFX, sound or the pressure-relief opening.
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	cbcAmmoCrateCookoffDamageMultiplier = 0.25
+	#Chance is adjusted by ammunition sensitivity, amount, impact severity and moisture.
+	# Default: 0.35
+	# Range: 0.0 ~ 1.0
+	baseIgnitionChance = 0.35
+	#Minimum ignition phase duration in loaded game ticks.
+	# Default: 40
+	# Range: 10 ~ 24000
+	cookoffMinDelay = 40
+	#Maximum ignition delay in ticks; never below the minimum.
+	# Default: 100
+	# Range: 10 ~ 24000
+	cookoffMaxDelay = 100
+	#Ticks from burning onset to final reaction. Pressure may shorten this.
+	# Default: 210
+	# Range: 20 ~ 24000
+	burningDuration = 210
+	#Loaded ticks per simulation step. Visuals interpolate on the client.
+	# Default: 5
+	# Range: 1 ~ 40
+	pressureSimulationInterval = 5
+	#Radius for cached interior-air and exterior-connection analysis. Structural blocks are barriers unless explicitly tagged.
+	# Default: 6
+	# Range: 2 ~ 12
+	ventSearchRadius = 6
+	#Shared node budget for interior and exterior flood fills. Unknown or unloaded space stays sealed.
+	# Default: 1024
+	# Range: 32 ~ 8192
+	ventSearchNodeLimit = 1024
+	#Ticks between cached vent searches; opening a hatch invalidates the result.
+	# Default: 40
+	# Range: 5 ~ 1200
+	ventRecheckInterval = 40
+	#Shared server-wide search budget; remaining incidents wait their turn.
+	# Default: 2
+	# Range: 1 ~ 16
+	maximumVentSearchesPerTick = 2
+	#Pressure can open doors, trapdoors and tagged blocks with an open property or a registered adapter.
+	enablePressureOpening = true
+	#Iron doors and trapdoors require twice the normal opening pressure.
+	forceIronVents = true
+	#Allow only tagged fragile blocks to break under pressure.
+	enablePressureBreaking = true
+	#Gameplay pressure needed to open a vent.
+	# Default: 2.0
+	# Range: 0.1 ~ 100.0
+	pressureOpenThreshold = 2.0
+	#Base threshold, increased by block blast resistance. Unbreakable blocks are excluded.
+	# Default: 5.0
+	# Range: 0.1 ~ 100.0
+	pressureBreakThreshold = 5.0
+	#Remove the struck storage member and allow custom structural detachment. Entity damage remains enabled.
+	finalBlockDamage = true
+	#Detach safe exterior vehicle panels and whole mobility components, with tags and optional generic fallback. CBC never destroys surrounding terrain for cook-off.
+	structuralDamage = true
+	#Render a separate connected interior fire field alongside exterior vent jets.
+	interiorFireEnabled = true
+	#Progression speed of fire along cached interior BFS distances.
+	# Default: 1.0
+	# Range: 0.25 ~ 3.0
+	interiorFireSpreadRate = 1.0
+	#Maximum compact interior anchors per incident; no emitter for every cell.
+	# Default: 12
+	# Range: 1 ~ 24
+	interiorFireMaxEmitters = 12
+	#Allow safe untagged exterior blocks of a Sable vehicle to detach; structural cores and inventories stay protected.
+	genericSurfaceDetachment = true
+	#For a strong blast, promote up to this many genuinely exposed weak candidates if normal scoring produced too few. Never bypass protection or component limits.
+	# Default: 3
+	# Range: 0 ~ 8
+	minimumCriticalDetachCount = 3
+	#Use bounded physical panel detachment during critical pressure when a safe boundary panel exists.
+	pressureCanDetachPanels = true
+	#Keep saved residual compartment fire and new vent plumes after the single final explosion.
+	postDetonationBurning = true
+	#Minimum loaded ticks of residual fire after detonation (15 seconds by default).
+	# Default: 300
+	# Range: 20 ~ 1200
+	postDetonationBurnMinTicks = 300
+	#Maximum loaded ticks of residual fire (30 seconds by default); no repeated explosion or fuel duplication.
+	# Default: 600
+	# Range: 20 ~ 1200
+	postDetonationBurnMaxTicks = 600
+	#Primary and secondary visual outlets per incident, sharing total flow.
+	# Default: 6
+	# Range: 1 ~ 8
+	maximumVisualVents = 6
+	#Use CBC shell blast wave, cloud, sound and entity damage. Disabling effects retains entity damage.
+	cbcExplosionEffects = true
+	#Allow exposed armor panels to detach in small connected clusters.
+	detachArmorPanels = true
+	#Detach bounded connected wheel and track components as a whole, never truncate an oversized component.
+	detachMobilityComponents = true
+	#Bounded structural blast radius; no complete vehicle scans.
+	# Default: 6
+	# Range: 1 ~ 8
+	structuralRadius = 6
+	#Maximum eligible blocks considered per blast.
+	# Default: 256
+	# Range: 16 ~ 512
+	maximumStructuralCandidates = 256
+	#Hard detached block limit per blast.
+	# Default: 256
+	# Range: 1 ~ 512
+	maximumDetachedBlocks = 256
+	#Maximum cluster plans per blast.
+	# Default: 8
+	# Range: 1 ~ 12
+	maximumDebrisClusters = 8
+	#Maximum blocks per armor or complete mobility cluster.
+	# Default: 8
+	# Range: 1 ~ 16
+	maximumBlocksPerDebrisCluster = 8
+	#Server-wide Sable assembly limit per tick, shared between dimensions.
+	# Default: 2
+	# Range: 1 ~ 4
+	maximumDebrisAssembliesPerTick = 2
+	#Per-level moving debris and queued cluster limit. Settled wreckage persists without using new detachment capacity.
+	# Default: 64
+	# Range: 1 ~ 128
+	maximumActiveDebris = 64
+	#Exposed armor detachment strength multiplier.
+	# Default: 1.0
+	# Range: 0.0 ~ 4.0
+	armorDetachmentMultiplier = 1.0
+	#Exposed wheel and track detachment strength multiplier.
+	# Default: 1.0
+	# Range: 0.0 ~ 4.0
+	mobilityDetachmentMultiplier = 1.0
+	#Maximum added radial velocity in Sable meters per second.
+	# Default: 18.0
+	# Range: 0.0 ~ 24.0
+	maximumDebrisBlastDeltaSpeed = 18.0
+	#Short gas-pressure pulse after separation, in loaded ticks. Zero disables it; never repeats after reload.
+	# Default: 6
+	# Range: 0 ~ 20
+	debrisPressureTicks = 6
+	#Finite gas momentum budget relative to the initial blast impulse. Total speed remains capped.
+	# Default: 1.0
+	# Range: 0.0 ~ 3.0
+	debrisPressureMultiplier = 1.0
+	#Maximum total debris world velocity in meters per second, including inherited vehicle motion.
+	# Default: 26.0
+	# Range: 0.0 ~ 48.0
+	maximumDebrisLinearSpeed = 26.0
+	#Maximum total angular velocity in radians per second.
+	# Default: 2.0
+	# Range: 0.0 ~ 8.0
+	maximumDebrisAngularSpeed = 2.0
+	#Create persistent physical fragments; disabling stops new detachments without deleting existing debris. No automatic item conversion.
+	persistentPhysicalDebris = true
+	#Quiet loaded ticks before reducing debris observation frequency. Sable owns physical sleeping and collision wake-up.
+	# Default: 60
+	# Range: 20 ~ 200
+	debrisSleepTicks = 60
+	#Overall CBC visual size, independent from entity and structural damage; hard visual radius cap 48.
+	# Default: 3.0
+	# Range: 0.25 ~ 3.0
+	explosionVisualScale = 3.0
+	#CBC blast-wave visual multiplier.
+	# Default: 2.0
+	# Range: 0.25 ~ 2.0
+	blastWaveVisualScale = 2.0
+	#CBC cloud visual multiplier.
+	# Default: 1.0
+	# Range: 0.25 ~ 2.0
+	explosionCloudVisualScale = 1.0
+	#CBC blast-wave sound volume multiplier.
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	explosionSoundScale = 1.0
+	#Custom detachment strength multiplier; CBC terrain damage stays disabled.
+	# Default: 2.0
+	# Range: 0.0 ~ 3.0
+	structuralDamageMultiplier = 2.0
+	#Survival player heat damage every ten ticks while touching active compartment fire or a real vent jet. Bypasses armor; fire resistance protects. Creative and spectator players are excluded.
+	# Default: 12.0
+	# Range: 0.0 ~ 40.0
+	playerFireDamage = 12.0
+	#Kill survival players inside the CBC blast radius at ammunition detonation, including armored players. Creative and spectators are excluded; zero entity damage disables it.
+	lethalPlayerDetonation = true
+	#CBC entity blast radius multiplier, bounded separately from visual size.
+	# Default: 1.0
+	# Range: 0.0 ~ 3.0
+	entityDamageMultiplier = 1.0
+	#Incident-local thermal exposure multiplier after the single detonation, fading with residual fire.
+	# Default: 5.0
+	# Range: 0.0 ~ 8.0
+	postDetonationHeatMultiplier = 5.0
+	#Post-blast gas/fire exposure radius only; ordinary armor fires and blast damage radius are unchanged.
+	# Default: 14
+	# Range: 2 ~ 32
+	postDetonationBurnRadius = 14
+	#Bounded post-blast gas exposure and connected hull conduction work. No chunk loads or scans of the whole vehicle.
+	# Default: 8192
+	# Range: 128 ~ 16384
+	postDetonationHeatNodeLimit = 8192
+	#Advance supported armor scorch states on exposed compartment boundaries; metal never becomes flammable wood.
+	postDetonationCharring = true
+	#Cached boundary surfaces per incident; scheduled heat work has a shared per-level budget.
+	# Default: 768
+	# Range: 1 ~ 1024
+	maximumHeatedSurfaces = 768
+	#Developer blast diagnostics: rejected candidates, exposure, mass, cluster sizes and clamped velocities.
+	structuralDebug = false
+	#When mobGriefing is false, disable pressure and explosion block changes.
+	respectMobGriefing = true
+	#Multiplier applied to the bounded composition-based blast curve (legacy square-root curve when dynamicCookoff is disabled).
+	# Default: 2.5
+	# Range: 0.0 ~ 4.0
+	finalExplosionMultiplier = 2.5
+	#Hard cap on the final explosion strength.
+	# Default: 14.0
+	# Range: 0.0 ~ 16.0
+	maximumExplosionRadius = 14.0
+	#Maximum amplification from poor venting; good venting reduces yield.
+	# Default: 1.5
+	# Range: 1.0 ~ 4.0
+	confinementExplosionMultiplier = 1.5
+	#Ignition multiplier for waterlogged storage and damp CBC ammunition.
+	# Default: 0.2
+	# Range: 0.0 ~ 1.0
+	waterProtectionMultiplier = 0.2
+	#Visual length and nearby entity heat damage multiplier.
+	# Default: 1.0
+	# Range: 0.0 ~ 3.0
+	jetStrength = 1.0
+	#Shared server-wide final explosion admission budget. Excess reactions are deferred.
+	# Default: 2
+	# Range: 1 ~ 8
+	maximumDetonationsPerTick = 2
+	#Maximum concurrent incidents per dimension, including saved incidents.
+	# Default: 32
+	# Range: 1 ~ 256
+	maximumActiveCookoffsPerLevel = 32
+	#Maximum tracked container positions checked for adjacent fire per tick. No inventory polling.
+	# Default: 64
+	# Range: 1 ~ 512
+	fireCheckBudget = 64
+	#Queue nearby storage checks after detonation; never recursively trigger incidents.
+	chainReaction = true
+	#Bounded radius used for queued checks of known nearby containers.
+	# Default: 6
+	# Range: 0 ~ 12
+	chainRadius = 6
+	#Item IDs classified as projectiles unless more specific tags exist.
+	ammunitionWhitelist = []
+	#Item IDs that never contribute to cook-off.
+	ammunitionBlacklist = []
+	#Block IDs permitting generic item-handler storage even when generic support is off.
+	containerWhitelist = []
+	#Block IDs excluded from this system. Blacklist has priority.
+	containerBlacklist = []
+	#Block IDs treated as open gas passages. Use tags for other vent categories.
+	ventWhitelist = []
+	#Block IDs that pressure cannot pass, open or break.
+	ventBlacklist = []
+
+	#Bounded compartment pressure relief; cosmetic material never reinforces a panel.
+	[ammoCookoff.blowoutPanels]
+		#Enable purpose-built blow-out panels.
+		enabled = true
+		#Only successfully ejected panels grant pressure relief.
+		reliefEnabled = true
+		#Keep panels out of CBC penetration ImpactExplosion terrain damage; direct hits and ordinary explosions remain effective.
+		protectFromCbcCollateral = true
+		#Allow panels above ammunition storage to open without a sealed compartment; enclosure quality still controls protection.
+		localStoragePlacement = true
+		#Include real clear roof openings alongside surviving panels; never create fragments from air.
+		countExteriorOpenings = true
+		#Fraction of detonation energy redirected by one fully open confirmed outlet. Partial outlet area scales this fraction; failed panel transfers give no protection.
+		# Default: 0.95
+		# Range: 0.0 ~ 0.99
+		ventEnergyAbsorption = 0.95
+		#Physical limit, in pixels. Always eight.
+		# Default: 8
+		# Range: 8 ~ 8
+		maxThickness = 8
+		#Reject blocked outward native/world corridors.
+		requireClearVentPath = true
+		#Require strong enclosing boundaries for maximum protection, not for local panel opening.
+		requireIsolation = true
+		#Require a supported edge for remote panels; panels directly above storage can open locally.
+		requireStructuralSupport = true
+		#Required outlet area relative to compartment cross-section and ammunition load.
+		# Default: 0.2
+		# Range: 0.05 ~ 2.0
+		minimumVentAreaRatio = 0.2
+		#Nonzero remaining pressure outside an isolated compartment.
+		# Default: 0.25
+		# Range: 0.05 ~ 0.9
+		successfulReliefDamageMultiplier = 0.25
+		#Minimum remaining pressure for an incomplete roof outlet.
+		# Default: 0.65
+		# Range: 0.1 ~ 1.0
+		partialReliefDamageMultiplier = 0.65
+		#Outward panel impulse; existing debris speed cap applies.
+		# Default: 1.0
+		# Range: 0.1 ~ 3.0
+		panelImpulseMultiplier = 1.0
+		#Incident analysis cap inside the shared preparation budget.
+		# Default: 512
+		# Range: 32 ~ 4096
+		maxAnalysisOpsPerTick = 512
+
+#Armor heating, corrosion and energy-conserving contact heat transfer.
+[armorThermal]
+	#Heating and coating damage speed multiplier. Ambient cooling is unchanged. Default: 2; use 10 for fast testing.
+	# Default: 2.0
+	# Range: 0.1 ~ 100.0
+	heatingSpeed = 2.0
+	#Corrosion and cooled dwell speed multiplier. Rust still requires cooling and no nearby heat source.
+	# Default: 4.0
+	# Range: 0.1 ~ 100.0
+	corrosionSpeed = 4.0
+	#Corrosion rate multiplier below the 75% visible scaling stage. Default 0.01 makes 25% and 50% scaled armor rust 100 times more slowly; 75% and 100% are unchanged.
+	# Default: 0.01
+	# Range: 1.0E-4 ~ 1.0
+	lightlyScaledCorrosionMultiplier = 0.01
+	#Fraction of temperature difference exchanged per second between touching armor blocks. Zero disables transfer; armor never creates heat.
+	# Default: 0.1
+	# Range: 0.0 ~ 0.25
+	contactConductivity = 0.1
+	#Fraction of CBC hardness and toughness lost to full scaling. 0 disables the penalty; 0.30 means 30%.
+	# Default: 0.3
+	# Range: 0.0 ~ 1.0
+	scaledProtectionLoss = 0.3
+	#Additional fraction of remaining CBC protection lost to full corrosion. Multiplicative after scaling: defaults retain 0.70 * 0.85 = 0.595.
+	# Default: 0.15
+	# Range: 0.0 ~ 1.0
+	rustProtectionLoss = 0.15
+	#Scale protection penalties by the visible 25/50/75/100% damage stage. False applies each full penalty as soon as that damage becomes visible.
+	protectionLossByStage = true
+
+#Reduced native Sable linear air damping from exposed armor. No change to contact friction or angular damping.
+[armorAerodynamics]
+	#Enable exposed aluminum/titanium armor air-damping compensation. Applies to moving Sable bodies; no extra lift.
+	enabled = true
+	#Linear air-damping reduction at full exposed aluminum coverage. Partial coverage is sampled by flight direction. 0.2 = 20%; 0 disables this material.
+	# Default: 0.2
+	# Range: 0.0 ~ 0.5
+	aluminumDragReduction = 0.2
+	#Linear air-damping reduction at full exposed titanium coverage. The two materials share coverage, rather than stacking bonuses. 0.2 = 20%.
+	# Default: 0.2
+	# Range: 0.0 ~ 0.5
+	titaniumDragReduction = 0.2
+
+#External sustained heat emissions. Explosions never create these automatically.
+[externalHeat]
+	#Enable external API emissions. Vanilla heat sources remain enabled.
+	enabled = true
+	#Maximum simultaneous API sources per dimension. Reuse an ID when renewing a source.
+	# Default: 128
+	# Range: 1 ~ 1024
+	maximumSources = 128
+	#Maximum API heating radius in blocks; bounded for local spatial queries.
+	# Default: 6.0
+	# Range: 0.25 ~ 6.0
+	maximumRadius = 6.0
+	#Maximum loaded game seconds per emission. Dynamic adapters should renew a short lease only while burning.
+	# Default: 3600.0
+	# Range: 0.05 ~ 86400.0
+	maximumDurationSeconds = 3600.0
+	#Maximum local cells checked per tick across all API sources. Lower limits delay discovery of nearby armor.
+	# Default: 2048
+	# Range: 64 ~ 16384
+	wakeCellBudget = 2048
+	#Heat output of always-hot blocks in arcon:thermal_sources. Tags heat adjacent armor only.
+	# Default: 0.035
+	# Range: 0.0 ~ 0.08
+	taggedHeatOutput = 0.035
+	#Heat output of always-hot blocks in arcon:strong_thermal_sources; takes precedence over the normal tag.
+	# Default: 0.06
+	# Range: 0.0 ~ 0.08
+	strongTaggedHeatOutput = 0.06
+	#Heat output of lava; applies independently of external API emissions.
+	# Default: 0.06
+	# Range: 0.0 ~ 0.08
+	lavaHeatOutput = 0.06
+	#Heat output of fire and soul fire.
+	# Default: 0.035
+	# Range: 0.0 ~ 0.08
+	fireHeatOutput = 0.035
+	#Heat output of a lit campfire; unlit campfires emit no heat.
+	# Default: 0.025
+	# Range: 0.0 ~ 0.08
+	campfireHeatOutput = 0.025
+
+#Global server rules for ERA impacts. Per-profile balance and derived level thresholds are supplied by datapacks.
+[dynamicProtection]
+	#Enable server-side ERA impact resolution.
+	enabled = true
+	#Global ERA effectiveness multiplier.
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	effectiveness = 1.0
+	#Allow data-defined catastrophic platform destruction.
+	destroyPlatforms = true
+	#Global catastrophic threshold multiplier.
+	# Default: 1.0
+	# Range: 0.1 ~ 100.0
+	catastrophicMultiplier = 1.0
+	#Use CBC mass and velocity for unclassified CBC munitions; otherwise pass through.
+	genericFallback = true
+	#Enable ERA diagnostic logging at DEBUG level.
+	debug = false
+
+#Collision-only unknown munition analysis; no ticking or world scans.
+[unknownProjectiles]
+	#Analyze only unprofiled projectiles at impact.
+	enabled = true
+	#Log one diagnostic per unknown type, plus linked effect classifications.
+	debug = false
+	#Read only bounded property getters; cache their discovery per class.
+	reflectionEnabled = true
+	#Maximum retained class getter plans and per-type diagnostics; never stores entities or worlds.
+	# Default: 256
+	# Range: 1 ~ 8192
+	typeCacheLimit = 256
+	#Maximum getter invocations for one unknown impact, including nested records.
+	# Default: 32
+	# Range: 1 ~ 256
+	maxPropertyReads = 32
+	#Maximum nested property-record depth, including the projectile root.
+	# Default: 3
+	# Range: 1 ~ 8
+	maxPropertyDepth = 3
+	#Maximum retained source contacts across server dimensions; oldest is evicted at the limit.
+	# Default: 128
+	# Range: 1 ~ 4096
+	maxContexts = 128
+	#Contact lifetime in server ticks; expired contacts cannot affect secondary payloads.
+	# Default: 3
+	# Range: 1 ~ 40
+	contextTtlTicks = 3
+	#Maximum correlated burst resolutions from one source impact.
+	# Default: 8
+	# Range: 1 ~ 128
+	maxEffectsPerContext = 8
+	#Global unknown extraction budget per server tick; excess impacts use legacy fallback.
+	# Default: 256
+	# Range: 1 ~ 8192
+	maxUnknownImpactsPerTick = 256
+	#Global cold class-discovery budget per server tick; missing evidence falls back safely.
+	# Default: 4
+	# Range: 1 ~ 128
+	maxReflectionDiscoveriesPerTick = 4
+	#Minimum score for automatic classification; lower confidence uses legacy fallback.
+	# Default: 0.65
+	# Range: 0.0 ~ 1.0
+	confidenceThreshold = 0.65
+	#Minimum score for HEAT, HEAP and advanced kinetic classifications.
+	# Default: 0.85
+	# Range: 0.0 ~ 1.0
+	highConfidence = 0.85
+	#Evidence score contributed by actual positive explosion power.
+	# Default: 0.7
+	# Range: 0.0 ~ 1.0
+	explosiveScore = 0.7
+	#Evidence score for a moving projectile with positive mass and no blast.
+	# Default: 0.7
+	# Range: 0.0 ~ 1.0
+	kineticScore = 0.7
+	#Evidence score for armor-piercing ballistic penetration.
+	# Default: 0.75
+	# Range: 0.0 ~ 1.0
+	penetratorScore = 0.75
+	#Evidence score for an explicit positive shaped-charge property.
+	# Default: 0.95
+	# Range: 0.0 ~ 1.0
+	shapedScore = 0.95
+	#Evidence score for an actual aligned, narrow burst with sufficient penetration.
+	# Default: 0.9
+	# Range: 0.0 ~ 1.0
+	directionalScore = 0.9
+	#Additional evidence score for sabot, fins/caliber, or radial fragments.
+	# Default: 0.3
+	# Range: 0.0 ~ 1.0
+	structuralScore = 0.3
+	#Weak tie-breaker after independent physical evidence; a name alone never classifies.
+	# Default: 0.03
+	# Range: 0.0 ~ 0.2
+	nameScore = 0.03
+	#Minimum native ballistic penetration for AP/APHE evidence (CBC property units).
+	# Default: 2.0
+	# Range: 0.01 ~ 10000.0
+	armorPenetration = 2.0
+	#Minimum native penetration for SAP evidence below the AP threshold.
+	# Default: 1.5
+	# Range: 0.01 ~ 10000.0
+	sapPenetration = 1.5
+	#Minimum speed in blocks/tick for APFSDS evidence, also requiring fins and caliber.
+	# Default: 5.0
+	# Range: 0.01 ~ 1000.0
+	advancedSpeed = 5.0
+	#Minimum native ballistic penetration for APFSDS evidence.
+	# Default: 5.0
+	# Range: 0.01 ~ 10000.0
+	advancedPenetration = 5.0
+	#Maximum exposed projectile diameter in blocks for fin-stabilized dart evidence.
+	# Default: 0.1
+	# Range: 0.001 ~ 10.0
+	smallCaliber = 0.1
+	#Maximum native CBC cone spread for shaped-charge evidence.
+	# Default: 0.15
+	# Range: 0.0 ~ 1.0
+	narrowSpread = 0.15
+	#Minimum secondary burst ballistic penetration for shaped-charge evidence.
+	# Default: 2.0
+	# Range: 0.01 ~ 10000.0
+	minimumJetPenetration = 2.0
+	#Minimum cosine between secondary velocity and the source flight axis.
+	# Default: 0.9
+	# Range: 0.0 ~ 1.0
+	axisAlignment = 0.9
+	#Multiplier for observed native explosion power passed to existing ERA rules.
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	blastScale = 1.0
+	#Multiplier for the estimated penetrating burst strength passed to existing ERA rules.
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	jetScale = 1.0
+	#Exponent for diminishing returns of secondary count in the jet-strength estimate.
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	jetCountExponent = 0.5
+	#Minimum resulting threat magnitude accepted by the analyzer; ERA activation rules still apply.
+	# Default: 0.0
+	# Range: 0.0 ~ 100.0
+	minimumThreat = 0.0
+	#Maximum secondary/explosion distance from the original world impact, in blocks.
+	# Default: 2.0
+	# Range: 0.01 ~ 16.0
+	contextRadius = 2.0
+	#Minimum radial CBC cone spread for fragmentation evidence.
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	fragmentSpread = 0.5
+	#Minimum secondary count for fragmentation evidence.
+	# Default: 8
+	# Range: 1 ~ 1024
+	minimumFragments = 8

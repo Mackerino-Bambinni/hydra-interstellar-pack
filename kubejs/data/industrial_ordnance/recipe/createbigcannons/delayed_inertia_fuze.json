@@ -1,0 +1,22 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": false,
+  "category": "misc",
+  "result": {
+    "count": 1,
+    "id": "createbigcannons:delayed_inertia_fuze"
+  },
+  "key": {
+    "A": {
+      "item": "createbigcannons:timed_fuze"
+    },
+    "B": {
+      "item": "createbigcannons:inertia_fuze"
+    }
+  },
+  "pattern": [
+    "AB ",
+    "   ",
+    "   "
+  ]
+}

@@ -1,0 +1,13 @@
+name = "Mianbao's NewModernWarfare"
+filename = "mianbaos_modernwarfare-2.7.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f1a172e891745c29488556b47516698d428785bf"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10028550
+project-id = 1619723

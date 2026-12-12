@@ -1,0 +1,22 @@
+{
+    "type":  "create:mechanical_crafting",
+    "category":  "misc",
+    "result":  {
+                   "id":  "cbc_enhanced_shells:small_missile_incendiary_mk5",
+                   "count":  4
+               },
+    "accept_mirrored":  false,
+    "key":  {
+                "M":  {
+                          "item":  "cbc_enhanced_shells:small_missile_incendiary_mk4"
+                      },
+                "C":  {
+                          "item":  "minecraft:diamond_block"
+                      }
+            },
+    "pattern":  [
+                    " M ",
+                    "MCM",
+                    " M "
+                ]
+}

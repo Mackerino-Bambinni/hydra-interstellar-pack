@@ -1,0 +1,22 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": false,
+  "category": "misc",
+  "result": {
+    "id": "cbc_enhanced_shells:heavy_missile_mk2",
+    "count": 1
+  },
+  "key": {
+    "A": {
+      "item": "cbc_enhanced_shells:heavy_missile_mk1"
+    },
+    "B": {
+      "item": "createbigcannons:cast_iron_ingot"
+    }
+  },
+  "pattern": [
+    "AB ",
+    "   ",
+    "   "
+  ]
+}

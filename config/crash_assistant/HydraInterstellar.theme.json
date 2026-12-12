@@ -1,0 +1,63 @@
+{
+  "name": "Hydra Interstellar",
+  "dark": true,
+  "author": "Hydra Interstellar",
+  "ui": {
+    "*": {
+      "background": "#1a0f33",
+      "foreground": "#f2e9ff",
+      "accentColor": "#e8b64c",
+      "selectionBackground": "#6b3fb5",
+      "selectionForeground": "#ffffff",
+      "selectionInactiveBackground": "#3a1f6b",
+      "borderColor": "#6b4214",
+      "separatorColor": "#3a2a50",
+      "disabledForeground": "#8a7aa6",
+      "focusColor": "#5ee6d4",
+      "focusedBorderColor": "#5ee6d4",
+      "hoverBackground": "#2a1a4a",
+      "inactiveBackground": "#150c29",
+      "inactiveForeground": "#a99bc4"
+    },
+    "Panel": {
+      "background": "#1a0f33"
+    },
+    "TextArea.background": "#120a24",
+    "TextPane.background": "#120a24",
+    "EditorPane.background": "#120a24",
+    "TextField.background": "#120a24",
+    "List.background": "#150c29",
+    "Table.background": "#150c29",
+    "ScrollPane.background": "#150c29",
+    "Viewport.background": "#150c29",
+    "Button": {
+      "background": "#2a1a4a",
+      "foreground": "#f2e9ff",
+      "borderColor": "#b07a2c",
+      "hoverBorderColor": "#e8b64c",
+      "focusedBorderColor": "#5ee6d4",
+      "arc": 6,
+      "default.background": "#6b4214",
+      "default.foreground": "#fff1b8",
+      "default.borderColor": "#e8b64c"
+    },
+    "Component": {
+      "arc": 6,
+      "focusWidth": 1
+    },
+    "TitlePane.background": "#120a24",
+    "TitlePane.foreground": "#e8b64c",
+    "MenuBar.background": "#120a24",
+    "PopupMenu.background": "#1a0f33",
+    "ToolTip.background": "#2a1a4a",
+    "ScrollBar.thumb": "#6b4214",
+    "ScrollBar.hoverThumbColor": "#b07a2c",
+    "ScrollBar.track": "#150c29",
+    "Hyperlink.linkColor": "#5ee6d4",
+    "Component.linkColor": "#5ee6d4",
+    "TabbedPane.underlineColor": "#e8b64c",
+    "TabbedPane.selectedBackground": "#2a1a4a",
+    "ProgressBar.foreground": "#5ee6d4",
+    "ProgressBar.background": "#2a1a4a"
+  }
+}

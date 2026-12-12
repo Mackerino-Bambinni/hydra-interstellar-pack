@@ -1,0 +1,13 @@
+name = "Minecolonies Armed Raiders [TaCZ]"
+filename = "minecolonies_armed_raiders-0.8.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "76805fe61e80f62c9b97c65d125597e77cfa1fbd"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9620166
+project-id = 1806042

@@ -1,0 +1,1533 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "celestech"
+	group: "2B51AC12041E3F89"
+	icon: {
+		id: "celestech:holotablet"
+	}
+	id: "70ABA44AB58BE8BE"
+	images: [ ]
+	order_index: 11
+	quest_links: [ ]
+	quests: [
+		{
+			id: "4931B830A7793C76"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "23BAF405994CE2ED"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "56F1B89B850229A2"
+				item: { count: 1, id: "celestech:holotablet" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.8125d
+		}
+		{
+			dependencies: ["4931B830A7793C76"]
+			id: "7FD09DF3B9119878"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0810C3536A08C405"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "celestech:misiones/menas"
+				criterion: ""
+				id: "6D2D51EE4004B871"
+				type: "advancement"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4931B830A7793C76"]
+			id: "553EB263170CEA32"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6ABCB8A33125D92A"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				id: "10A18D1E8E77D744"
+				item: { count: 1, id: "celestech:neural_visor" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4931B830A7793C76"]
+			id: "7CCC6B2AA60ACD77"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6D389E02180EBE4B"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				id: "316708114354A3C2"
+				item: { count: 1, id: "celestech:thermoelectric_generator" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 5.625d
+		}
+		{
+			dependencies: ["7CCC6B2AA60ACD77"]
+			id: "2FCD7A2CDF73CACA"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6387846A6DD780FB"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7F18D944E0F09611"
+				item: { count: 1, id: "celestech:resonant_pulverizer" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7CCC6B2AA60ACD77"]
+			id: "634DFCFD998C21D2"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6519B6517D63D0C3"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5634FECBE28FAED9"
+				item: { count: 1, id: "celestech:copper_cable" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["7CCC6B2AA60ACD77"]
+			id: "4770BA9077CC76F4"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1F964C7880B44B45"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6C293BCEEA99B5C1"
+				item: { count: 1, id: "celestech:plasma_arc_furnace" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 8.25d
+		}
+		{
+			dependencies: ["4770BA9077CC76F4"]
+			id: "2620F2AA0B5A3774"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "48C8B97D3066ADD9"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "celestech:misiones/acero"
+				criterion: ""
+				id: "02D532CA050E3FC7"
+				type: "advancement"
+			}]
+			x: 7.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["4770BA9077CC76F4"]
+			id: "2EFDFA2928DB55DE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7B64AD217EDCC9E5"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "celestech:misiones/silicio"
+				criterion: ""
+				id: "713373322E244B84"
+				type: "advancement"
+			}]
+			x: 7.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["2620F2AA0B5A3774"]
+			id: "0CC08FF27A45838C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "413BEC6B365E8511"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				id: "49C32ADEFF7D4988"
+				item: { count: 1, id: "celestech:magnetic_rolling_mill" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["0CC08FF27A45838C"]
+			id: "30B92F1C1F781548"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4EF8888A3D448D45"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				id: "32558BCAA1954476"
+				item: { count: 1, id: "celestech:steel_pipe" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["30B92F1C1F781548"]
+			id: "45930D4FAC24D835"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "66301A85A2BACB65"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				id: "107F81F10D7445C1"
+				item: { count: 1, id: "celestech:insulated_pipe" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["7CCC6B2AA60ACD77"]
+			id: "231A026F7402B700"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "216EF947150896B7"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0D7997FF54BF27CA"
+				item: { count: 1, id: "celestech:tracking_antenna" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["231A026F7402B700"]
+			id: "78F05C34635C52CA"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7D555FDD8F47AA6E"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "celestech:misiones/meteorito_fijado"
+				criterion: ""
+				id: "1FE68A278E3C3464"
+				type: "advancement"
+			}]
+			x: 7.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["78F05C34635C52CA"]
+			id: "471DB47D69D513DE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "21F941B794A70EC2"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7A9ED594BCBAE9C0"
+				item: { count: 1, id: "celestech:presolar_grain" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0CC08FF27A45838C"]
+			id: "55E53E67689595B4"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "117B5AC4D84CA034"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "378CEC54A7E058C2"
+				item: { count: 1, id: "celestech:structure_assembler" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["55E53E67689595B4"]
+			id: "00A9F8273B302A60"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6B9175E55275A47E"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "celestech:misiones/fabricador"
+				criterion: ""
+				id: "13D8E3269C483BA7"
+				type: "advancement"
+			}]
+			x: 7.5d
+			y: 16.5d
+		}
+		{
+			dependencies: ["00A9F8273B302A60"]
+			id: "43FBEA8D0992BB57"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "74129890A785F571"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7422E709A0BC798D"
+				item: { count: 1, id: "celestech:basic_circuit" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["43FBEA8D0992BB57"]
+			id: "7377BFB2882C9E13"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "257065EA83A6749E"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				id: "08B08775A9E6444D"
+				item: { count: 1, id: "celestech:structure_loader" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 16.5d
+		}
+		{
+			dependencies: ["7377BFB2882C9E13"]
+			id: "06E6983D42EF17D2"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "33936A4B66C6F776"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2EF78E3DB77D47A1"
+				item: { count: 1, id: "celestech:chip_bank" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["06E6983D42EF17D2"]
+			id: "6122D822F1D49343"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "23FD8A2300F66A1A"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5C735F3DD0A84F46"
+				item: { count: 1, id: "celestech:speed_chip_1" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["7377BFB2882C9E13"]
+			id: "23733BA0984C9412"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "49D98D5380BEAA58"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "celestech:misiones/banco_energia"
+				criterion: ""
+				id: "242A5A98400AA18F"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["7377BFB2882C9E13"]
+			id: "477671D19C1D1211"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0AFE348EBC3B6E97"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "celestech:misiones/panel_solar"
+				criterion: ""
+				id: "32797C5654747939"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["7377BFB2882C9E13"]
+			id: "4885E154230C5472"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "73405AB891191207"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0CCB005F5AC61039"
+				item: { count: 1, id: "celestech:water_pump" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["4885E154230C5472"]
+			id: "3DB2BCE3D96A5261"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5C45A5E1A40B7D2E"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				id: "42ADA557DB73D224"
+				item: { count: 1, id: "celestech:pem_electrolyzer" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 16.5d
+		}
+		{
+			dependencies: ["3DB2BCE3D96A5261"]
+			id: "056AEC22CC19CF64"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "20D2A9CB64E9A732"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2F3F488D27DFDB4E"
+				item: { count: 1, id: "celestech:cryogenizer" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["7377BFB2882C9E13"]
+			id: "3C67DBD4A90C6C09"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "15FA2EADE3F79C5B"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				id: "463D6C0A58BB1EE8"
+				item: { count: 1, id: "celestech:air_intake" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["3C67DBD4A90C6C09"]
+			id: "6C9265DD60AA26F5"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "69BBCB71E55CE1D2"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6787198FC8FF069C"
+				item: { count: 1, id: "celestech:gas_centrifuge" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 18.0d
+		}
+		{
+			dependencies: ["6C9265DD60AA26F5"]
+			id: "097DCBD56CACBA32"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7F498D6EACE320C6"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "celestech:misiones/titanio"
+				criterion: ""
+				id: "7BC7502B902E12DA"
+				type: "advancement"
+			}]
+			x: -5.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["7377BFB2882C9E13"]
+			id: "25853AEEF7611D53"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4338CEB8AA0D4023"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1918DC946E7C807D"
+				item: { count: 1, id: "celestech:containment_cell_1" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["7377BFB2882C9E13"]
+			id: "50B2295FBEDF8910"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2F64645F6B971499"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3CE7D3AF1A555A44"
+				item: { count: 1, id: "celestech:implant_table" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 21.0d
+		}
+		{
+			dependencies: ["50B2295FBEDF8910"]
+			id: "0FB00F3C1EF2B55F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2E84A2A16A5E9904"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "celestech:misiones/silla_cirugia"
+				criterion: ""
+				id: "475E28C79B0528FE"
+				type: "advancement"
+			}]
+			x: -2.5d
+			y: 21.0d
+		}
+		{
+			dependencies: ["7377BFB2882C9E13"]
+			id: "55D6531BD40A1008"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "188D9F7584382697"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "celestech:misiones/radar"
+				criterion: ""
+				id: "2860289B310EEF77"
+				type: "advancement"
+			}]
+			x: 2.5d
+			y: 24.0d
+		}
+		{
+			dependencies: ["55D6531BD40A1008"]
+			id: "2E535E9761738472"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0EC0E29CEF1FC09F"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				id: "61801A23C708C59E"
+				item: { count: 1, id: "celestech:star_tablet" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 24.0d
+		}
+		{
+			dependencies: ["2E535E9761738472"]
+			id: "35970F2DE01915EF"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "12D4A82C05C7F694"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "celestech:misiones/estrella_analizada"
+				criterion: ""
+				id: "3CF773C9EFF51E7C"
+				type: "advancement"
+			}]
+			x: 7.5d
+			y: 24.0d
+		}
+		{
+			dependencies: ["35970F2DE01915EF"]
+			id: "2E0759835FCBD330"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1B54A3F49329D574"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "celestech:misiones/canon"
+				criterion: ""
+				id: "6D33589854BE6FE5"
+				type: "advancement"
+			}]
+			x: 10.0d
+			y: 24.0d
+		}
+		{
+			dependencies: ["2E0759835FCBD330"]
+			id: "6455285DBB40DABA"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7306C0B96F6657A8"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "celestech:misiones/estrella_deshecha"
+				criterion: ""
+				id: "57581209D5184C2E"
+				type: "advancement"
+			}]
+			x: 12.5d
+			y: 24.0d
+		}
+		{
+			dependencies: ["6455285DBB40DABA"]
+			id: "512E8E7918464533"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6EFC3C10572B9A75"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				id: "25A0231FB6B1AD91"
+				item: { count: 1, id: "celestech:stellar_matter" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 24.0d
+		}
+		{
+			dependencies: ["512E8E7918464533"]
+			id: "39C584865240FEAB"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "611F1818E86CA026"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "celestech:misiones/condensador"
+				criterion: ""
+				id: "22AA362BA85D2BDA"
+				type: "advancement"
+			}]
+			x: 17.5d
+			y: 24.0d
+		}
+		{
+			dependencies: ["39C584865240FEAB"]
+			id: "4B0DD93719582E44"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2B79284886B5EB1B"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				id: "405822A475029286"
+				item: { count: 1, id: "celestech:nebula_core" }
+				type: "item"
+			}]
+			x: 20.0d
+			y: 24.0d
+		}
+		{
+			dependencies: ["4B0DD93719582E44"]
+			id: "301EB8F9DF9409C1"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3F59407C334D0691"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "celestech:misiones/forja"
+				criterion: ""
+				id: "752536B77EDE64F1"
+				type: "advancement"
+			}]
+			x: 22.5d
+			y: 24.0d
+		}
+		{
+			dependencies: ["301EB8F9DF9409C1"]
+			id: "6651A75099CCF23A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "75403A74D82B4F9C"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				advancement: "celestech:misiones/astro_forjado"
+				criterion: ""
+				id: "265165DA40B0E4FA"
+				type: "advancement"
+			}]
+			x: 25.0d
+			y: 24.0d
+		}
+		{
+			dependencies: ["6651A75099CCF23A"]
+			id: "2E5B173FB66BD799"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0CAF84B69E9EBB5B"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "celestech:misiones/reactor"
+				criterion: ""
+				id: "029348E1904C8681"
+				type: "advancement"
+			}]
+			x: 27.5d
+			y: 24.0d
+		}
+		{
+			dependencies: ["2E5B173FB66BD799"]
+			id: "21E9032600D293DF"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "66D23CEBAF2903C0"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				advancement: "celestech:misiones/energia_astro"
+				criterion: ""
+				id: "55D9F88AF6A4BAB5"
+				type: "advancement"
+			}]
+			x: 30.0d
+			y: 24.0d
+		}
+		{
+			dependencies: ["6651A75099CCF23A"]
+			id: "0531D767B4C67A7B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3588B9C7B899512D"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "celestech:misiones/fundicion"
+				criterion: ""
+				id: "69245D6129B9780B"
+				type: "advancement"
+			}]
+			x: 25.0d
+			y: 28.453125d
+		}
+		{
+			dependencies: ["0531D767B4C67A7B"]
+			id: "6E574B9887BE7749"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "467D6F54C5F43630"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				id: "29E999D1B34A5E5F"
+				item: { count: 1, id: "celestech:solar_alloy" }
+				type: "item"
+			}]
+			x: 22.5d
+			y: 28.453125d
+		}
+		{
+			dependencies: ["6E574B9887BE7749"]
+			id: "366883BDA843751C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "66B379F14C944FC7"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "celestech:misiones/radar_2"
+				criterion: ""
+				id: "4C73C91850DE851C"
+				type: "advancement"
+			}]
+			x: 20.0d
+			y: 27.0d
+		}
+		{
+			dependencies: ["366883BDA843751C"]
+			id: "631E88D5C435A058"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3982BA8121263BF6"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				id: "52A6807C61973B57"
+				item: { count: 1, id: "celestech:minor_body_tracking_chip" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: 27.0d
+		}
+		{
+			dependencies: ["631E88D5C435A058"]
+			id: "42EA416C868E80CE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2E2139D858F9E628"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				id: "59EE14ACFC56C1CD"
+				item: { count: 1, id: "celestech:mission_tablet" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 27.0d
+		}
+		{
+			dependencies: ["5C3681CFB15670B2"]
+			id: "43EC55D4A1A885F3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2764BB1016EBAF5D"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6D65C48FD324E608"
+				item: { count: 1, id: "celestech:advanced_neural_visor" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 30.0d
+		}
+		{
+			dependencies: ["6E574B9887BE7749"]
+			id: "2F4C498CC6809ABF"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "34CEF42F52B11377"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "celestech:misiones/tier_2"
+				criterion: ""
+				id: "6EE15A0E86C805AA"
+				type: "advancement"
+			}]
+			x: 20.0d
+			y: 29.90625d
+		}
+		{
+			dependencies: ["2F4C498CC6809ABF"]
+			id: "484F667E2C9836E7"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "046247856DE27EE7"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2E4C6DBCCD501CF0"
+				item: { count: 1, id: "celestech:containment_cell_2" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: 28.5d
+		}
+		{
+			dependencies: ["2F4C498CC6809ABF"]
+			id: "5C3681CFB15670B2"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "39D9AFE5B6AE08BD"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				id: "05DFE2F921D152DD"
+				item: { count: 1, id: "celestech:moissanite_lens" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: 31.3125d
+		}
+		{
+			dependencies: ["5C3681CFB15670B2"]
+			id: "5625AEEF802CB54C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6F6827B13788F643"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0DAFCF23FE4E2A6C"
+				item: { count: 1, id: "celestech:degenerate_matter" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 32.625d
+		}
+		{
+			dependencies: ["5625AEEF802CB54C"]
+			id: "62C87387181039D9"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "440E45A6D61E4B5B"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "celestech:misiones/placa_degenerada"
+				criterion: ""
+				id: "23414DC0D84B19CE"
+				type: "advancement"
+			}]
+			x: 12.5d
+			y: 32.625d
+		}
+		{
+			dependencies: ["62C87387181039D9"]
+			id: "5FB3C4946816E0C5"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "52AB569F4769C79F"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3840EECF3E11863B"
+				item: { count: 1, id: "celestech:containment_cell_3" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 31.5d
+		}
+		{
+			dependencies: ["5FB3C4946816E0C5"]
+			id: "7F2FCE08AF919FEC"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "231CCA22AA86499F"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				id: "65F0E43E241A6051"
+				item: { count: 1, id: "celestech:containment_cell_4" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 31.5d
+		}
+		{
+			dependencies: ["7F2FCE08AF919FEC"]
+			id: "3EE27A0E0DBBBFAB"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "795158764801AFBE"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5D1D3303D70C1687"
+				item: { count: 1, id: "celestech:containment_cell_5" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 31.5d
+		}
+		{
+			dependencies: ["62C87387181039D9"]
+			id: "6907E58ABB6C3781"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "56485F65CE1CDC12"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "celestech:misiones/tier_3"
+				criterion: ""
+				id: "6C40DB8C9860DBAC"
+				type: "advancement"
+			}]
+			x: 10.0d
+			y: 33.75d
+		}
+		{
+			dependencies: ["6907E58ABB6C3781"]
+			id: "2E36F24EF1E56590"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2B687838C989BB68"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7DE76B37FC3ED16D"
+				item: { count: 1, id: "celestech:technetium_rod" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 33.75d
+		}
+		{
+			dependencies: ["2E36F24EF1E56590"]
+			id: "1DDF30B75ACF0671"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "57DC06FD7D1DF2DE"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				id: "360467200C2F11E8"
+				item: { count: 1, id: "celestech:stellar_diamond" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 33.75d
+		}
+		{
+			dependencies: ["1DDF30B75ACF0671"]
+			id: "628464054584258B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "66D4B2047E1A6A56"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0B86A47EB95B5E66"
+				item: { count: 1, id: "celestech:iridium_alloy" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 33.75d
+		}
+		{
+			dependencies: ["628464054584258B"]
+			id: "6E21D8790386A154"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2B7764413ADE44B7"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "celestech:misiones/tier_4"
+				criterion: ""
+				id: "4DC9F1236357FB05"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 33.0d
+		}
+		{
+			dependencies: ["628464054584258B"]
+			id: "1CFF6A8205BFE008"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "09FF7C1674003415"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1275136D74AA138A"
+				item: { count: 1, id: "celestech:iridium_pipe" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 34.5d
+		}
+		{
+			dependencies: ["6907E58ABB6C3781"]
+			id: "7CAB53587C3D2F02"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0FF8E8B2D987589B"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "celestech:misiones/crisol"
+				criterion: ""
+				id: "0F7D728308278810"
+				type: "advancement"
+			}]
+			x: 10.0d
+			y: 39.75d
+		}
+		{
+			dependencies: ["7CAB53587C3D2F02"]
+			id: "5630FF0A63C6C3E6"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "222FD20EAFF72939"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "celestech:misiones/supernova"
+				criterion: ""
+				id: "05C10DD44022BF5A"
+				type: "advancement"
+			}]
+			x: 12.5d
+			y: 39.75d
+		}
+		{
+			dependencies: ["5630FF0A63C6C3E6"]
+			id: "770A1A5EE4E828E2"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "60489253C1B94761"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0F2F329CEE37048E"
+				item: { count: 1, id: "celestech:neutronium" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 39.75d
+		}
+		{
+			dependencies: ["770A1A5EE4E828E2"]
+			id: "7DC4A652E17B62BF"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1306CA2326F0EC70"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2A4FAB615328276F"
+				item: { count: 1, id: "celestech:superconductor" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: 39.75d
+		}
+		{
+			dependencies: ["7DC4A652E17B62BF"]
+			id: "24C7ADED8F98958B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1BD0F25FD53C5370"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5C368B9DFBA652FF"
+				item: { count: 1, id: "celestech:quantum_circuit" }
+				type: "item"
+			}]
+			x: 20.0d
+			y: 37.5d
+		}
+		{
+			dependencies: ["24C7ADED8F98958B"]
+			id: "1B8B0748B0549553"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "278C335D7B4BD85C"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				id: "11467905B2E828BB"
+				item: { count: 1, id: "celestech:quasar_crown" }
+				type: "item"
+			}]
+			x: 22.5d
+			y: 37.5d
+		}
+		{
+			dependencies: ["7DC4A652E17B62BF"]
+			id: "64FCEC665018F3F8"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7066D530B3CA95A7"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "celestech:misiones/colector"
+				criterion: ""
+				id: "7C4B1FEB5A1C99B7"
+				type: "advancement"
+			}]
+			x: 20.0d
+			y: 39.0d
+		}
+		{
+			dependencies: ["64FCEC665018F3F8"]
+			id: "0D9894E18323F313"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3AE40ED0902D8020"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "celestech:misiones/compactador"
+				criterion: ""
+				id: "2E013D6047A2B261"
+				type: "advancement"
+			}]
+			x: 22.5d
+			y: 39.0d
+		}
+		{
+			dependencies: ["0D9894E18323F313"]
+			id: "6F3581205A9F2464"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "089EAC81E278A981"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "celestech:misiones/inyector"
+				criterion: ""
+				id: "26CD050614BB9BC1"
+				type: "advancement"
+			}]
+			x: 25.0d
+			y: 39.0d
+		}
+		{
+			dependencies: ["7DC4A652E17B62BF"]
+			id: "3B7CBAFCDBECCDB1"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "540A90D0BEAFCE9C"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "celestech:misiones/estabilizador"
+				criterion: ""
+				id: "2912F4FE28EE0765"
+				type: "advancement"
+			}]
+			x: 20.0d
+			y: 40.5d
+		}
+		{
+			dependencies: ["3B7CBAFCDBECCDB1"]
+			id: "09B956BE75DA524D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "029B768ACCF2D568"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "celestech:misiones/colapsador"
+				criterion: ""
+				id: "76C0964BE7FF4CA4"
+				type: "advancement"
+			}]
+			x: 22.5d
+			y: 40.5d
+		}
+		{
+			dependencies: ["09B956BE75DA524D"]
+			id: "29A6A4B43DE4D8D6"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6AA5C736C7BF1880"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				advancement: "celestech:misiones/penrose"
+				criterion: ""
+				id: "4228CEE77101D4F1"
+				type: "advancement"
+			}]
+			x: 25.0d
+			y: 40.5d
+		}
+		{
+			dependencies: ["29A6A4B43DE4D8D6"]
+			id: "4EB171896A835D27"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "58E8D682D0B80E28"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				advancement: "celestech:misiones/cuasar"
+				criterion: ""
+				id: "18807A7ED1F5C2F0"
+				type: "advancement"
+			}]
+			x: 27.5d
+			y: 40.5d
+		}
+		{
+			dependencies: ["7DC4A652E17B62BF"]
+			id: "0C8256F90BC95F5F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "21A9971BA8CD9ECB"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				advancement: "celestech:misiones/tier_5"
+				criterion: ""
+				id: "79E43BF70F079102"
+				type: "advancement"
+			}]
+			x: 20.0d
+			y: 42.0d
+		}
+		{
+			dependencies: ["3EE27A0E0DBBBFAB"]
+			id: "296423D364C95859"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "681652D6F0DE252F"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				id: "11938CD39DC80C24"
+				item: { count: 1, id: "celestech:singularity_cell" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 31.5d
+		}
+		{
+			dependencies: ["056AEC22CC19CF64"]
+			id: "2B51FDD9BA6821A2"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "73BBDBE21715ABCC"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "celestech:misiones/astillero"
+				criterion: ""
+				id: "1E9813CACE467932"
+				type: "advancement"
+			}]
+			x: -7.5d
+			y: 16.5d
+		}
+		{
+			dependencies: ["2B51FDD9BA6821A2"]
+			id: "34DAD2DE62607B14"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "077CA1EF5FA75C8B"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "celestech:misiones/plataforma"
+				criterion: ""
+				id: "06B37FA8A07E5531"
+				type: "advancement"
+			}]
+			x: -10.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["34DAD2DE62607B14"]
+			id: "7A78BFA9EEE68DBE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3EFE98889BF3F28C"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				advancement: "celestech:misiones/cohete"
+				criterion: ""
+				id: "7FB1BA0EB9CD9F0F"
+				type: "advancement"
+			}]
+			x: -12.5d
+			y: 16.5d
+		}
+		{
+			dependencies: ["097DCBD56CACBA32"]
+			id: "4DA7926A713EE0CD"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "255AC0D0BC79F3C9"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "celestech:misiones/hangar"
+				criterion: ""
+				id: "4EA33C4C887742FA"
+				type: "advancement"
+			}]
+			x: -7.5d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4DA7926A713EE0CD"]
+			id: "5A7973C4CCCDAF87"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5B721CD9D0D5B7DA"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4ECB210455A58701"
+				item: { count: 1, id: "celestech:combat_drone" }
+				type: "item"
+			}]
+			x: -10.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["6122D822F1D49343"]
+			id: "65C950446EB1717D"
+			optional: true
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "659AA22A7FEF7978"
+				table_id: 6457708934666273182L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "17006A46B72C52C6"
+					item: { count: 1, id: "celestech:efficiency_chip_1" }
+					type: "item"
+				}
+				{
+					id: "47C022DEAC0091F0"
+					item: { count: 1, id: "celestech:yield_chip_1" }
+					type: "item"
+				}
+			]
+			x: -5.0d
+			y: 12.0d
+		}
+	]
+}

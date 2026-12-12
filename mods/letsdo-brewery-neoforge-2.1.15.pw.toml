@@ -1,0 +1,13 @@
+name = "[Let's Do] Brewery - Farm&Charm Compat"
+filename = "letsdo-brewery-neoforge-2.1.15.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "6803e920e04516e4059b25fe0b07e64fe339a459"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10131498
+project-id = 1038106

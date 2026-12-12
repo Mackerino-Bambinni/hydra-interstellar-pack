@@ -1,0 +1,8 @@
+{
+  "name": "daffas_arsenal.gun.ak472nd",
+  "display": "daffas_arsenal:ak472nd_display",
+  "data": "daffas_arsenal:ak472nd_data",
+  "type": "rifle",
+  "tooltip": "daffas_arsenal.gun.ak472nd.desc",
+  "sort": 200
+}

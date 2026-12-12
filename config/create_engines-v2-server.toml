@@ -1,0 +1,466 @@
+#WHERE TO FIND THINGS
+#  [power]      stress, rpmScale, precision parts, rotary engines
+#  [crankshaft] rev response, flywheel weight, long crank penalty
+#  [fuel]       fuel use, metering, pilot injection, refinery, spilled fuel
+#  [induction]  turbochargers, superchargers, boost, intercoolers
+#  [heat]       temperature, cooling, overheating, radiators, heat exchanger
+#  [oil]        oil use, ageing, dilution, dry running
+#  [electrical] spark plugs, batteries, starters, alternators
+#  [exhaust]    soot and pollution
+#  [altitude]   thin air high up
+#  [wear]       the opt-in wear mode and every wear rate
+#  [limits]     largest builds, throttle dial ranges
+#A switch turned off never destroys blocks: the machines just stop doing that job.
+#carriedOver below is set once the older file has been read. Leave it alone.
+[meta]
+	carriedOver = true
+
+#Engine strength and shaft speed: how much stress an engine gives and what its parts are worth.
+[power]
+	#Stress Capacity (SU per RPM) produced by one unit of simulated engine torque.
+	#A crude single cylinder makes roughly 0.4 units at moderate speed.
+	#Calibrated so a tuned straight-12 on gasoline (about 60k SU at its best speed) is several times a
+	#Create steam engine (16k SU), which it costs far more to build and fuel.
+	# Default: 78.7
+	# Range: 1.0 ~ 10000.0
+	stressPerTorque = 78.7
+	#How far each precision part (cylinder, head, forged piston, injector) moves a
+	#cylinder away from the crude one. 0 makes them cosmetic, 2 doubles their effect.
+	#It scales the high and low compression pistons and rotors the same way.
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	precisionBonus = 1.0
+	#The rating an engine loses for uneven running. 0 rates rough engines as smooth ones.
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	roughnessPenalty = 1.0
+	#Turns every engine's shaft this many times as fast, with its stress capacity per RPM divided to match: an
+	#engine giving 10k SU at 256 RPM gives the same 10k SU at 512 RPM at 2. It climbs through the speeds that much
+	#faster too. The engine itself runs as at 1, on the same fuel. Speeds shown and set on the engine are the shaft's.
+	#Above 1, Create's maxRotationSpeed needs raising to match (512 for 2 from the default 256): the scale only goes
+	#as far as that limit divided by 256, and at 256 it does nothing. Machines on the shaft turn faster and so ask
+	#for more SU, as behind any gearing. The engine's own alternators and superchargers are geared with it instead.
+	# Default: 1.0
+	# Range: 0.25 ~ 8.0
+	rpmScale = 1.0
+	#Rotor housings run. Off, they sit inert and say so in the goggles.
+	rotaryEngines = true
+	#Scales a Wankel rotor chamber's swept volume, and so its power and thirst.
+	#Rotary engines are tuned as a niche (compact and smooth but thirsty, weak at low speed);
+	#raising this shifts that balance.
+	# Default: 1.0
+	# Range: 0.25 ~ 2.0
+	rotaryPower = 1.0
+
+#Crankshaft and flywheels: their weight and friction set how fast engines rev and how smoothly they
+#run.
+[crankshaft]
+	#How many times as quickly engines speed up and slow down: at 2 an engine answers its throttle or rack
+	#about twice as fast, as if everything turning on its crank weighed half as much. It then also runs rougher,
+	#most of all at idle, so a rough engine is rated for less stress and may want more flywheel. 1 leaves engines
+	#as they are, below 1 makes them lazier.
+	# Default: 1.0
+	# Range: 0.5 ~ 4.0
+	revResponse = 1.0
+	#Scales the rating an engine loses to a long crankshaft: past 8 throws on one unbroken
+	#crank line it falls by 2.5 percent a throw at 1.0. A vee or flat has half as many throws as cylinders,
+	#and cranks geared together one to one are separate lines. 0 turns it off.
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	torsionalFlex = 1.0
+	#Rotational inertia of a crankshaft journal block.
+	# Default: 0.15
+	# Range: 0.0 ~ 100.0
+	journalInertia = 0.15
+	#Rotational inertia of a standard crank throw; a lightweight one has half of it, a heavy-duty one twice.
+	# Default: 0.2
+	# Range: 0.0 ~ 100.0
+	throwInertia = 0.2
+	#Friction torque per crankshaft block.
+	# Default: 0.01
+	# Range: 0.0 ~ 10.0
+	bearingFriction = 0.01
+	#Rotational inertia a Create Flywheel adds on the crank's shaft, or on shafts and cogwheels turning with it one to one.
+	# Default: 2.5
+	# Range: 0.0 ~ 100.0
+	flywheelInertia = 2.5
+	#Rotational inertia a Cast Flywheel adds on the crank's shaft, or on shafts and cogwheels turning with it one to one.
+	# Default: 1.6
+	# Range: 0.0 ~ 100.0
+	castFlywheelInertia = 1.6
+	#Rotational inertia of a Dual-Mass Flywheel's primary mass, bolted to the crank.
+	#It sets rev response, spool and starter load, like any flywheel.
+	# Default: 0.45
+	# Range: 0.0 ~ 100.0
+	dualMassPrimaryInertia = 0.45
+	#Rotational inertia of a Dual-Mass Flywheel's secondary mass, behind its spring pack.
+	#It smooths the speed ripple the network sees but does not slow the crank, and only above the resonance.
+	# Default: 1.4
+	# Range: 0.0 ~ 100.0
+	dualMassSecondaryInertia = 1.4
+	#Crank speed (RPM) at which a Dual-Mass Flywheel's spring pack resonates.
+	#The engine itself resonates here whatever power.rpmScale is, so its shaft, which turns that many times faster, does so at the scale times this.
+	#The secondary mass does nothing at or below it and counts in full from three times it.
+	# Default: 48.0
+	# Range: 1.0 ~ 100000.0
+	dualMassResonance = 48.0
+
+#Fuel use and metering, pilot injection, the refinery and fuel spilled in the world.
+[fuel]
+	#Fuel drawn from the tanks for each unit of fuel an engine burns.
+	#Above 1 makes every engine thirstier, below 1 thriftier; the engine's power is unchanged.
+	# Default: 1.0
+	# Range: 0.05 ~ 20.0
+	fuelConsumption = 1.0
+	#Setting the fuel metering of one cylinder head (or rotor housing) sets every other injector of that engine
+	#to the same figure. Each head keeps its own dial and can still be changed on its own afterwards; heads held by
+	#a MAF sensor or a closed fuel rack are left alone. Off, each head is set by hand as before.
+	meterAllHeads = false
+	#A compression engine can inject a pilot shot of diesel (from an oil pan's pilot tank)
+	#to light gasoline or ethanol that compression alone could not.
+	pilotInjection = true
+	#Feed a refining column passes each tick.
+	# Default: 1.0
+	# Range: 0.1 ~ 10.0
+	refiningSpeed = 1.0
+	#Liquid fuel lying in the world burns: fire, lava or burning fuel beside a pool lights it, and it burns off
+	#in a wave through the pool, leaving fire where it was. Off, fuel on the ground only lies there as before.
+	fuelFire = true
+	#A spill's fire follows the fuel: gasoline and methanol light surely and burn off in a quick wave, ethanol a little
+	#slower, and diesel, biodiesel, kerosene and plant oil are slow to catch and spread. Only fuel lying in the world
+	#is affected, never an engine's tank or a running engine. Off, every spilled fuel burns alike. Needs fuelFire.
+	fuelFireByVolatility = true
+
+#Turbochargers, superchargers and intercoolers.
+[induction]
+	#Turbochargers and superchargers make boost (and turbines add back-pressure).
+	forcedInduction = true
+	#Scales the boost made by every turbocharger and supercharger.
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	boostStrength = 1.0
+	#How quickly turbochargers spool up and down: at 2 the wheels act half as heavy.
+	# Default: 1.0
+	# Range: 0.25 ~ 4.0
+	turboResponse = 1.0
+	#The exhaust back-pressure a turbine puts on its engine.
+	# Default: 1.0
+	# Range: 0.0 ~ 3.0
+	turboBackPressure = 1.0
+	#Fuel anti-lag burns for the same effect.
+	# Default: 1.0
+	# Range: 0.1 ~ 10.0
+	antiLagFuel = 1.0
+	#How much of the compressed air's extra heat an Intercooler takes out.
+	# Default: 1.0
+	# Range: 0.0 ~ 1.5
+	intercooling = 1.0
+	#Stress a Supercharger puts on its shaft for the boost it makes.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	superchargerStress = 1.0
+	#The extra charge nitrous oxide adds to the cylinders downstream of a Nitrous Vaporiser. 0 makes the gas do nothing.
+	# Default: 1.0
+	# Range: 0.0 ~ 3.0
+	nitrousGain = 1.0
+	#Liquid nitrous oxide a Nitrous Vaporiser boils off for each firing of a cylinder. 0 makes the liquid last forever.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	nitrousUse = 1.0
+
+#Warming up, cooling, overheating, radiators and the Exhaust Heat Exchanger.
+[heat]
+	#Engines warm up and cool down: a cold engine drags, a cooled one breathes better.
+	engineTemperature = true
+	#Scales the heat that burning fuel puts into an engine's block, on top of each fuel's own heat_factor:
+	#above 1 engines run hotter, below 1 cooler. Friction and outside heat sources are not scaled,
+	#and neither is the exhaust heat an Exhaust Heat Exchanger takes. Needs engineTemperature.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	heatPerFuel = 1.0
+	#The extra friction of a cold engine. Needs engineTemperature.
+	# Default: 1.0
+	# Range: 0.0 ~ 3.0
+	coldFriction = 1.0
+	#Scales how much better a well cooled engine breathes: about 6 to 9 percent more
+	#power at 1.0. 0 removes the bonus. Cold engines drag and uncooled ones earn nothing either way.
+	#Nothing breaks or wears out from heat outside the wear mode (wearMode).
+	# Default: 1.0
+	# Range: 0.0 ~ 3.0
+	coolingBonus = 1.0
+	#Scales the power an overheating engine loses: from 140 degrees each burn gets less done,
+	#up to the most it loses (about a quarter) at 165 degrees, and it comes back as the engine cools. Nothing breaks or stops.
+	#0 turns the loss off.
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	overheatPenalty = 1.0
+	#Coolant used to carry off the same heat, and boiled off by a radiator.
+	# Default: 1.0
+	# Range: 0.05 ~ 10.0
+	coolantUse = 1.0
+	#Heat a Radiator sheds.
+	# Default: 1.0
+	# Range: 0.1 ~ 10.0
+	radiatorStrength = 1.0
+	#Exhaust Heat Exchangers take heat from the exhaust and warm basins.
+	heatRecovery = true
+	#Scales the heat an Exhaust Heat Exchanger takes from an engine's exhaust.
+	#Create's basins need a heated or superheated source below them, and the exchanger gets there
+	#only with enough exhaust heat, so lower values need a bigger engine.
+	# Default: 1.0
+	# Range: 0.1 ~ 10.0
+	heatRecoveryOutput = 1.0
+
+#Engine oil: how fast it is used, ages and thins, and what running short of it costs.
+[oil]
+	#Engine oil used for each turn of each moving part.
+	# Default: 1.0
+	# Range: 0.05 ~ 10.0
+	oilUse = 1.0
+	#The extra friction of an engine short of oil. 0 lets a dry engine turn as freely as an oiled one.
+	# Default: 1.0
+	# Range: 0.0 ~ 3.0
+	dryFriction = 1.0
+	#Engine oil goes off with use and drags a little more until it is changed.
+	#Off, oil stays new for ever and the oil exchange setting does nothing useful.
+	oilAgeing = true
+	#How fast engine oil goes off with use. Needs oilAgeing.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	oilAgeRate = 1.0
+	#Unburned fuel thins an engine's oil when it runs rich.
+	oilDilution = true
+	#How fast unburned fuel thins the oil of a rich-running engine. Needs oilDilution.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	oilDilutionRate = 1.0
+
+#Spark plugs, batteries, starting and alternators.
+[electrical]
+	#A spark plug fouls with soot when its engine runs rich.
+	sparkFouling = true
+	#How fast a spark plug fouls on a rich mixture. Needs sparkFouling.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	sparkFoulingRate = 1.0
+	#Battery charge one spark takes.
+	# Default: 1.0
+	# Range: 0.1 ~ 10.0
+	sparkCost = 1.0
+	#A battery in a cold biome gives less of its charge, and a cold engine makes each spark cost more of it.
+	#A heat source beside the battery, or a warm engine, takes the cold away. Off, charge is the same in any weather.
+	batteryCold = true
+	#The share of its charge the cold keeps back from a battery. Needs batteryCold.
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	batteryColdLoss = 1.0
+	#A starter draws charge from the engine's batteries while it turns a spark engine over, and turns it more slowly
+	#as they run down. Compression engines, and spark engines with no battery, are not affected. Off, cranking is free.
+	crankingDraw = true
+	#Battery charge a starter draws while it turns a spark engine over. Needs crankingDraw.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	crankingDrawRate = 1.0
+	#The speed a starter turns an engine at on battery power alone, against the usual 48 RPM.
+	# Default: 1.0
+	# Range: 0.5 ~ 3.0
+	electricStarterSpeed = 1.0
+	#Stress a starter's input shaft feels while it turns an engine over.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	starterStress = 1.0
+	#Battery charge an Alternator makes at the same shaft speed. Forge Energy output is set by
+	#alternatorEnergy.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	alternatorCharge = 1.0
+	#Stress an Alternator puts on its shaft while it charges or supplies.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	alternatorStress = 1.0
+	#Forge Energy an Alternator makes each tick for every RPM of its shaft, while something is
+	#drawing it. It puts 2 stress units on the shaft for each RPM while it does, so the default of 2 makes
+	#one stress unit worth about one FE a tick. 0 turns FE output off; spark charging is unaffected.
+	# Default: 2.0
+	# Range: 0.0 ~ 100.0
+	alternatorEnergy = 2.0
+
+#What leaves the exhaust: soot, and air pollution with Pollution of the Realms installed.
+[exhaust]
+	#Soot a Soot Trap gathers from the same unburned fuel. 0 gathers none.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	sootYield = 1.0
+	#With Pollution of the Realms installed, engines put carbon and sulfur into the air through an open
+	#exhaust outlet in proportion to the fuel they burn. Without that mod this does nothing. Off, they
+	#stay clean. Nothing is read back by this setting: see pollutedIntake for that.
+	pollution = true
+	#Scales how much gas an engine puts out. 1 is the full amount the engine would release; the default is a quarter of that. 0 is the same as turning pollution off.
+	# Default: 0.25
+	# Range: 0.0 ~ 10.0
+	pollutionRate = 0.25
+	#Scales the carbon an engine puts out, on top of pollutionRate. 0 means no carbon, only sulfur.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	carbonRate = 1.0
+	#Scales the sulfur an engine puts out, on top of pollutionRate. 0 means no sulfur, only carbon.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	sulfurRate = 1.0
+	#An outlet stops releasing while the air in the 7 by 7 by 7 block cube in front of it already holds this many
+	#steps of gas (carbon and sulfur together; one block holds 3 of a gas at most). It starts again as the gas
+	#thins or spreads, so a factory stays hazy rather than growing unlivable. 0, the default, turns the cap off; 150 is a
+	#starting guess (about 15 percent of the cube's capacity), not a tuned figure. Each outlet reads its air every 3
+	#seconds and counts what it has released since.
+	# Default: 0
+	# Range: 0 ~ 100000
+	pollutionAreaCap = 0
+	#The most steps of each gas one engine may release per minute of running, however much it burns. 0 turns the
+	#ceiling off.
+	# Default: 0.0
+	# Range: 0.0 ~ 100000.0
+	pollutionEngineCeiling = 0.0
+	#With Pollution of the Realms installed, engines breathe the air at their intakes: carbon and sulfur there cost them
+	#up to 8 percent of their air density, which a running engine feels about two and a half times over. The air counts as
+	#its dirtiest at pollutionAreaCap steps of gas in the 7 by 7 by 7 cube in front of an intake, or 150 with no cap set.
+	#An Air Filter in the intake takes most of the loss back. Off, the default, engines run the same in any air.
+	pollutedIntake = false
+
+#The thinner air high up.
+[altitude]
+	#The air thins with height: past sea level an engine's intake charge falls, a little at first and
+	#more steeply near the build limit, so a naturally aspirated engine loses power as it climbs and a
+	#turbocharger or supercharger earns its place. Boost stages offset it. Off, the air is the same at every
+	#height. Nothing else about an engine changes, and it never destroys anything.
+	altitudeThinning = true
+	#With Sable (Create Aeronautics) installed, the air an engine breathes is Sable's own air pressure at the
+	#engine's height, so it follows the dimension's pressure curve, datapacks included. Off, or without Sable,
+	#the height curve below is used instead.
+	sableAirPressure = true
+	#The height in blocks up to which the air is as thick as at sea level. Used when Sable's pressure is not.
+	# Default: 128.0
+	# Range: -64.0 ~ 100000.0
+	altitudeStart = 128.0
+	#Blocks of climb over which the air thins by a factor of e. Smaller is steeper. Used when Sable's pressure is not.
+	# Default: 1200.0
+	# Range: 1.0 ~ 100000.0
+	altitudeScale = 1200.0
+	#The thinnest air an engine is given, as a share of sea level, whichever source says it. Raise it to keep
+	#engines running high up, lower it to starve them; the default 0.25 is about the ceiling of a World War II piston engine.
+	# Default: 0.25
+	# Range: 0.01 ~ 1.0
+	altitudeFloor = 0.25
+	#The air at an engine's intakes is as warm as the biome there. Temperate biomes change nothing. Cold air packs
+	#more air into each cylinder (about 11 percent more on a snowy plain); hot air in a desert or the Nether packs
+	#less (about 6 percent less) and brings a boosted spark engine nearer to pre-ignition, which an intercooler mostly
+	#takes back. An engine with a MAF Sensor fuels the air it gets, so it gains in the cold and loses in the heat; on a
+	#fixed fuel shot, cold makes the mixture leaner and heat richer. It multiplies with the thinner air high up. Off,
+	#the default, the air is temperate everywhere.
+	biomeIntakeAir = false
+
+#The opt-in wear and tear mode (wearMode). Nothing else in this section does anything while the mode
+#is off.
+[wear]
+	#Wear and tear. On, pistons, connecting rods and head gaskets wear with use (faster with speed, heat, boost and
+	#no oil), a worn piston or gasket costs power, and a badly worn rod can be thrown or a gasket blown, which stops
+	#that cylinder until the part is replaced. A spark engine that knocks (boost lighting the charge early) wears its
+	#pistons faster, and can be heard. A rotor housing's apex seals wear the same way and a failed set stops
+	#the rotor. Batteries wear too: deep discharge, and drawing on them in the cold, slowly reduce what they hold, but
+	#never to nothing. Light wear is set right with a Service Kit. Off, nothing wears, no gasket is needed, and every
+	#engine runs exactly as it did before the mode existed (a gasket fitted to a head still seals it, on or off).
+	wearMode = false
+	#Scales how fast parts wear in the wear mode (wearMode): 2 wears them twice as fast, 0.5 half as fast,
+	#and 0 stops wear building up. It does not change the chance that an already worn part fails, or
+	#what heat and running dry break. Speed is measured against the engine's own limit (Create's
+	#maxRotationSpeed and rpmScale), so raising that limit does not by itself wear engines out sooner.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	wearRate = 1.0
+	#How fast pistons wear in the wear mode, on top of wearRate. 0 stops it.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	pistonWear = 1.0
+	#How fast connecting rods wear in the wear mode, on top of wearRate. 0 stops it.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	rodWear = 1.0
+	#How fast head gaskets wear in the wear mode, on top of wearRate. 0 stops it.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	gasketWear = 1.0
+	#How fast a rotor's apex seals wear in the wear mode, on top of wearRate. 0 stops it.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	sealWear = 1.0
+	#How fast turbochargers wear in the wear mode, on top of wearRate. 0 stops it.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	turboWear = 1.0
+	#How fast spark plugs wear in the wear mode, on top of wearRate. 0 stops it.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	plugWear = 1.0
+	#The extra piston wear a knocking engine takes in the wear mode. 0 makes knock harmless to pistons.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	knockWear = 1.0
+	#How fast drawing charge wears a battery in the wear mode, on top of wearRate. 0 stops it.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	batteryWear = 1.0
+	#The chance that a badly worn rod, gasket, apex seal set or turbo fails. 0 means worn parts never
+	#fail.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	failureChance = 1.0
+	#How fast a cylinder running dry (or far too hot) works towards seizing in the wear mode. 0 means
+	#pistons never seize.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	seizeRate = 1.0
+
+#How far the engine scanner looks, and what a Throttle Body's dials offer. Bigger builds need bigger
+#limits and cost more to scan.
+[limits]
+	#Longest crankshaft line the engine scanner will follow.
+	# Default: 64
+	# Range: 1 ~ 1024
+	maxCrankSegments = 64
+	#Largest intake or exhaust manifold network the scanner will follow.
+	# Default: 256
+	# Range: 1 ~ 4096
+	maxManifoldBlocks = 256
+	#Most crankshafts that can be geared together, one to one, into a single engine.
+	#1 turns coupled crankshafts off: each crank line is then an engine of its own.
+	# Default: 8
+	# Range: 1 ~ 64
+	maxCoupledLines = 8
+	#Most kinetic blocks the scanner looks through, from a crankshaft, for other
+	#crankshafts geared to it.
+	# Default: 512
+	# Range: 1 ~ 8192
+	maxCouplingWalk = 512
+	#Most touching batteries that act as one bank. A bigger bank acts as more than one.
+	# Default: 4096
+	# Range: 1 ~ 32768
+	maxBankBatteries = 4096
+	#Smallest idle stop a Throttle Body's value box offers, as a percent open (a multiple of 5).
+	#Raise it to stop players closing the valve down to a crack.
+	# Default: 5
+	# Range: 5 ~ 100
+	throttleIdleMin = 5
+	#Largest idle stop a Throttle Body's value box offers, as a percent open (a multiple of 5).
+	#Never below throttleIdleMin: if it is, the minimum is used.
+	# Default: 100
+	# Range: 5 ~ 100
+	throttleIdleMax = 100
+	#Smallest wide-open bore a Throttle Body's value box offers, as a percent of the plain intake (a multiple of 5).
+	#100 is the plain intake; lower lets a throttle body pinch the intake even at full signal.
+	# Default: 100
+	# Range: 5 ~ 100
+	throttleWideMin = 100
+	#Largest wide-open bore a Throttle Body's value box offers, as a percent of the plain intake (a multiple of 5).
+	#150 is the most the simulation allows; lower it to forbid oversized bores. Never below throttleWideMin.
+	# Default: 150
+	# Range: 100 ~ 150
+	throttleWideMax = 150

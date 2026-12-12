@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "diagonalfences:allthemodium/ancient_wooden_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:allthemodium/demonic_wooden_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:allthemodium/soul_wooden_fence",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+    "type":  "create:mechanical_crafting",
+    "category":  "misc",
+    "result":  {
+                   "count":  1,
+                   "id":  "cbc_enhanced_shells:ap_shell_mk4"
+               },
+    "accept_mirrored":  false,
+    "key":  {
+                "H":  {
+                          "item":  "cbc_enhanced_shells:ap_shell_mk3"
+                      },
+                "N":  {
+                          "item":  "minecraft:emerald"
+                      }
+            },
+    "pattern":  [
+                    "HHH",
+                    "HNH",
+                    "HHH"
+                ]
+}

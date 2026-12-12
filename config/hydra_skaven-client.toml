@@ -1,0 +1,4 @@
+#Green pulsing screen edge while Warp Tainted
+taintOverlay = true
+#Ratling gun: arcs, steam and moving warpstone in the feed line. Off: a plain static hose
+heavyEffects = true

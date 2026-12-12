@@ -1,0 +1,13 @@
+name = "BuildPaste Fix"
+filename = "buildpaste_fix-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ed9b00e13fb0b867256570454ade457b159ed0b2"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9764797
+project-id = 1825224

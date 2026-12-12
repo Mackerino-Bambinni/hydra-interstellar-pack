@@ -1,0 +1,22 @@
+{
+    "type":  "create:mechanical_crafting",
+    "category":  "misc",
+    "result":  {
+                   "id":  "cbc_enhanced_shells:small_missile_he_mk3",
+                   "count":  4
+               },
+    "accept_mirrored":  false,
+    "key":  {
+                "M":  {
+                          "item":  "cbc_enhanced_shells:small_missile_he_mk2"
+                      },
+                "C":  {
+                          "item":  "minecraft:diamond"
+                      }
+            },
+    "pattern":  [
+                    " M ",
+                    "MCM",
+                    " M "
+                ]
+}

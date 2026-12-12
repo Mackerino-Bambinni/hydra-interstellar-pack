@@ -1,0 +1,22 @@
+{
+    "type":  "create:mechanical_crafting",
+    "category":  "misc",
+    "result":  {
+                   "count":  1,
+                   "id":  "cbc_enhanced_shells:plasma_shell_mk1"
+               },
+    "accept_mirrored":  false,
+    "key":  {
+                "H":  {
+                          "item":  "createbigcannons:he_shell"
+                      },
+                "E":  {
+                          "item":  "minecraft:blaze_powder"
+                      }
+            },
+    "pattern":  [
+                    "HHH",
+                    "HEH",
+                    "HHH"
+                ]
+}

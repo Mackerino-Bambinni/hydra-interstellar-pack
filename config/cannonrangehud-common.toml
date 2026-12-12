@@ -1,0 +1,36 @@
+#Server gameplay/effects switches. / Механики и эффекты сервера.
+[features]
+	#Additional side muzzle smoke / Дополнительный боковой дым
+	muzzleSmoke = true
+	#Additional shot dust around the vehicle / Пыль вокруг техники при выстреле
+	groundDust = true
+	#Built-in crew voice triggers / Встроенные реплики экипажа
+	crewVoice = true
+	#Additional casing handling / Обработка и выброс гильз
+	casingEjection = true
+	#Additional obliquity resistance; CBC base damage remains / Учёт угла брони
+	effectiveArmor = true
+	#World-direction mount stabilizer / Стабилизатор направления
+	stabilizer = true
+	#Accept camera convergence commands / Разрешать команды сведения
+	convergence = true
+	#Aim only motors wired to the occupied gunner chair / Моторы, подключённые к креслу наводчика
+	turretMotors = true
+	#Mouse yaw through a wired tail rotor / Доворот вертолёта хвостовым ротором
+	helicopterMouse = true
+	#Physical cyclic pitch/bank assistance while the main rotor is powered / Наклон корпуса при работающем несущем роторе
+	helicopterTilt = true
+	#Cyclic blade pitch through an installed swashplate controller / Циклический шаг лопастей через автомат перекоса
+	swashplate = true
+	#Fire jet, smoke and secondary ammunition explosions / Огненный выброс, дым и вторичные взрывы БК
+	ammoCookoff = true
+	#Projectile hits ignite filled fuel tanks and fueled engines; tank fires can be suppressed / Пожары топлива и тушение баков
+	fuelFires = true
+	#Track and transmit projectile camera frames / Передавать кадры камеры снаряда
+	shotCamera = true
+	#Capture bounded CBC collision history and nearby target geometry / Записывать пробития CBC и геометрию у попадания
+	shotAnalysis = true
+	#Small native CBC fragment cones behind pierced pickaxe-mined armor; skipped with Terminal Ballistics / Заброневые осколки CBC
+	spalling = true
+	#Bounded ticking corridor ahead of CBC big shells and subclasses; 64 tickets, 8 new chunks/tick. Does not include autocannon rounds / Прогрузка крупных снарядов
+	largeShellLoading = true

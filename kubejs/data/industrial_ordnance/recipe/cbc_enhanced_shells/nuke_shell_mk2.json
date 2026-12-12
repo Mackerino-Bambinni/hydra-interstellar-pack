@@ -1,0 +1,22 @@
+{
+    "type":  "create:mechanical_crafting",
+    "category":  "misc",
+    "result":  {
+                   "count":  1,
+                   "id":  "cbc_enhanced_shells:nuke_shell_mk2"
+               },
+    "accept_mirrored":  false,
+    "key":  {
+                "N":  {
+                          "item":  "cbc_enhanced_shells:nuke_shell"
+                      },
+                "S":  {
+                          "item":  "minecraft:nether_star"
+                      }
+            },
+    "pattern":  [
+                    "NNN",
+                    "NSN",
+                    "NNN"
+                ]
+}

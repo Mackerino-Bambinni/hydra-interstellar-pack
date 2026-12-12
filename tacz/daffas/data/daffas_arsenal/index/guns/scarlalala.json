@@ -1,0 +1,8 @@
+{
+  "name": "daffas_arsenal.gun.scarlalala",
+  "display": "daffas_arsenal:scarlalala_display",
+  "data": "daffas_arsenal:scarlalala_data",
+  "type": "rifle",
+  "tooltip": "daffas_arsenal.gun.scarlalala.desc",
+  "sort": 200
+}
