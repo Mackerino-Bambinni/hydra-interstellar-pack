@@ -1,0 +1,24 @@
+#Server rules for normal Create: Radars equipment.
+#Ground, airborne, and sky radar are restricted; built-in and Echo sonar are excluded.
+[radar]
+	#Enable the water restrictions.
+	enabled = true
+	#Also reject an antenna with water directly overhead.
+	#This catches dry air pockets inside submerged cabins.
+	#This is a simple overhead-water rule, not radio propagation simulation.
+	#It also applies beneath aquariums, rooftop pools, and overhanging water.
+	checkWaterAbove = true
+	#Maximum upward distance checked for enclosing water, in blocks.
+	#Increase for unusually tall underwater air pockets. No chunks are loaded.
+	# Default: 64
+	# Range: 1 ~ 512
+	waterAboveDistance = 64
+	#Ticks between antenna checks. Five ticks matches normal radar scans.
+	# Default: 5
+	# Range: 1 ~ 20
+	checkIntervalTicks = 5
+	#Hide fully submerged entities and Sable vessels from normal radar.
+	#Enabled by default so underwater contacts require sonar.
+	#Surface vessels are checked at their bounds, not just their center.
+	#Targets whose bounds cannot be resolved are left unchanged.
+	hideSubmergedTargets = true

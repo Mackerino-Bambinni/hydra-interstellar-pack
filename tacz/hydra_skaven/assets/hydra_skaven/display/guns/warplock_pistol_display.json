@@ -1,0 +1,103 @@
+{
+  "model": "hydra_skaven:gun/warplock_pistol_geo",
+  "texture": "hydra_skaven:gun/uv/warplock_pistol",
+  "lod": {
+    "model": "hydra_skaven:gun/warplock_pistol_geo",
+    "texture": "hydra_skaven:gun/uv/warplock_pistol"
+  },
+  "hud": "hydra_skaven:gun/hud/warplock_pistol",
+  "slot": "hydra_skaven:gun/slot/warplock_pistol",
+  "animation": "hydra_skaven:warplock_pistol",
+  "use_default_animation": "pistol",
+  "state_machine": "tacz:deagle_state_machine",
+  "player_animator_3rd": "tacz:pistol_default.player_animation",
+  "ammo_count_style": "normal",
+  "damage_style": "per_projectile",
+  "show_crosshair": true,
+  "transform": {
+    "scale": {
+      "thirdperson": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "ground": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "fixed": [
+        1.2,
+        1.2,
+        1.2
+      ]
+    }
+  },
+  "iron_zoom": 1.2,
+  "model_fov": 60,
+  "zoom_model_fov": 45,
+  "muzzle_flash": {
+    "type": "renew",
+    "texture": "tacz:flash/common_muzzle_flash",
+    "scale": 0.9,
+    "initial_speed_scale": 1.35,
+    "smoke_scale": 1.6,
+    "smoke_particle_count": 26,
+    "first_person_flash": "hydra_skaven:warp_muzzle_flash.particle",
+    "first_person_smoke": "hydra_skaven:warp_muzzle_smoke.particle",
+    "third_person_flash": "hydra_skaven:warp_muzzle_flash.particle",
+    "third_person_smoke": "hydra_skaven:warp_muzzle_smoke.particle"
+  },
+  "sounds": {
+    "draw": "tacz:deagle/deagle_draw",
+    "put_away": "tacz:deagle/deagle_put_away",
+    "shoot": "tacz:deagle/deagle_shoot",
+    "shoot_3p": "tacz:deagle/deagle_shoot_3p",
+    "silence": "tacz:deagle/deagle_silence",
+    "silence_3p": "tacz:deagle/deagle_silence_3p",
+    "dry_fire": "tacz:dry_fire"
+  },
+  "offhand_show": {
+    "pos": [
+      4,
+      13,
+      -2
+    ],
+    "rotate": [
+      -90,
+      -35,
+      90
+    ],
+    "scale": [
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  "hotbar_show": {
+    "0": {
+      "pos": [
+        -5,
+        13,
+        -2
+      ],
+      "rotate": [
+        -90,
+        -35,
+        90
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "controllable": {
+    "semi": {
+      "low_frequency": 1,
+      "high_frequency": 1,
+      "time": 250
+    }
+  }
+}

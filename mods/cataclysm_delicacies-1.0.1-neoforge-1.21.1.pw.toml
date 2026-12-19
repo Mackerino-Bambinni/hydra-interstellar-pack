@@ -1,0 +1,13 @@
+name = "Cataclysm Delicacies (Cataclysm Delight)"
+filename = "cataclysm_delicacies-1.0.1-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "de748fdb2fd9e3fda61a47e9eb694850cb3b1971"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9786329
+project-id = 1777109

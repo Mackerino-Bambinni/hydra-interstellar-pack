@@ -1,0 +1,24 @@
+{
+    "type":  "create:mechanical_crafting",
+    "category":  "misc",
+    "result":  {
+                   "count":  2,
+                   "id":  "cbc_at:apdsfs_item"
+               },
+    "accept_mirrored":  false,
+    "key":  {
+                "C":  {
+                          "tag":  "c:ingots/cast_iron"
+                      },
+                "F":  {
+                          "tag":  "c:nuggets/cast_iron"
+                      },
+                "S":  {
+                          "tag":  "c:nuggets/iron"
+                      }
+            },
+    "pattern":  [
+                    "SCS",
+                    "SFS"
+                ]
+}

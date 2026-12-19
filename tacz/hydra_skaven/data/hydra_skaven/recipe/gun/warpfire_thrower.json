@@ -1,0 +1,40 @@
+{
+  "type": "tacz:gun_smith_table_crafting",
+  "materials": [
+    {
+      "item": {
+        "item": "hydra_skaven:warpfire_igniter"
+      },
+      "count": 1
+    },
+    {
+      "item": {
+        "item": "create:fluid_tank"
+      },
+      "count": 1
+    },
+    {
+      "item": {
+        "tag": "c:plates/copper"
+      },
+      "count": 4
+    },
+    {
+      "item": {
+        "item": "create:fluid_pipe"
+      },
+      "count": 2
+    },
+    {
+      "item": {
+        "item": "hydra_skaven:refined_warpstone"
+      },
+      "count": 2
+    }
+  ],
+  "result": {
+    "type": "gun",
+    "id": "hydra_skaven:warpfire_thrower",
+    "group": "hydra_skaven:skaven"
+  }
+}

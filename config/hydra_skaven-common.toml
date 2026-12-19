@@ -1,0 +1,20 @@
+#Warpkin: seconds for craving to fill while carrying 8 warpstone
+# Default: 600
+# Range: 30 ~ 36000
+cravingFillSecondsAt8 = 600
+#Warpkin: seconds for craving to fill while carrying 64 or more
+# Default: 180
+# Range: 30 ~ 36000
+cravingFillSecondsAt64 = 180
+#Warpkin: minutes after the last snort before withdrawal starts
+# Default: 20
+# Range: 1 ~ 600
+withdrawalMinutes = 20
+#Warpkin: rush seconds at addiction 0 (minus 8 per level, at least 20)
+# Default: 60
+# Range: 20 ~ 600
+rushSeconds = 60
+#Warpdust cloud radius in blocks (ore breaks, Create refining, belts)
+# Default: 3.0
+# Range: 0.5 ~ 16.0
+cloudRadius = 3.0

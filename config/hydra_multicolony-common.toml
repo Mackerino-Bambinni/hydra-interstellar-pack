@@ -1,0 +1,4 @@
+#How many colonies one player may own at the same time. MineColonies' own limit is 1.
+# Default: 5
+# Range: 1 ~ 100
+maxColoniesPerPlayer = 5

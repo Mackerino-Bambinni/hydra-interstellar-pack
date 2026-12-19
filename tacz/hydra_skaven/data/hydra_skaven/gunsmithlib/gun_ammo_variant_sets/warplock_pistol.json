@@ -1,0 +1,14 @@
+{
+  "master": "hydra_skaven:warplock_pistol",
+  "priority": "hydra_skaven:main",
+  "parts": [
+    {
+      "name": "main",
+      "priority": "hydra_skaven:main",
+      "variants": [
+        "hydra_skaven:warplock_pistol",
+        "hydra_skaven:warplock_pistol_refined"
+      ]
+    }
+  ]
+}

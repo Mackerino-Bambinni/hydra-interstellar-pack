@@ -1,0 +1,36 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "minecraft:string"
+  },
+  "loops": 4,
+  "results": [
+    {
+      "id": "minecraft:cobweb",
+      "chance": 100
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create_sa:incomplete_web"
+        },
+        {
+          "item": "minecraft:string"
+        }
+      ],
+      "results": [
+        {
+          "id": "create_sa:incomplete_web"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "item": {
+      "id": "create_sa:incomplete_web"
+    }
+  }
+}

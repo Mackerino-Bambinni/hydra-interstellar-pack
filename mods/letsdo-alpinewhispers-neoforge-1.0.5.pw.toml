@@ -1,0 +1,13 @@
+name = "[Let's Do] Alpine Whispers"
+filename = "letsdo-alpinewhispers-neoforge-1.0.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "93349d9f2cfa5f1e973439037386c598ac2f172d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10271749
+project-id = 1399928

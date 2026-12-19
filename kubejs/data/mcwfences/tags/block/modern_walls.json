@@ -1,0 +1,57 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "diagonalfences:mcwfences/modern_andesite_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/modern_blackstone_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/modern_deepslate_brick_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/modern_deepslate_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/modern_diorite_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/modern_end_brick_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/modern_granite_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/modern_mud_brick_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/modern_nether_brick_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/modern_quartz_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/modern_red_sandstone_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/modern_sandstone_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/modern_stone_brick_wall",
+      "required": false
+    }
+  ]
+}

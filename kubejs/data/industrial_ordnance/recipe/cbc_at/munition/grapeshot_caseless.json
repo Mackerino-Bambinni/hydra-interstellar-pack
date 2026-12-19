@@ -1,0 +1,27 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": false,
+  "category": "misc",
+  "result": {
+    "id": "cbc_at:grapeshot_caseless"
+  },
+  "key": {
+    "A": {
+      "item": "createbigcannons:nitropowder"
+    },
+    "B": {
+      "item": "createbigcannons:nitropowder"
+    },
+    "C": {
+      "item": "createbigcannons:nitropowder"
+    },
+    "D": {
+      "item": "createbigcannons:bag_of_grapeshot"
+    }
+  },
+  "pattern": [
+    "ABC",
+    "D  ",
+    "   "
+  ]
+}

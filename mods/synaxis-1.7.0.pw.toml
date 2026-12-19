@@ -1,0 +1,13 @@
+name = "Synaxis"
+filename = "synaxis-1.7.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "64d81c68832e89db35cc6d205613132fa0c21c32"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10238295
+project-id = 1526348

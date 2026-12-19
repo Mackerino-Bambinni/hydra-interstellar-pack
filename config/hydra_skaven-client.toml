@@ -1,0 +1,6 @@
+#Green pulsing screen edge while Warp Tainted
+taintOverlay = true
+#Warp Bell shockwave/mist and (Warpgnaw Arsenal) the ratling gun's feed line arcs and steam. Off: lighter effects
+heavyEffects = true
+#Warpkin: warpstone craving meter left of the hotbar
+cravingHud = true

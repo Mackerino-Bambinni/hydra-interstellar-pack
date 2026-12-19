@@ -1,0 +1,8 @@
+{
+  "name": "daffas_arsenal.attachment.reflect_digi_daw_2nd.name",
+  "display": "daffas_arsenal:reflect_digi_daw_2nd_display",
+  "data": "daffas_arsenal:reflect_digi_daw_2nd_data",
+  "type": "scope",
+  "hidden": true,
+  "sort": 100
+}

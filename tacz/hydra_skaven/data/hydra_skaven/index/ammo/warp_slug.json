@@ -1,0 +1,6 @@
+{
+  "name": "hydra_skaven.ammo.warp_slug.name",
+  "display": "hydra_skaven:warp_slug_display",
+  "stack_size": 16,
+  "sort": 5
+}

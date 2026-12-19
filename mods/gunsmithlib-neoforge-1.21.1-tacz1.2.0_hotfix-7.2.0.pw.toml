@@ -1,0 +1,13 @@
+name = "Gunsmith Lib"
+filename = "gunsmithlib-neoforge-1.21.1-tacz1.2.0_hotfix-7.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "dc42dcf148b2bbced83256dce7cd52bb8b4cbe38"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9827486
+project-id = 1264058

@@ -1,0 +1,9 @@
+{
+  "name": "hydra_skaven.gun.warplock_jezzail_refined.name",
+  "display": "hydra_skaven:warplock_jezzail_display",
+  "data": "hydra_skaven:warplock_jezzail_refined_data",
+  "tooltip": "hydra_skaven.gun.warplock_jezzail_refined.desc",
+  "type": "sniper",
+  "item_type": "modern_kinetic",
+  "sort": 6
+}

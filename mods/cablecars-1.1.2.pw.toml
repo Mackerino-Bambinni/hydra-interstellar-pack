@@ -1,0 +1,13 @@
+name = "Create: Cablecars"
+filename = "cablecars-1.1.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ccc90e055f457b93a8ca9213169a3c799d07e0a7"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9849211
+project-id = 1691619

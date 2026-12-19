@@ -1,0 +1,13 @@
+name = "Create Aeronautics: AMBUSH"
+filename = "ambush-1.1.10-hotfix.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7af9409251abb357e503816d903c52618fa4c8df"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10350665
+project-id = 1611008

@@ -1,0 +1,37 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "minecraft:leather"
+  },
+  "loops": 3,
+  "results": [
+    {
+      "id": "minecraft:book",
+      "count": 3,
+      "chance": 100
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create_sa:incomplete_book"
+        },
+        {
+          "item": "minecraft:paper"
+        }
+      ],
+      "results": [
+        {
+          "id": "create_sa:incomplete_book"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "item": {
+      "id": "create_sa:incomplete_book"
+    }
+  }
+}

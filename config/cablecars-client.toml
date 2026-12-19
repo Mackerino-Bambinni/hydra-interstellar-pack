@@ -1,0 +1,17 @@
+#Client-side rendering settings. These do not affect the server.
+[rendering]
+	#Render connected cables even when neither endpoint is on screen. Disable this to improve FPS on large cableways.
+	always_render_cables = true
+	#Maximum distance in blocks for cable route rendering.
+	# Default: 512
+	# Range: 64 ~ 1024
+	cable_render_distance = 512
+
+#Client-side vehicle audio settings.
+[sounds]
+	#Play the sound of moving cable routes.
+	cable_travel = true
+	#Play the support-roller sound as a gondola passes a support.
+	support_pass = true
+	#Play the summer-toboggan chain-lift sound for its rider.
+	toboggan_chain_lift = true

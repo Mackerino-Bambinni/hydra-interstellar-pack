@@ -1,0 +1,125 @@
+{
+  "allow_ammo_unload": false,
+  "ammo": "hydra_skaven:refined_warp_shot",
+  "rpm": 60,
+  "bullet": {
+    "life": 0.6,
+    "bullet_amount": 1,
+    "damage": 60,
+    "tracer_count_interval": 0,
+    "extra_damage": {
+      "armor_ignore": 0.6,
+      "head_shot_multiplier": 1.75,
+      "damage_adjust": [
+        {
+          "distance": 30,
+          "damage": 60
+        },
+        {
+          "distance": 50,
+          "damage": 50
+        },
+        {
+          "distance": "infinite",
+          "damage": 45
+        }
+      ]
+    },
+    "speed": 150,
+    "gravity": 0.2,
+    "knockback": 0.3,
+    "friction": 0.035,
+    "ignite": false,
+    "pierce": 1
+  },
+  "ammo_amount": 1,
+  "bolt": "open_bolt",
+  "reload": {
+    "type": "magazine",
+    "feed": {
+      "empty": 2.6,
+      "tactical": 2.6
+    },
+    "cooldown": {
+      "empty": 3.2,
+      "tactical": 3.2
+    }
+  },
+  "draw_time": 0.45,
+  "put_away_time": 0.4,
+  "aim_time": 0.25,
+  "sprint_time": 0.15,
+  "weight": 2.2,
+  "movement_speed": {
+    "base": 0,
+    "aim": -0.1,
+    "reload": -0.1
+  },
+  "crawl_recoil_multiplier": 0.75,
+  "fire_mode": [
+    "semi"
+  ],
+  "allow_attachment_types": [],
+  "recoil": {
+    "pitch": [
+      {
+        "time": 0,
+        "value": [
+          1.6,
+          1.6
+        ]
+      },
+      {
+        "time": 0.4,
+        "value": [
+          1.6,
+          1.6
+        ]
+      },
+      {
+        "time": 0.7,
+        "value": [
+          -0.3,
+          -0.3
+        ]
+      },
+      {
+        "time": 0.95,
+        "value": [
+          0.15,
+          0.15
+        ]
+      },
+      {
+        "time": 1.2,
+        "value": [
+          0,
+          0
+        ]
+      }
+    ],
+    "yaw": [
+      {
+        "time": 0,
+        "value": [
+          -0.45,
+          0.45
+        ]
+      },
+      {
+        "time": 0.5,
+        "value": [
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "inaccuracy": {
+    "stand": 3.5,
+    "move": 4.5,
+    "sneak": 2.5,
+    "lie": 2,
+    "aim": 0.25
+  }
+}

@@ -1,0 +1,13 @@
+name = "TACZ Turrets"
+filename = "tacz_turrets-neoforge-4.7.0-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4ef7ee6a13e8fa4367017353541c6d8c218818eb"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10348466
+project-id = 1376660

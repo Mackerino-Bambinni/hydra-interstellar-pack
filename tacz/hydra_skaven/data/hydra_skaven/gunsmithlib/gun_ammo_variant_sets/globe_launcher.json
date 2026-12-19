@@ -1,0 +1,14 @@
+{
+  "master": "hydra_skaven:globe_launcher",
+  "priority": "hydra_skaven:main",
+  "parts": [
+    {
+      "name": "main",
+      "priority": "hydra_skaven:main",
+      "variants": [
+        "hydra_skaven:globe_launcher",
+        "hydra_skaven:globe_launcher_refined"
+      ]
+    }
+  ]
+}

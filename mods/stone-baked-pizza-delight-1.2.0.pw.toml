@@ -1,0 +1,13 @@
+name = "Stone-Baked Pizza Delight (Farmer's Delight & Some Assembly Required)"
+filename = "stone-baked-pizza-delight-1.2.0.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "daf2acf561b167aa507035e64730d5e5e1c1d683"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10019120
+project-id = 1821540

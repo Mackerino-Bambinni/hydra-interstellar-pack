@@ -1,0 +1,8 @@
+{
+  "name": "daffas_arsenal.gun.scarhahaha",
+  "display": "daffas_arsenal:scarhahaha_display",
+  "data": "daffas_arsenal:scarhahaha_data",
+  "type": "rifle",
+  "tooltip": "daffas_arsenal.gun.scarhahaha.desc",
+  "sort": 200
+}

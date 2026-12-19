@@ -1,0 +1,92 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "tag": "c:plates/brass"
+  },
+  "loops": 3,
+  "results": [
+    {
+      "id": "create_sa:steam_engine",
+      "chance": 120
+    },
+    {
+      "id": "create:brass_sheet",
+      "chance": 8
+    },
+    {
+      "id": "create:andesite_alloy",
+      "chance": 4
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create_sa:incomplete_steam_engine"
+        },
+        {
+          "item": "create:cogwheel"
+        }
+      ],
+      "results": [
+        {
+          "id": "create_sa:incomplete_steam_engine"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create_sa:incomplete_steam_engine"
+        },
+        {
+          "item": "create:large_cogwheel"
+        }
+      ],
+      "results": [
+        {
+          "id": "create_sa:incomplete_steam_engine"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create_sa:incomplete_steam_engine"
+        },
+        {
+          "item": "create:propeller"
+        }
+      ],
+      "results": [
+        {
+          "id": "create_sa:incomplete_steam_engine"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create_sa:incomplete_steam_engine"
+        },
+        {
+          "item": "create:andesite_alloy"
+        }
+      ],
+      "results": [
+        {
+          "id": "create_sa:incomplete_steam_engine"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "item": {
+      "id": "create_sa:incomplete_steam_engine"
+    }
+  }
+}

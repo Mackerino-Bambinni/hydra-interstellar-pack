@@ -1,0 +1,21 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": false,
+  "category": "misc",
+  "result": {
+    "id": "cbc_at:grapeshot_cartridge"
+  },
+  "key": {
+    "A": {
+      "item": "createbigcannons:powder_charge"
+    },
+    "B": {
+      "item": "createbigcannons:bag_of_grapeshot"
+    }
+  },
+  "pattern": [
+    "AB ",
+    "   ",
+    "   "
+  ]
+}

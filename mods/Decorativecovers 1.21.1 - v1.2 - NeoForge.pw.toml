@@ -1,0 +1,13 @@
+name = "Decorative covers"
+filename = "Decorativecovers 1.21.1 - v1.2 - NeoForge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8900e01795a28992ae2bb40f790e89847399b758"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7138848
+project-id = 1032753

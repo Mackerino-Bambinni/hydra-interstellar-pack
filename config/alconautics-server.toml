@@ -1,0 +1,19 @@
+#Ticks for 100 mB at normal heat.
+# Default: 400
+# Range: 20 ~ 72000
+normalTicks = 400
+#Ticks for 100 mB at superheat.
+# Default: 260
+# Range: 20 ~ 72000
+superTicks = 260
+# Default: 64
+# Range: 2 ~ 256
+pipeRange = 64
+#Ticks without a whistle before rupture at superheat; normal heat takes twice as long.
+# Default: 600
+# Range: 100 ~ 12000
+burstTicks = 600
+#Minecraft days per year of bottled tincture aging. Moonshine does not age.
+# Default: 8
+# Range: 1 ~ 365
+tinctureDaysPerYear = 8

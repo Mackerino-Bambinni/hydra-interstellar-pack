@@ -1,0 +1,4 @@
+#Spurs taken from the founder's personal account to found a corporation (destroyed, not paid to anyone).
+# Default: 5000
+# Range: 0 ~ 1000000000
+foundingFeeSpurs = 5000

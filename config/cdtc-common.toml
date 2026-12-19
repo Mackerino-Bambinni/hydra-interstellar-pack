@@ -1,0 +1,4 @@
+[dynamic_trees_-_create]
+	#Enables tree falling animation like when cutting it with axe
+	#Default value is false
+	falling_animation = false

@@ -1,0 +1,1345 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "diagonalfences:ad_astra/aeronos_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:ad_astra/glacian_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:ad_astra/strophar_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:aether/skyroot_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:allthemodium/ancient_wooden_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:allthemodium/demonic_wooden_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:allthemodium/soul_wooden_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:alpinewhispers/arolla_pine_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:ars_nouveau/archwood_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:cataclysm/chorus_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:deeperdarker/bloom_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:deeperdarker/echo_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:enderio/painted_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:evilcraft/undead_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:forbidden_arcanus/aurum_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:forbidden_arcanus/edelwood_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:forbidden_arcanus/fungyss_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:immersiveengineering/treated_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:integrateddynamics/menril_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/acacia_horse_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/acacia_picket_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/acacia_stockade_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/acacia_wired_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/bamboo_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/bamboo_horse_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/bamboo_picket_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/bamboo_stockade_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/bamboo_wired_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/birch_horse_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/birch_picket_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/birch_stockade_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/birch_wired_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/cherry_horse_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/cherry_picket_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/cherry_stockade_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/cherry_wired_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/crimson_horse_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/crimson_picket_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/crimson_stockade_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/crimson_wired_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/dark_oak_horse_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/dark_oak_picket_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/dark_oak_stockade_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/dark_oak_wired_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/jungle_horse_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/jungle_picket_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/jungle_stockade_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/jungle_wired_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/mangrove_horse_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/mangrove_picket_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/mangrove_stockade_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/mangrove_wired_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/oak_horse_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/oak_picket_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/oak_stockade_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/oak_wired_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/spruce_horse_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/spruce_picket_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/spruce_stockade_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/spruce_wired_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/warped_horse_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/warped_picket_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/warped_stockade_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/warped_wired_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/wooden_cheval_de_frise",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:meadow/pine_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:meadow/pine_railing",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:merrymaking/acacia_picket_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:merrymaking/acacia_wreath_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:merrymaking/acacia_wreath_lights_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:merrymaking/acacia_wreath_multi_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:merrymaking/bamboo_picket_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:merrymaking/bamboo_wreath_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:merrymaking/bamboo_wreath_lights_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:merrymaking/bamboo_wreath_multi_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:merrymaking/birch_picket_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:merrymaking/birch_wreath_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:merrymaking/birch_wreath_lights_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:merrymaking/birch_wreath_multi_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:merrymaking/cherry_picket_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:merrymaking/cherry_wreath_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:merrymaking/cherry_wreath_lights_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:merrymaking/cherry_wreath_multi_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:merrymaking/crimson_picket_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:merrymaking/crimson_wreath_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:merrymaking/crimson_wreath_lights_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:merrymaking/crimson_wreath_multi_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:merrymaking/dark_oak_picket_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:merrymaking/dark_oak_wreath_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:merrymaking/dark_oak_wreath_lights_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:merrymaking/dark_oak_wreath_multi_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:merrymaking/jungle_picket_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:merrymaking/jungle_wreath_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:merrymaking/jungle_wreath_lights_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:merrymaking/jungle_wreath_multi_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:merrymaking/mangrove_picket_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:merrymaking/mangrove_wreath_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:merrymaking/mangrove_wreath_lights_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:merrymaking/mangrove_wreath_multi_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:merrymaking/oak_picket_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:merrymaking/oak_wreath_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:merrymaking/oak_wreath_lights_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:merrymaking/oak_wreath_multi_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:merrymaking/spruce_picket_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:merrymaking/spruce_wreath_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:merrymaking/spruce_wreath_lights_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:merrymaking/spruce_wreath_multi_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:merrymaking/warped_picket_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:merrymaking/warped_wreath_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:merrymaking/warped_wreath_lights_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:merrymaking/warped_wreath_multi_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:minecraft/acacia_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:minecraft/bamboo_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:minecraft/birch_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:minecraft/cherry_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:minecraft/crimson_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:minecraft/dark_oak_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:minecraft/jungle_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:minecraft/mangrove_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:minecraft/oak_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:minecraft/spruce_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:minecraft/warped_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mynethersdelight/powdery_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:occultism/otherplanks_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/alder_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/allspice_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/almond_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/apricot_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/aquilaria_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/asai_palm_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/ash_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/aspen_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/avocado_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/balsa_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/balsam_fir_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/banana_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/bay_leaf_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/beech_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/beliy_naliv_apple_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/black_cherry_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/black_ember_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/black_locust_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/blackthorn_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/blue_mahoe_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/blue_yonder_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/boxwood_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/brazil_nut_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/brazilwood_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/breadfruit_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/brown_amber_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/buddhas_hand_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/bull_pine_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/butternut_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/cacao_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/candlenut_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/carob_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/cashew_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/cave_dweller_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/cedar_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/cempedak_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/ceylon_ebony_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/cherry_plum_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/cinnamon_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/citron_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/clove_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/cocobolo_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/coconut_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/coffea_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/copoazu_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/copper_beech_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/cork_oak_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/cultivated_pear_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/date_palm_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/dogwood_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/douglas_fir_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/elderberry_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/elm_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/european_larch_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/finger_lime_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/firecracker_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/flickering_sun_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/flowering_crabapple_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/foggy_blast_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/ginkgo_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/golden_delicious_apple_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/grandidiers_baobab_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/granny_smith_apple_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/grapefruit_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/great_sallow_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/greenheart_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/hawthorn_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/hazel_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/holly_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/hornbeam_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/ipe_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/iroko_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/jackfruit_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/juniper_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/kapok_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/key_lime_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/kumquat_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/lawson_cypress_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/lemon_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/lime_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/loblolly_pine_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/logwood_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/mahogany_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/mandarin_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/mango_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/monkey_puzzle_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/moonlight_magic_crepe_myrtle_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/myrtle_ebony_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/nectarine_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/night_fuchsia_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/nutmeg_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/old_fustic_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/olive_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/orange_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/osage_orange_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/padauk_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/pandanus_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/papaya_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/peach_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/pecan_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/persimmon_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/pink_ipe_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/pink_ivory_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/pistachio_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/plantain_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/plum_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/pomegranate_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/pomelo_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/prairie_crabapple_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/purple_blackthorn_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/purple_crepe_myrtle_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/purple_ipe_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/purple_spiral_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/purpleheart_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/rainbow_gum_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/red_banana_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/red_crepe_myrtle_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/red_delicious_apple_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/red_maple_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/rippling_willow_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/rose_gum_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/rosewood_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/rowan_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/rubber_tree_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/salak_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/sand_pear_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/sandalwood_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/satsuma_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/sequoia_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/silver_fir_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/silver_lime_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/slimy_delight_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/socotra_dragon_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/soul_tree_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/sour_cherry_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/soursop_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/sparkle_cherry_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/star_anise_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/star_fruit_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/sugar_apple_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/sugar_maple_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/swamp_gum_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/sweet_chestnut_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/sweet_crabapple_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/sweetgum_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/sycamore_fig_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/tangerine_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/teak_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/thunder_bolt_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/time_traveller_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/tuscarora_crepe_myrtle_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/walnut_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/water_wonder_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/wenge_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/western_hemlock_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/white_ipe_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/white_poplar_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/white_willow_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/whitebeam_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/wild_cherry_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/yellow_meranti_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/yew_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:productivetrees/zebrano_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:regions_unexplored/baobab_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:regions_unexplored/blackwood_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:regions_unexplored/blue_bioshroom_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:regions_unexplored/brimwood_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:regions_unexplored/cobalt_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:regions_unexplored/cypress_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:regions_unexplored/dead_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:regions_unexplored/eucalyptus_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:regions_unexplored/green_bioshroom_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:regions_unexplored/joshua_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:regions_unexplored/kapok_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:regions_unexplored/larch_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:regions_unexplored/magnolia_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:regions_unexplored/maple_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:regions_unexplored/palm_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:regions_unexplored/pine_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:regions_unexplored/pink_bioshroom_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:regions_unexplored/redwood_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:regions_unexplored/socotra_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:regions_unexplored/willow_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:regions_unexplored/wisteria_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:regions_unexplored/yellow_bioshroom_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:ribbits/mossy_oak_planks_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:securitycraft/reinforced_acacia_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:securitycraft/reinforced_bamboo_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:securitycraft/reinforced_birch_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:securitycraft/reinforced_cherry_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:securitycraft/reinforced_crimson_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:securitycraft/reinforced_dark_oak_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:securitycraft/reinforced_jungle_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:securitycraft/reinforced_mangrove_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:securitycraft/reinforced_oak_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:securitycraft/reinforced_spruce_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:securitycraft/reinforced_warped_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:silentgear/netherwood_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:twilightforest/canopy_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:twilightforest/dark_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:twilightforest/mangrove_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:twilightforest/mining_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:twilightforest/sorting_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:twilightforest/time_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:twilightforest/transformation_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:twilightforest/twilight_oak_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:undergarden/ancient_root_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:undergarden/grongle_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:undergarden/smogstem_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:undergarden/wigglewood_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:vinery/dark_cherry_fence",
+      "required": false
+    }
+  ]
+}

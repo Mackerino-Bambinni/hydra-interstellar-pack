@@ -1,0 +1,37 @@
+{
+  "slot": "hydra_skaven:attachment/slot/jezzail_scope",
+  "model": "hydra_skaven:attachment/jezzail_scope_geo",
+  "texture": "hydra_skaven:attachment/uv/jezzail_scope",
+  "lod": {
+    "model": "hydra_skaven:attachment/jezzail_scope_geo",
+    "texture": "hydra_skaven:attachment/uv/jezzail_scope"
+  },
+  "zoom": [
+    2,
+    4
+  ],
+  "views": [
+    1,
+    1
+  ],
+  "views_fov": [
+    50,
+    33
+  ],
+  "scope": true,
+  "fov": 33,
+  "scope_lens": {
+    "distortion": 0.1,
+    "aberration": 0.01,
+    "edge_width": 0.4,
+    "vignette_strength": 1,
+    "vignette_width": 0.35,
+    "tint": "#7CFF6A",
+    "tint_strength": 0.12,
+    "vision_mode": "NORMAL"
+  },
+  "sounds": {
+    "install": "tacz:attachments/scope_general_b",
+    "uninstall": "tacz:attachments/scope_general_b"
+  }
+}

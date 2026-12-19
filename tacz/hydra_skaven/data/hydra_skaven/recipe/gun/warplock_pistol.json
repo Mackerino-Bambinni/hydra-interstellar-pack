@@ -1,0 +1,34 @@
+{
+  "type": "tacz:gun_smith_table_crafting",
+  "materials": [
+    {
+      "item": {
+        "item": "hydra_skaven:warplock_mechanism"
+      },
+      "count": 1
+    },
+    {
+      "item": {
+        "tag": "c:ingots/brass"
+      },
+      "count": 4
+    },
+    {
+      "item": {
+        "tag": "minecraft:planks"
+      },
+      "count": 2
+    },
+    {
+      "item": {
+        "item": "hydra_skaven:refined_warpstone"
+      },
+      "count": 2
+    }
+  ],
+  "result": {
+    "type": "gun",
+    "id": "hydra_skaven:warplock_pistol",
+    "group": "hydra_skaven:skaven"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "monster": 45,
+  "creature": 10,
+  "ambient": 6,
+  "axolotls": 5,
+  "underground_water_creature": 3,
+  "water_creature": 4,
+  "water_ambient": 20
+}

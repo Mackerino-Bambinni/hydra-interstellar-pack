@@ -1,0 +1,13 @@
+name = "Create Aeronautics: Gadgets & Gizmos"
+filename = "gadgets-and-gizmos-bundled-2.2.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2c96693e59132561d6b29231a9b8e027add1eb62"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10338651
+project-id = 1537945

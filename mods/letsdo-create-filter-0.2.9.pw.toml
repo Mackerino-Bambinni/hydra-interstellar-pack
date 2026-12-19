@@ -1,0 +1,13 @@
+name = "Let's Do Create Filter"
+filename = "letsdo-create-filter-0.2.9.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "5e48a75245df80e7fb7f03beb59efff8a3bbe92c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8967728
+project-id = 1702748

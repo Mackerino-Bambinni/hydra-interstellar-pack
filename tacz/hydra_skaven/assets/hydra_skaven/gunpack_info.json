@@ -1,0 +1,10 @@
+{
+  "version": "0.1.0",
+  "name": "pack.hydra_skaven.name",
+  "desc": "pack.hydra_skaven.desc",
+  "license": "All Rights Reserved",
+  "authors": [
+    "Hydra Interstellar"
+  ],
+  "date": "2026-12-10"
+}

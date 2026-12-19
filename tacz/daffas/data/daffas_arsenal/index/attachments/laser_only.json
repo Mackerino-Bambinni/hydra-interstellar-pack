@@ -1,0 +1,8 @@
+{
+  "name": "daffas_arsenal.attachment.laser_only.name",
+  "display": "daffas_arsenal:laser_only_display",
+  "data": "daffas_arsenal:laser_only_data",
+  "type": "laser",
+  "hidden": true,
+  "sort": 10
+}

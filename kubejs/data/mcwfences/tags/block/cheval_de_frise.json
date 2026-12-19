@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "diagonalfences:mcwfences/iron_cheval_de_frise",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/wooden_cheval_de_frise",
+      "required": false
+    }
+  ]
+}

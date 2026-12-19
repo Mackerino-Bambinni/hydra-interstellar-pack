@@ -1,0 +1,13 @@
+name = "Accelerated Decay"
+filename = "accelerated-decay-neoforge-21.1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5562587dd0788ce24f29624afcd7181069c35571"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10292979
+project-id = 699872

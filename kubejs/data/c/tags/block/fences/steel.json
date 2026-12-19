@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "diagonalfences:immersiveengineering/steel_fence",
+      "required": false
+    }
+  ]
+}

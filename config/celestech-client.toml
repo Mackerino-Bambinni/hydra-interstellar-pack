@@ -1,0 +1,110 @@
+#Effects of the mining rocket and its launch platform
+[cohete]
+	#Intensity of the camera shake near a launch or a landing, in %. 0 turns it off completely (accessibility).
+	# Default: 60
+	# Range: 0 ~ 100
+	intensidadTemblor = 60
+
+#Accessibility of the interfaces
+[accesibilidad]
+	#Reduces the movement of the interfaces: no animated transitions (changes are instant), no automatic rotation of the Surgery Chair body and no motes.
+	reducirMovimiento = false
+
+#Reporting bugs from the Holotablet (the "Report a bug" app)
+[reportes]
+	#Shows the report app on the tablet. A report is only sent when the player writes it, sees it in the preview and presses Send; it reaches a private channel of the CelesTech team on Discord. false removes it.
+	activos = true
+
+#Edge smoothing (removes the jagged edge of models without needing shaders; with a shader pack on it turns itself off, since the pack has its own)
+[suavizado]
+	#Turns edge smoothing on. It can be toggled in game with the key under Controls > CelesTech.
+	activo = true
+	#How much thin details (cables, bars, one-pixel edges) are smoothed, in %. Higher is smoother and a bit blurrier.
+	# Default: 75
+	# Range: 0 ~ 100
+	intensidad = 75
+	#Slight sharpening only around the smoothed edges, in %. 0 turns it off.
+	# Default: 30
+	# Range: 0 ~ 100
+	nitidez = 30
+	#Depth jump, in % of the distance, that counts as the edge of a model. Lower also smooths far-away steps (and some flat surfaces seen from the side); higher, only clear silhouettes.
+	# Default: 1.0
+	# Range: 0.2 ~ 5.0
+	umbralProfundidad = 1.0
+
+#Neural Visor alerts: each type can be turned off separately (also from the Settings tab of its interface)
+[avisos]
+	cohete_vuelta = true
+	meteorito = true
+	maquina_llena = true
+	trabajo_terminado = true
+	hito = true
+
+#Layout of the Neural Visor HUD (changed from the Display tab of its interface): x and y are the offset from its place, in thousandths of the screen; scale, in %
+[hud]
+
+	[hud.objetivo]
+		# Default: 0
+		# Range: -1000 ~ 1000
+		x = 0
+		# Default: 0
+		# Range: -1000 ~ 1000
+		y = 0
+		# Default: 100
+		# Range: 50 ~ 200
+		escala = 100
+
+	[hud.energia]
+		# Default: 0
+		# Range: -1000 ~ 1000
+		x = 0
+		# Default: 0
+		# Range: -1000 ~ 1000
+		y = 0
+		# Default: 100
+		# Range: 50 ~ 200
+		escala = 100
+
+	[hud.herramienta]
+		# Default: 0
+		# Range: -1000 ~ 1000
+		x = 0
+		# Default: 0
+		# Range: -1000 ~ 1000
+		y = 0
+		# Default: 100
+		# Range: 50 ~ 200
+		escala = 100
+
+	[hud.prospeccion]
+		# Default: 0
+		# Range: -1000 ~ 1000
+		x = 0
+		# Default: 0
+		# Range: -1000 ~ 1000
+		y = 0
+		# Default: 100
+		# Range: 50 ~ 200
+		escala = 100
+
+	[hud.radar]
+		# Default: 0
+		# Range: -1000 ~ 1000
+		x = 0
+		# Default: 0
+		# Range: -1000 ~ 1000
+		y = 0
+		# Default: 100
+		# Range: 50 ~ 200
+		escala = 100
+
+	[hud.avisos]
+		# Default: 0
+		# Range: -1000 ~ 1000
+		x = 0
+		# Default: 0
+		# Range: -1000 ~ 1000
+		y = 0
+		# Default: 100
+		# Range: 50 ~ 200
+		escala = 100

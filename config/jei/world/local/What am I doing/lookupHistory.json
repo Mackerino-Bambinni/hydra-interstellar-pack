@@ -1,0 +1,8 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"psi:cad_assembly_gold"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"tacz:ammo","components":"{\"minecraft:custom_data\":{AmmoId:\"tacz:9mm\"},\"minecraft:max_stack_size\":60}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"tacz:ammo","components":"{\"minecraft:custom_data\":{AmmoId:\"tacz:22wmr\"}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"createornithopterglider:ornithopterglider","components":"{\"minecraft:damage\":14}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"tacz:ammo","components":"{\"minecraft:custom_data\":{AmmoId:\"tacz:762x39\"},\"minecraft:max_stack_size\":60}"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

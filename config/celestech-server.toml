@@ -1,0 +1,199 @@
+#Stellar Forge: nebula core -> star
+[forja]
+	#FE/t while forging, per tier of the star (tiers 1–5, 0 to 30000)
+	consumo = [20, 80, 250, 1000, 4000]
+	#Seconds it takes to forge, per tier of the star (tiers 1–5, 0 to 30000)
+	segundos = [600, 900, 1200, 1800, 2700]
+
+#Star Radar: analyses stars in the sky and saves them in a Stellar Tablet
+[radar]
+	#FE/t while analysing, per tier of the star (tiers 1–5, 0 to 30000)
+	consumo = [20, 80, 250, 1000, 1000]
+	#Seconds of analysis for each tier of the star
+	# Default: 30
+	# Range: 1 ~ 3600
+	segundosPorTier = 30
+	#Time multiplier the first time a type of star is analysed
+	# Default: 2.0
+	# Range: 1.0 ~ 10.0
+	factorDescubrir = 2.0
+
+#Stellar Cannon: breaks up a star with a beam and gives stellar matter
+[canon]
+	#FE/t with the beam on, per tier of the star (tiers 1–5, 0 to 30000)
+	consumo = [40, 120, 400, 1500, 1500]
+	#Minutes of beam needed to break up the star, per tier (tiers 1–5, 0 to 500)
+	minutos = [5, 8, 12, 15, 15]
+	#Minimum stellar matter it gives, per tier (tiers 1–5, 0 to 64)
+	materiaMinima = [4, 4, 3, 2, 2]
+	#Maximum stellar matter it gives, per tier (tiers 1–5, 0 to 64)
+	materiaMaxima = [6, 6, 5, 4, 4]
+	#Altitude (degrees) below which the beam pauses
+	# Default: 12.0
+	# Range: 0.0 ~ 80.0
+	alturaMinima = 12.0
+
+#Star generators: dwarf reactor, giant crucible, neutron stabilizer and Penrose motor
+[generadores]
+	#Multiplies the energy each star gives (its base FE/t is in the code, per type of star)
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	multiplicadorEnergia = 1.0
+	#Ticks a black hole produces for each item of matter it is fed
+	# Default: 200
+	# Range: 1 ~ 72000
+	ticksPorMateria = 200
+	#Multiplies how long each star lasts while producing before it dies (its base lifetime is in the code, per type of star)
+	# Default: 1.0
+	# Range: 0.01 ~ 1000.0
+	multiplicadorVida = 1.0
+	#If false, stars never wear out: they last forever and never die
+	vidaAstros = true
+
+#Stellar Foundry: melts materials with the heat of a star and uses up its life
+[fundicion]
+	#Minutes a star lasts with a single crucible at the edge of the machine (the closer, the faster it burns: (T / T_edge)²)
+	# Default: 30
+	# Range: 1 ~ 100000
+	minutosVida = 30
+
+#Nebula Condenser: extracts gas from a nebula in the sky and condenses it into cores
+[condensador]
+	#FE/t while the cannon extracts gas
+	# Default: 60
+	# Range: 0 ~ 1000000
+	consumoExtraccion = 60
+	#Multiplies the gas each nebula gives per tick (its base flow is in the code)
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	multiplicadorCaudal = 1.0
+
+#Solar panel: energy from the sun, no stars (follows the sun by day and is stored at night)
+[panelSolar]
+	#FE/t at full midday sun, per tier of the machine (drops with a low sun and rain) (tiers 1–5, 0 to 30000)
+	produccion = [300, 1000, 3000, 8000, 20000]
+
+#Tier 1 processing machines: arc furnace, pulverizer, roller and electrolyzer
+[procesado]
+	#FE each machine stores
+	# Default: 40000
+	# Range: 1000 ~ 10000000
+	capacidad = 40000
+	#Multiplies the speed of recipes (2: they take half the time; power use per tick does not change)
+	# Default: 1.0
+	# Range: 0.1 ~ 100.0
+	velocidad = 1.0
+	#Heat (per thousand) the arc furnace needs for expensive alloys (60 FE/t or more): it has to be preheated
+	# Default: 800
+	# Range: 0 ~ 1000
+	calorAleaciones = 800
+
+#Aiming of the radar, the cannon and the condenser from their camera
+[punteria]
+	#Without an automatic aiming module, machines only aim by hand from the camera; false: they aim on their own as before
+	manual = true
+	#In the camera, the crosshair is slightly drawn to the target when it is close
+	asistencia = true
+
+#Multiblocks
+[multibloques]
+	#When formed, the machine builds itself in front of the player (about 5 s, not working meanwhile); false: it appears at once
+	construccion = true
+	#When formed, a multiblock places invisible blocks (selection and collision) on the parts of its model outside its blocks, and requires that volume to be free; false: those parts can be walked through and no ghosts are formed
+	hitboxFantasma = true
+
+#Player guide
+[guia]
+	#The first time a player enters this world they receive the Holotablet (the mod guide); false: they have to craft it
+	tabletaAlEntrar = true
+
+#Gear
+[equipo]
+	#The foldable solar charger also charges what you wear in Curios slots (the Neural Visor, tools...); false: only the inventory and the off hand, so the Visor has to be taken out of its slot to charge
+	cargadorSolarCurios = true
+
+#Combat drone: flight and combat
+[dron]
+	#Drone hit points (armor 8, fixed)
+	# Default: 80
+	# Range: 1 ~ 2000
+	vida = 80
+	#Top cruise speed, in blocks per tick (0.45 = 9 blocks per second)
+	# Default: 0.45
+	# Range: 0.05 ~ 2.0
+	velocidadCrucero = 0.45
+	#How much speed it gains per tick when accelerating, in blocks per tick squared
+	# Default: 0.04
+	# Range: 0.005 ~ 0.5
+	aceleracion = 0.04
+	#How much speed it loses per tick when braking (more than when accelerating: the engines push backwards)
+	# Default: 0.06
+	# Range: 0.005 ~ 0.5
+	deceleracion = 0.06
+	#Patrol altitude above the ground, in blocks
+	# Default: 5
+	# Range: 2 ~ 32
+	alturaPatrulla = 5
+	#Drone battery, in FE
+	# Default: 20000
+	# Range: 100 ~ 1000000
+	energia = 20000
+	#FE each shot uses
+	# Default: 100
+	# Range: 0 ~ 10000
+	costeDisparo = 100
+	#FE per tick it recovers while parked after retreating (it retreats with energy under 20 % or health under 30 %; it returns at 90 % and 60 %)
+	# Default: 50
+	# Range: 1 ~ 10000
+	recargaPorTick = 50
+	#Health per tick it repairs while parked after retreating
+	# Default: 0.1
+	# Range: 0.0 ~ 20.0
+	reparacionPorTick = 0.1
+	#Distance at which it detects enemies, in blocks (it loses them at 36)
+	# Default: 28
+	# Range: 4 ~ 64
+	deteccion = 28
+	#Attacks players who are not its owner, only if the server allows PvP (never in creative or spectator)
+	atacarJugadores = true
+	#Damage of each bullet to mobs (respects armor)
+	# Default: 3.0
+	# Range: 0.0 ~ 100.0
+	danoCriatura = 3.0
+	#Damage of each bullet to players (respects armor)
+	# Default: 2.5
+	# Range: 0.0 ~ 100.0
+	danoJugador = 2.5
+	#When hit by a drone bullet, the camera shakes and the screen edges turn red for an instant
+	sacudidaCamara = true
+
+#Drone hangar: energy, antenna and recharging of the stored drones
+[hangar]
+	#Hangar battery, in FE
+	# Default: 2000000
+	# Range: 1000 ~ 100000000
+	capacidad = 2000000
+	#Maximum FE per tick that enter through the walls
+	# Default: 10000
+	# Range: 1 ~ 1000000
+	entradaPorTick = 10000
+	#FE/t the antenna uses when on, per antenna level (I, II, III) (tiers 1–5, 0 to 10000)
+	antena = [5, 20, 60]
+	#FE per tick used to recharge the battery of each drone stored in its bay
+	# Default: 250
+	# Range: 1 ~ 100000
+	recargaPorTick = 250
+	#Health per tick repaired on each stored drone
+	# Default: 0.1
+	# Range: 0.0 ~ 20.0
+	reparacionPorTick = 0.1
+	#FE per tick that this repair costs (per drone)
+	# Default: 20
+	# Range: 0 ~ 100000
+	reparacionCoste = 20
+	#FE each hatch cycle costs (opening it to launch or receive drones)
+	# Default: 500
+	# Range: 0 ~ 1000000
+	cicloEscotilla = 500
+	#Targets the antenna detects are shown with an orange aura through blocks (Glowing effect, visual only)
+	auraBlancos = true

@@ -1,0 +1,13 @@
+name = "[Let's Do] Farm & Charm"
+filename = "letsdo-farm_and_charm-neoforge-1.1.31.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8538f45d72eb7d17107b06561eced5e6fee238a8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10130911
+project-id = 1038103

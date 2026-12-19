@@ -1,0 +1,313 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "diagonalfences:cataclysm/azure_seastone_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:cataclysm/black_steel_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:cataclysm/obsidian_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:cataclysm/prismarine_brick_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:deeperdarker/gloomslate_brick_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:farm_and_charm/iron_divider",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:immersiveengineering/alu_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:immersiveengineering/steel_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/acacia_hedge",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/andesite_grass_topped_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/andesite_pillar_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/azalea_hedge",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/birch_hedge",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/blackstone_grass_topped_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/blackstone_pillar_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/cherry_hedge",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/dark_oak_hedge",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/deepslate_brick_grass_topped_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/deepslate_brick_pillar_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/deepslate_grass_topped_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/deepslate_pillar_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/diorite_grass_topped_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/diorite_pillar_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/end_brick_grass_topped_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/end_brick_pillar_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/flowering_azalea_hedge",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/granite_grass_topped_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/granite_pillar_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/iron_cheval_de_frise",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/jungle_hedge",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/mangrove_hedge",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/modern_andesite_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/modern_blackstone_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/modern_deepslate_brick_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/modern_deepslate_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/modern_diorite_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/modern_end_brick_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/modern_granite_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/modern_mud_brick_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/modern_nether_brick_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/modern_prismarine_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/modern_quartz_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/modern_red_sandstone_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/modern_sandstone_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/modern_stone_brick_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/mud_brick_grass_topped_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/mud_brick_pillar_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/nether_brick_grass_topped_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/nether_brick_pillar_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/oak_hedge",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/prismarine_grass_topped_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/prismarine_pillar_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/quartz_grass_topped_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/quartz_pillar_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/railing_andesite_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/railing_blackstone_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/railing_deepslate_brick_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/railing_deepslate_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/railing_diorite_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/railing_end_brick_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/railing_granite_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/railing_mud_brick_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/railing_nether_brick_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/railing_prismarine_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/railing_quartz_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/railing_red_sandstone_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/railing_sandstone_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/railing_stone_brick_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/red_sandstone_grass_topped_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/red_sandstone_pillar_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/sandstone_grass_topped_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/sandstone_pillar_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/spruce_hedge",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/stone_grass_topped_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/stone_pillar_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:minecraft/nether_brick_fence",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:securitycraft/reinforced_nether_brick_fence",
+      "required": false
+    }
+  ]
+}

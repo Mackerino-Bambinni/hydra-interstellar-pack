@@ -1,0 +1,69 @@
+#Cannon stations operated by villagers, guards and humanoid golems.
+[stations]
+	#Ticks between firing-solution evaluations for each operator.
+	# Default: 10
+	# Range: 1 ~ 200
+	evaluationIntervalTicks = 10
+	#Maximum Manned Cannons operators allowed to perform a full station/ballistic evaluation in one server tick.
+	# Default: 8
+	# Range: 1 ~ 128
+	operatorEvaluationBudgetPerTick = 8
+	#Ticks for which AMBUSH/Sable vessel discovery snapshots are reused.
+	# Default: 5
+	# Range: 1 ~ 40
+	vesselSnapshotCacheTicks = 5
+	#Allow AMBUSH-owned ship crew to independently operate Manned Cannons stations. Disabled by default because AMBUSH already controls its ship weapons and large crew counts can cause excessive station scans.
+	allowAmbushShipCrewOperators = false
+	#Minimum ticks between two button presses at the same station.
+	# Default: 60
+	# Range: 1 ~ 1200
+	firingCooldownTicks = 60
+	#Horizontal radius, in blocks, searched around an operator for a firing button.
+	# Default: 5
+	# Range: 1 ~ 12
+	buttonSearchRadius = 5
+	#Player acquisition range in blocks at Standard-assigned stations.
+	# Default: 1024
+	# Range: 16 ~ 2048
+	gunnerTrackingRange = 1024
+	#Ship acquisition range in blocks at Standard-assigned stations.
+	# Default: 2048
+	# Range: 16 ~ 8192
+	gunnerShipTrackingRange = 2048
+	#Mob acquisition range in blocks at Standard-assigned stations.
+	# Default: 1024
+	# Range: 16 ~ 2048
+	gunnerMobTrackingRange = 1024
+	#Minimum estimated hit confidence required before pressing the firing button.
+	#The estimate uses projectile spread, target size and target motion; it is not a guaranteed hit rate.
+	# Default: 0.75
+	# Range: 0.0 ~ 1.0
+	minimumHitConfidence = 0.75
+	#Minimum estimated confidence for a banner gunner engaging a ship. Explicit area orders use the lower of this and aimedAreaConfidence.
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	minimumGunnerShipHitConfidence = 0.5
+	#Acceptable miss distance in blocks for painted targets and Artillerists.
+	# Default: 2.0
+	# Range: 0.0 ~ 4.0
+	aimedMissBlocks = 2.0
+	#Acceptable distance from a ground target for a descending artillery impact, in blocks.
+	# Default: 6.0
+	# Range: 0.0 ~ 16.0
+	artilleryGroundMissBlocks = 6.0
+	#Optional minimum hit confidence after a safe high-angle impact has been verified within the ground target allowance.
+	# Default: 0.0
+	# Range: 0.0 ~ 1.0
+	minimumArtilleryGroundConfidence = 0.0
+	#Minimum confidence for a verified near pass or effective shell impact on an ordered target.
+	# Default: 0.35
+	# Range: 0.0 ~ 1.0
+	aimedAreaConfidence = 0.35
+	#Hard ceiling on how many ticks of flight are simulated per evaluation. This is a cost
+	#guard, not a range setting: a cannon's real reach comes from Create Big Cannons itself.
+	#Big cannon rounds have no age limit and fly until they hit something, so their range is
+	#wherever the arc lands; autocannon rounds expire on their material's projectile lifetime.
+	#Only raise this if a very slow, very long-ranged shot is being cut off mid-flight.
+	# Default: 600
+	# Range: > 1
+	simulationTickCeiling = 600

@@ -1,0 +1,6 @@
+{
+  "name": "hydra_skaven.ammo.refined_warp_shot.name",
+  "display": "hydra_skaven:refined_warp_shot_display",
+  "stack_size": 64,
+  "sort": 4
+}

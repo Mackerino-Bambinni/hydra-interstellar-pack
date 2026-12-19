@@ -1,0 +1,14 @@
+{
+  "master": "hydra_skaven:warplock_jezzail",
+  "priority": "hydra_skaven:main",
+  "parts": [
+    {
+      "name": "main",
+      "priority": "hydra_skaven:main",
+      "variants": [
+        "hydra_skaven:warplock_jezzail",
+        "hydra_skaven:warplock_jezzail_refined"
+      ]
+    }
+  ]
+}

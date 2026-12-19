@@ -1,0 +1,13 @@
+name = "[Let's Do] Hearth & Timber"
+filename = "letsdo-hearth_and_timber-neoforge-1.0.7.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f25342143e3a797591c180e528110a503dda5007"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10272104
+project-id = 1397796

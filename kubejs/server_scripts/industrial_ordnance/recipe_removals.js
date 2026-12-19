@@ -1,0 +1,28 @@
+ServerEvents.recipes(event => {
+  event.remove({ id: "createbigcannons:ap_autocannon_round" });
+  event.remove({ id: "createbigcannons:ap_shot" });
+  event.remove({ id: "createbigcannons:bag_of_grapeshot" });
+  event.remove({ id: "createbigcannons:delayed_impact_fuze" });
+  event.remove({ id: "createbigcannons:delayed_inertia_fuze" });
+  event.remove({ id: "createbigcannons:drop_mortar_shell" });
+  event.remove({ id: "createbigcannons:empty_powder_charge" });
+  event.remove({ id: "createbigcannons:flak_autocannon_round" });
+  event.remove({ id: "createbigcannons:impact_fuze" });
+  event.remove({ id: "createbigcannons:inertia_fuze" });
+  event.remove({ id: "createbigcannons:machine_gun_round" });
+  event.remove({ id: "createbigcannons:powder_charge" });
+  event.remove({ id: "createbigcannons:proximity_fuze" });
+  event.remove({ id: "createbigcannons:smoke_shell" });
+  event.remove({ id: "createbigcannons:timed_fuze" });
+  event.remove({ id: "createbigcannons:tracer_tip" });
+  event.remove({ id: "createbigcannons:wired_fuze" });
+  event.remove({ id: "cbc_at:munition/autocannon/apdsfs_item" });
+  event.remove({ id: "cbc_at:munition/autocannon/apds_item" });
+  event.remove({ id: "cbc_at:munition/autocannon/hei_item" });
+  event.remove({ id: "cbc_at:munition/grapeshot_cartridge" });
+  event.remove({ id: "cbc_at:munition/grapeshot_caseless" });
+  event.remove({ id: "cbc_at:munition/heavy_autocannon_munition/ha_apdsfs_item" });
+  event.remove({ id: "cbc_at:munition/heavy_autocannon_munition/ha_apds_item" });
+  event.remove({ id: "cbc_at:munition/heavy_autocannon_munition/ha_smoke_item" });
+  event.remove({ id: "cbc_at:munition/heavy_autocannon_munition/heavy_autocannon_empty_cartridge" });
+});

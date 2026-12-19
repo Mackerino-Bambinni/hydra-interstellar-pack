@@ -1,0 +1,4 @@
+{
+  "whitelist": ["^hydra_skaven:.*$"],
+  "blacklist": []
+}

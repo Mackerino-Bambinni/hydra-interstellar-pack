@@ -1,0 +1,13 @@
+name = "Dynamic Trees - Create"
+filename = "dynamictrees-create-1.21.1-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "08bfd958ff907f1c3a551f47442ba946b650b4ba"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9508760
+project-id = 1791559

@@ -1,0 +1,13 @@
+name = "Veil Bonk"
+filename = "veil_bonk-1.21.1-0.1.0-neoforge.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "b2b08a939954d4a20749297e7d9adf6061190267"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9422318
+project-id = 1781467

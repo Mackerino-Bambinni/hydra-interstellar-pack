@@ -1,0 +1,13 @@
+name = "[DTT] | Dynamic Trees: Tweaks"
+filename = "dtt-omni-1.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "bcb25c20911f2d9db473b18e09d56f477c6b6719"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9060656
+project-id = 1701350

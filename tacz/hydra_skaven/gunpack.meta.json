@@ -1,0 +1,14 @@
+{
+  "namespace": "hydra_skaven",
+  "dependencies": {
+    "minecraft": "[1.21.1]"
+  },
+  "overlays": {
+    "entries": [
+      {
+        "directory": "compat_1_21_1",
+        "minecraft": "[1.21.1]"
+      }
+    ]
+  }
+}

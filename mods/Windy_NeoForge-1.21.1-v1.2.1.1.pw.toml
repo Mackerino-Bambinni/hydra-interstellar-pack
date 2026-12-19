@@ -1,0 +1,13 @@
+name = "Windy: Configurable"
+filename = "Windy_NeoForge-1.21.1-v1.2.1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f8ef846a3423f0e519f099a6d147a8372dfa4b67"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10033805
+project-id = 1506251

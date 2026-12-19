@@ -1,0 +1,28 @@
+#Server-side Cableway rules.
+[cableway]
+
+	#Rules for creating Cableway Wheel connections.
+	[cableway.connections]
+		#Minimum three-dimensional distance in blocks between two connected Cableway Wheels.
+		# Default: 20
+		# Range: 1 ~ 4096
+		minimum_wheel_distance = 20
+		#Maximum three-dimensional distance in blocks between two connected Cableway Wheels.
+		# Default: 256
+		# Range: 1 ~ 4096
+		maximum_wheel_distance = 256
+		#Reject connections whose route bends too sharply at a support.
+		limit_support_turns = true
+		#Maximum horizontal turn at one support in degrees. Ignored when the limit is disabled.
+		# Default: 60
+		# Range: 0 ~ 180
+		maximum_support_turn_angle = 60
+		#Maximum three-dimensional distance in blocks between the two wheels that are joined when linking two existing routes (the cable bridge between them).
+		# Default: 20
+		# Range: 2 ~ 128
+		maximum_route_link_distance = 20
+
+	#Features that are still being tested. Enable only after backing up a world.
+	[cableway.experimental]
+		#Enable the experimental physical cable-sag simulation and its wheel-menu control.
+		enable_physical_cable_sag = false

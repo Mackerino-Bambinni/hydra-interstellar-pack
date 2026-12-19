@@ -1,0 +1,13 @@
+name = "Create IceCream FPS"
+filename = "createicecream-neoforge-1.21.1-1.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4eeee47a1d70fdd147c9e8f49bee1bd23e245c34"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10283794
+project-id = 1703619

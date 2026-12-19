@@ -1,0 +1,8 @@
+#Fully disable GunsmithLib's automatic gun pack upgrading.
+#Packs are upgraded with TaCZ's built-in universal converter, the same implementation behind /tacz universal.
+#You can also convert packs manually with /tacz universal <pack> export and install the result yourself.
+#
+#1.21.1 Only
+#Added in version 5.1.7
+#Switched to TaCZ's built-in universal converter in version 7.0.0
+disable_pack_upgrader = false

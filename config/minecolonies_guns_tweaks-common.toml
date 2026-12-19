@@ -1,0 +1,100 @@
+#Gunner weapons, targeting, and firing rates. TaCZ guns fire through the TaCZ gun operator.
+[guard_guns]
+	enabled = true
+	#Require a weapon accepted by #minecolonies_guns_tweaks:guard_guns or the TaCZ gun API.
+	require_tagged_gun_in_main_hand = true
+	#Consume tagged ammunition for non-TaCZ shots when the citizen inventory is available. TaCZ guns use their reload handling.
+	consume_tagged_ammo = false
+	#Deprecated compatibility option. Ranger and Marksman guards are no longer changed by this mod; use the Gunner job for guns.
+	rangers_request_guns = false
+	# Default: 20
+	# Range: 1 ~ 200
+	target_scan_interval_ticks = 20
+	# Default: 28
+	# Range: 1 ~ 400
+	shot_cooldown_ticks = 28
+	# Default: 1
+	# Range: 1 ~ 8
+	burst_shots = 1
+	# Default: 4
+	# Range: 1 ~ 40
+	burst_delay_ticks = 4
+	#How often TaCZ gunners may do cheap nearby target scans when MineColonies has not already assigned a target. Higher is cheaper.
+	# Default: 20
+	# Range: 1 ~ 200
+	gunner_close_scan_interval_ticks = 20
+	#How often TaCZ gunners may do expensive full-range target scans when MineColonies has not already assigned a target. Higher is cheaper.
+	# Default: 80
+	# Range: 1 ~ 400
+	gunner_full_scan_interval_ticks = 80
+	#Caps per-projectile trail particles for fallback and SteamAge ranged shots. Damage is unchanged.
+	# Default: 24
+	# Range: 0 ~ 512
+	max_shot_trail_particles = 24
+	#How often this mod cleans stale per-citizen gunner state.
+	# Default: 600
+	# Range: 20 ~ 72000
+	stale_state_cleanup_ticks = 600
+	#Fallback range for non-TaCZ tagged guns and SteamAge ranged weapons. Real TaCZ guns use their own bullet behavior and scan up to 240 blocks.
+	# Default: 240.0
+	# Range: 1.0 ~ 240.0
+	range_blocks = 240.0
+	#Attack range for MineColonies bow and crossbow guards. This raises the vanilla cap for archers, rangers, and marksmen without changing gunner weapon handling.
+	# Default: 180.0
+	# Range: 1.0 ~ 240.0
+	bow_crossbow_range_blocks = 180.0
+	# Default: 8.0
+	# Range: 0.0 ~ 1000.0
+	damage = 8.0
+	# Default: 0.25
+	# Range: 0.0 ~ 8.0
+	knockback = 0.25
+
+#Worker speed helpers. Placement/destruction delays and repair/upgrade switches are reserved options and currently have no effect.
+[building_work]
+	#Enable movement-speed and digging-speed boosts for supported worker jobs.
+	generic_worker_boosts_enabled = false
+	# Default: 1.35
+	# Range: 0.05 ~ 20.0
+	builder_speed_multiplier = 1.35
+	# Default: 0
+	# Range: 0 ~ 1200
+	block_placement_delay_ticks = 0
+	# Default: 0
+	# Range: 0 ~ 1200
+	block_destruction_delay_ticks = 0
+	# Default: 1.35
+	# Range: 0.05 ~ 20.0
+	block_destruction_speed_multiplier = 1.35
+	allow_builder_destruction = true
+	repair_all_buildings = true
+	upgrade_all_buildings = true
+
+#Reserved research settings. The research speed multiplier currently has no effect.
+[research]
+	# Default: 1.0
+	# Range: 0.05 ~ 100.0
+	research_speed_multiplier = 1.0
+
+#Farmer, field, crop, and forester tuning. Tagged crop/sapling compatibility is provided by datapack tags under this mod id.
+[jobs]
+	# Default: 1.35
+	# Range: 0.05 ~ 20.0
+	farmer_speed_multiplier = 1.35
+	# Default: 1.35
+	# Range: 0.05 ~ 20.0
+	field_speed_multiplier = 1.35
+	# Default: 1.35
+	# Range: 0.05 ~ 20.0
+	forester_speed_multiplier = 1.35
+	allow_tagged_crops = true
+	allow_tagged_saplings = true
+	allow_tagged_compostables = true
+	# Default: 40
+	# Range: 5 ~ 400
+	worker_boost_refresh_ticks = 40
+
+#Citizen behavior toggles.
+[citizens]
+	#When true, MineColonies citizens do not track deceased citizens or enter mourning behavior after deaths.
+	disable_citizen_mourning = true

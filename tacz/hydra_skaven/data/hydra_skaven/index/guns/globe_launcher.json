@@ -1,0 +1,9 @@
+{
+  "name": "hydra_skaven.gun.globe_launcher.name",
+  "display": "hydra_skaven:globe_launcher_display",
+  "data": "hydra_skaven:globe_launcher_data",
+  "tooltip": "hydra_skaven.gun.globe_launcher.desc",
+  "type": "rpg",
+  "item_type": "modern_kinetic",
+  "sort": 9
+}

@@ -1,0 +1,13 @@
+name = "Thread Weave"
+filename = "thread_weave-0.2.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e1ccfc3a0143fb5a019bbe0c56d6f0095b4ed399"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8425680
+project-id = 1592006

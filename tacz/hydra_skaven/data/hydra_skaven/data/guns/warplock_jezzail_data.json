@@ -1,0 +1,132 @@
+{
+  "allow_ammo_unload": false,
+  "ammo": "hydra_skaven:warp_slug",
+  "rpm": 40,
+  "bullet": {
+    "life": 1.2,
+    "bullet_amount": 1,
+    "damage": 110,
+    "tracer_count_interval": 0,
+    "extra_damage": {
+      "armor_ignore": 0.6,
+      "head_shot_multiplier": 2,
+      "damage_adjust": [
+        {
+          "distance": 60,
+          "damage": 110
+        },
+        {
+          "distance": 100,
+          "damage": 90
+        },
+        {
+          "distance": 150,
+          "damage": 70
+        },
+        {
+          "distance": "infinite",
+          "damage": 60
+        }
+      ]
+    },
+    "speed": 280,
+    "gravity": 0.1,
+    "knockback": 0.6,
+    "friction": 0.01,
+    "ignite": false,
+    "pierce": 2
+  },
+  "ammo_amount": 1,
+  "bolt": "open_bolt",
+  "reload": {
+    "type": "magazine",
+    "feed": {
+      "empty": 4.4,
+      "tactical": 4.4
+    },
+    "cooldown": {
+      "empty": 5.2,
+      "tactical": 5.2
+    }
+  },
+  "draw_time": 0.8,
+  "put_away_time": 0.6,
+  "aim_time": 0.45,
+  "sprint_time": 0.3,
+  "weight": 5.2,
+  "movement_speed": {
+    "base": -0.05,
+    "aim": -0.5,
+    "reload": -0.2
+  },
+  "crawl_recoil_multiplier": 0.5,
+  "fire_mode": [
+    "semi"
+  ],
+  "allow_attachment_types": [],
+  "recoil": {
+    "pitch": [
+      {
+        "time": 0,
+        "value": [
+          5,
+          5
+        ]
+      },
+      {
+        "time": 0.385,
+        "value": [
+          5,
+          5
+        ]
+      },
+      {
+        "time": 0.66,
+        "value": [
+          -0.75,
+          -0.75
+        ]
+      },
+      {
+        "time": 0.8800000000000001,
+        "value": [
+          0.25,
+          0.25
+        ]
+      },
+      {
+        "time": 1.1,
+        "value": [
+          0,
+          0
+        ]
+      }
+    ],
+    "yaw": [
+      {
+        "time": 0,
+        "value": [
+          -0.8,
+          0.8
+        ]
+      },
+      {
+        "time": 0.49500000000000005,
+        "value": [
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "inaccuracy": {
+    "stand": 4,
+    "move": 5,
+    "sneak": 2.5,
+    "lie": 1,
+    "aim": 0.05
+  },
+  "builtin_attachments": {
+    "scope": "hydra_skaven:jezzail_scope"
+  }
+}

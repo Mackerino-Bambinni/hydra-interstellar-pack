@@ -1,0 +1,14 @@
+{
+  "master": "hydra_skaven:warpfire_thrower",
+  "priority": "hydra_skaven:main",
+  "parts": [
+    {
+      "name": "main",
+      "priority": "hydra_skaven:main",
+      "variants": [
+        "hydra_skaven:warpfire_thrower",
+        "hydra_skaven:warpfire_thrower_refined"
+      ]
+    }
+  ]
+}

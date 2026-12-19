@@ -1,0 +1,9 @@
+{
+  "name": "hydra_skaven.gun.warpfire_thrower.name",
+  "display": "hydra_skaven:warpfire_thrower_display",
+  "data": "hydra_skaven:warpfire_thrower_data",
+  "tooltip": "hydra_skaven.gun.warpfire_thrower.desc",
+  "type": "shotgun",
+  "item_type": "modern_kinetic",
+  "sort": 7
+}

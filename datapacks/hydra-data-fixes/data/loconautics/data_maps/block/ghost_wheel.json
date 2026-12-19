@@ -1,0 +1,192 @@
+{
+  "values": {
+    "create:small_bogey": {
+      "limits": {
+        "yaw": 12.5,
+        "pitch": 12.5,
+        "roll": 5,
+        "damping": 4
+      }
+    },
+    "create:large_bogey": {
+      "limits": {
+        "yaw": 12.5,
+        "pitch": 12.5,
+        "roll": 5,
+        "damping": 4
+      }
+    },
+    "loconautics:boiler_bogey": {
+      "limits": {
+        "yaw": 12.5,
+        "pitch": 12.5,
+        "roll": 5,
+        "damping": 4
+      },
+      "size_key": "TrainWheels",
+      "sizes": {
+        "0": {
+          "yaw": 12.5,
+          "pitch": 12.5,
+          "roll": 5,
+          "damping": 4,
+          "along": 1
+        },
+        "1": {
+          "yaw": 12.5,
+          "pitch": 12.5,
+          "roll": 5,
+          "damping": 4,
+          "along": 1
+        },
+        "2": {
+          "yaw": 7,
+          "pitch": 7,
+          "roll": 4,
+          "damping": 4,
+          "along": 2
+        },
+        "3": {
+          "yaw": 4.5,
+          "pitch": 4.5,
+          "roll": 3.5,
+          "damping": 4,
+          "along": 3
+        },
+        "4": {
+          "yaw": 3,
+          "pitch": 3,
+          "roll": 3,
+          "damping": 4,
+          "along": 4
+        }
+      }
+    },
+    "railways:singleaxle_bogey": {
+      "limits": {
+        "yaw": 12.5,
+        "pitch": 12.5,
+        "roll": 5,
+        "damping": 4,
+        "along": 1
+      }
+    },
+    "railways:narrow_small_bogey": {
+      "limits": {
+        "yaw": 12.5,
+        "pitch": 12.5,
+        "roll": 5,
+        "damping": 4,
+        "along": 1
+      }
+    },
+    "railways:narrow_scotch_bogey": {
+      "limits": {
+        "yaw": 12.5,
+        "pitch": 12.5,
+        "roll": 5,
+        "damping": 4,
+        "along": 1
+      }
+    },
+    "railways:narrow_double_scotch_bogey": {
+      "limits": {
+        "yaw": 7,
+        "pitch": 7,
+        "roll": 4,
+        "damping": 4,
+        "along": 2
+      }
+    },
+    "railways:medium_bogey": {
+      "limits": {
+        "yaw": 12.5,
+        "pitch": 12.5,
+        "roll": 5,
+        "damping": 4,
+        "along": 1
+      }
+    },
+    "railways:doubleaxle_bogey": {
+      "limits": {
+        "yaw": 12.5,
+        "pitch": 12.5,
+        "roll": 5,
+        "damping": 4,
+        "along": 1
+      }
+    },
+    "railways:tripleaxle_bogey": {
+      "limits": {
+        "yaw": 7,
+        "pitch": 7,
+        "roll": 4,
+        "damping": 4,
+        "along": 2
+      }
+    },
+    "railways:wide_doubleaxle_bogey": {
+      "limits": {
+        "yaw": 7,
+        "pitch": 7,
+        "roll": 4,
+        "damping": 4,
+        "along": 2
+      }
+    },
+    "railways:wide_scotch_bogey": {
+      "limits": {
+        "yaw": 12.5,
+        "pitch": 12.5,
+        "roll": 5,
+        "damping": 4,
+        "along": 1
+      }
+    },
+    "railways:wide_comically_large_bogey": {
+      "limits": {
+        "yaw": 4.5,
+        "pitch": 4.5,
+        "roll": 3.5,
+        "damping": 4,
+        "along": 3
+      }
+    },
+    "railways:large_platform_doubleaxle_bogey": {
+      "limits": {
+        "yaw": 12.5,
+        "pitch": 12.5,
+        "roll": 5,
+        "damping": 4,
+        "along": 1
+      }
+    },
+    "railways:mono_bogey": {
+      "limits": {
+        "yaw": 12.5,
+        "pitch": 12.5,
+        "roll": 5,
+        "damping": 4,
+        "along": 1
+      }
+    },
+    "railways:invisible_bogey": {
+      "limits": {
+        "yaw": 12.5,
+        "pitch": 12.5,
+        "roll": 5,
+        "damping": 4,
+        "along": 1
+      }
+    },
+    "railways:invisible_mono_bogey": {
+      "limits": {
+        "yaw": 12.5,
+        "pitch": 12.5,
+        "roll": 5,
+        "damping": 4,
+        "along": 1
+      }
+    }
+  }
+}

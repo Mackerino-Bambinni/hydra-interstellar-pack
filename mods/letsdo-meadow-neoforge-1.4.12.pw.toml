@@ -1,0 +1,13 @@
+name = "[Let's Do] Meadow"
+filename = "letsdo-meadow-neoforge-1.4.12.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "53eb2e15f552cf5f672034edd0b428eda4eabc38"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10286014
+project-id = 821483

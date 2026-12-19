@@ -1,0 +1,13 @@
+name = "Create Aeronautic: Aviation"
+filename = "createaviation-1.0.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b3fe346288ae5edb07b31b48920d61edc3136d3f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8523105
+project-id = 1628086

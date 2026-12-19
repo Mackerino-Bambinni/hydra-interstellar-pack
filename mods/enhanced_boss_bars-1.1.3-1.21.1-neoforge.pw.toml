@@ -1,0 +1,13 @@
+name = "Enhanced Boss Bars (Fabric/Forge/NeoForge)"
+filename = "enhanced_boss_bars-1.1.3-1.21.1-neoforge.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "b901772e44652991855e3cfd68052d261f4ea7dc"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9292243
+project-id = 1063296

@@ -1,0 +1,13 @@
+name = "Create Aeronautics: Levitite Adventures"
+filename = "create_gravitite_adventures-0.2.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1ab4a7a6a3125ff7f1f494d3569619addec5ab3e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9874556
+project-id = 1603805

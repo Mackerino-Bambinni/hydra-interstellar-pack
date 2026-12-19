@@ -1,0 +1,6 @@
+{
+  "name": "hydra_skaven.ammo.warpfire_canister.name",
+  "display": "hydra_skaven:warpfire_canister_display",
+  "stack_size": 16,
+  "sort": 7
+}

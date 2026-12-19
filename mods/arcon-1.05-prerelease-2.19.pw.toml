@@ -1,0 +1,13 @@
+name = "Create: Armored Constructs"
+filename = "arcon-1.05-prerelease-2.19.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "82cc7c24ce199a4fd074b12bd8d23932bdd08f40"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9829491
+project-id = 1544255

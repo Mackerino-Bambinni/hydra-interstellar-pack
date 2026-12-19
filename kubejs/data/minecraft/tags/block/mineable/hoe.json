@@ -1,0 +1,45 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "diagonalfences:mcwfences/acacia_hedge",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/azalea_hedge",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/birch_hedge",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/cherry_hedge",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/dark_oak_hedge",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/flowering_azalea_hedge",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/jungle_hedge",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/mangrove_hedge",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/oak_hedge",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/spruce_hedge",
+      "required": false
+    }
+  ]
+}

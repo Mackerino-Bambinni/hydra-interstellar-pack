@@ -1,0 +1,6 @@
+{
+  "name": "hydra_skaven.ammo.poisoned_wind_globe.name",
+  "display": "hydra_skaven:poisoned_wind_globe_display",
+  "stack_size": 16,
+  "sort": 9
+}

@@ -1,0 +1,61 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "diagonalfences:mcwfences/railing_andesite_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/railing_blackstone_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/railing_deepslate_brick_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/railing_deepslate_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/railing_diorite_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/railing_end_brick_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/railing_granite_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/railing_mud_brick_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/railing_nether_brick_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/railing_prismarine_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/railing_quartz_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/railing_red_sandstone_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/railing_sandstone_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/railing_stone_brick_wall",
+      "required": false
+    }
+  ]
+}

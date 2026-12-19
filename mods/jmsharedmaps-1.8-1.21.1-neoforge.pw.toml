@@ -1,0 +1,13 @@
+name = "JourneyMap Shared Maps"
+filename = "jmsharedmaps-1.8-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "aa0ba05e7d07541c92afecaebdf0ea380b02a268"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9317655
+project-id = 1643123

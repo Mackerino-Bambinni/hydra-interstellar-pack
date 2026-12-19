@@ -1,0 +1,13 @@
+name = "Mystical Automation"
+filename = "MysticalAutomation-1.21.1-1.0.9.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7bd47860b6a161f72faee38c0fff4f85a72fe1a7"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9455010
+project-id = 1265613

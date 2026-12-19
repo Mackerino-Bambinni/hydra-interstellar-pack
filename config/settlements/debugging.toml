@@ -1,0 +1,6 @@
+[logging]
+	#Master switch for Settlements routine logging. When false, Settlements logs nothing, warnings and errors included. Logging by Minecraft, NeoForge, and other mods is unaffected. Changes apply after a game restart
+	enabled = true
+	#Least severe level of Settlements messages sent to the game's logs, or OFF to disable. Changes apply after a game restart
+	#Allowed Values: TRACE, DEBUG, INFO, WARN, ERROR, OFF
+	standard_log_level = "INFO"

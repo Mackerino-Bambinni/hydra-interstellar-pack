@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "diagonalfences:mcwfences/end_brick_grass_topped_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/end_brick_pillar_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/modern_end_brick_wall",
+      "required": false
+    },
+    {
+      "id": "diagonalfences:mcwfences/railing_end_brick_wall",
+      "required": false
+    }
+  ]
+}

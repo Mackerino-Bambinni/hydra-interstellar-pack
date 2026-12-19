@@ -1,0 +1,11 @@
+{
+  "formatVersion": 1,
+  "design": "brass",
+  "builtin": true,
+  "components": {
+    "pitch": {
+      "visible": false
+    }
+  },
+  "elements": []
+}

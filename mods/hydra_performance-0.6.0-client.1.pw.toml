@@ -1,0 +1,8 @@
+name = "Hydra Performance"
+filename = "hydra_performance-0.6.0-client.1.jar"
+side = "client"
+
+[download]
+url = "https://mackerino-bambinni.github.io/hydra-interstellar-pack/client/hydra_performance-0.6.0-client.1.jar"
+hash-format = "sha256"
+hash = "b24d69fd6a074207b061870558e0e41ebaba70e67a930eaae0fe37ead138c029"

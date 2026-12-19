@@ -1,0 +1,13 @@
+name = "Sandwich Station and Stove Variants (Farmer’s Delight × Some Assembly Required)"
+filename = "sandwich-stations-and-stove-variants-1.1.0.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "292259f8e583bbb9ebbee7186879abe510b7bc4d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10045715
+project-id = 1764802

@@ -1,0 +1,3 @@
+Pick xi-detailed-v2 with F8. front.png is the front pattern; front-lit.png is the block-by-block glow layer of the front curves; side.png is the left/right top rings; hatch.png is the frame around the real door opening, not part of the sphere HUD. Edit these transparent PNGs in a paint program, then reload on the F8 page.
+front/lit use 1920x1080 reference coordinates, side is square; hatch is 1024x1536 and its center x=200..824 / y=110..1426 must stay transparent (that is the real door opening). Don't paint a background into them. The original video, subtitles and game background are not included. The lettering is rasterized; no external font files are bundled.
+The previous HUD is still previous-1.4alpha8; the alpha9 geometry prototype is kept as xi-panorama.

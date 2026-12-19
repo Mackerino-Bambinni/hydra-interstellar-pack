@@ -1,0 +1,11 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"vista:picture_tape"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"alternatingflux:wirecoil_af"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"alternatingflux:wire_constantan"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"alternatingflux:connector_af_relay"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"alternatingflux:connector_af_transformer"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"tacz:modern_kinetic_gun","components":"{\"minecraft:custom_data\":{GunCurrentAmmoCount:17,GunFireMode:\"AUTO\",GunId:\"daffas_arsenal:southeastmomssecretweapon\",HasBulletInBarrel:1b}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"celestech:plasma_conduit"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"create:blaze_burner"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

@@ -1,0 +1,13 @@
+name = "Create: Radar Waterline"
+filename = "radar-waterline-neoforge-1.21.1-1.0.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "236a54e194443401167fb200ef6cb40bdb80f7b7"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9816528
+project-id = 1761308

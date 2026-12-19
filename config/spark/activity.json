@@ -1,0 +1,15 @@
+[
+  {
+    "user": {
+      "type": "player",
+      "name": "Yorkobi",
+      "uniqueId": "458953ff-771b-4e35-9def-82316cd9a7df"
+    },
+    "time": 1796158081258,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/iX2LSTqqKf"
+    }
+  }
+]

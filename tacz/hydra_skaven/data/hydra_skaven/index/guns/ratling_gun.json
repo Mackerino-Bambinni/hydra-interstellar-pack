@@ -1,0 +1,9 @@
+{
+  "name": "hydra_skaven.gun.ratling_gun.name",
+  "display": "hydra_skaven:ratling_gun_display",
+  "data": "hydra_skaven:ratling_gun_data",
+  "tooltip": "hydra_skaven.gun.ratling_gun.desc",
+  "type": "mg",
+  "item_type": "modern_kinetic",
+  "sort": 1
+}

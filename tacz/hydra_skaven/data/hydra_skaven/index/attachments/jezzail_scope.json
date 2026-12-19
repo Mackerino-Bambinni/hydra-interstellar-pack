@@ -1,0 +1,9 @@
+{
+  "name": "hydra_skaven.attachment.jezzail_scope.name",
+  "builtin_attachment": true,
+  "display": "hydra_skaven:jezzail_scope_display",
+  "data": "hydra_skaven:jezzail_scope_data",
+  "type": "scope",
+  "sort": 1,
+  "hidden": true
+}

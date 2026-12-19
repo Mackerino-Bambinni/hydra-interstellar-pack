@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "design": "xi",
+  "textureArtwork": true,
+  "builtin": true,
+  "components": {
+    "pitch": {
+      "visible": false
+    },
+    "speed": {
+      "visible": false
+    },
+    "altitude": {
+      "visible": false
+    }
+  },
+  "elements": []
+}

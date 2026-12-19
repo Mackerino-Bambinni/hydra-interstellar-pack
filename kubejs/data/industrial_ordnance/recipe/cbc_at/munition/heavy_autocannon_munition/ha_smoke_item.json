@@ -1,0 +1,21 @@
+{
+    "type":  "create:mechanical_crafting",
+    "category":  "misc",
+    "result":  {
+                   "count":  2,
+                   "id":  "cbc_at:ha_smoke_item"
+               },
+    "accept_mirrored":  false,
+    "key":  {
+                "S":  {
+                          "item":  "create:iron_sheet"
+                      },
+                "B":  {
+                          "item":  "minecraft:hay_block"
+                      }
+            },
+    "pattern":  [
+                    "SBS",
+                    " S "
+                ]
+}

@@ -1,0 +1,101 @@
+{
+  "model": "hydra_skaven:gun/warpfire_thrower_geo",
+  "texture": "hydra_skaven:gun/uv/warpfire_thrower",
+  "lod": {
+    "model": "hydra_skaven:gun/warpfire_thrower_geo",
+    "texture": "hydra_skaven:gun/uv/warpfire_thrower"
+  },
+  "hud": "hydra_skaven:gun/hud/warpfire_thrower",
+  "slot": "hydra_skaven:gun/slot/warpfire_thrower",
+  "animation": "hydra_skaven:warpfire_thrower",
+  "use_default_animation": "rifle",
+  "state_machine": "tacz:default_state_machine_v2",
+  "player_animator_3rd": "tacz:rifle_default.player_animation",
+  "ammo_count_style": "percent",
+  "damage_style": "total",
+  "show_crosshair": true,
+  "transform": {
+    "scale": {
+      "thirdperson": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "ground": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "fixed": [
+        1.2,
+        1.2,
+        1.2
+      ]
+    }
+  },
+  "iron_zoom": 1.1,
+  "model_fov": 60,
+  "zoom_model_fov": 55,
+  "muzzle_flash": {
+    "type": "renew",
+    "texture": "tacz:flash/common_muzzle_flash",
+    "scale": 0.7,
+    "initial_speed_scale": 1,
+    "smoke_scale": 1.2,
+    "smoke_particle_count": 6,
+    "first_person_flash": "hydra_skaven:warp_muzzle_flash.particle",
+    "first_person_smoke": "hydra_skaven:warp_muzzle_smoke.particle",
+    "third_person_flash": "hydra_skaven:warp_muzzle_flash.particle",
+    "third_person_smoke": "hydra_skaven:warp_muzzle_smoke.particle"
+  },
+  "sounds": {
+    "draw": "tacz:m1014/m1014_draw",
+    "put_away": "tacz:m1014/m1014_put_away",
+    "shoot": "minecraft:item.firecharge.use",
+    "shoot_3p": "minecraft:item.firecharge.use",
+    "dry_fire": "tacz:dry_fire"
+  },
+  "offhand_show": {
+    "pos": [
+      2,
+      22,
+      3.5
+    ],
+    "rotate": [
+      0,
+      0,
+      60
+    ],
+    "scale": [
+      0.45,
+      0.45,
+      0.45
+    ]
+  },
+  "hotbar_show": {
+    "0": {
+      "pos": [
+        -2,
+        22,
+        3
+      ],
+      "rotate": [
+        -180,
+        0,
+        120
+      ],
+      "scale": [
+        0.45,
+        0.45,
+        0.45
+      ]
+    }
+  },
+  "controllable": {
+    "auto": {
+      "low_frequency": 0.1,
+      "high_frequency": 0.2,
+      "time": 60
+    }
+  }
+}

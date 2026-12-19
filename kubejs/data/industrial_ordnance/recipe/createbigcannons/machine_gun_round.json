@@ -1,0 +1,25 @@
+{
+    "type":  "create:mechanical_crafting",
+    "category":  "misc",
+    "result":  {
+                   "count":  1,
+                   "id":  "createbigcannons:machine_gun_round"
+               },
+    "accept_mirrored":  false,
+    "key":  {
+                "B":  {
+                          "tag":  "c:nuggets/copper"
+                      },
+                "C":  {
+                          "item":  "createbigcannons:empty_machine_gun_round"
+                      },
+                "P":  {
+                          "tag":  "createbigcannons:gunpowder"
+                      }
+            },
+    "pattern":  [
+                    "B",
+                    "P",
+                    "C"
+                ]
+}

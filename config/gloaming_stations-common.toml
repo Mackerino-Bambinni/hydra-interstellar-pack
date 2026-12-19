@@ -1,0 +1,22 @@
+#Life Support: FE per tick for every air block of the room
+# Default: 10
+# Range: 1 ~ 100000
+powerPerBlock = 10
+#Life Support: mB of breathable gas per second for every air block of the room
+# Default: 0.025
+# Range: 0.0 ~ 100.0
+gasPerBlockPerSecond = 0.025
+#Life Support: air blocks one machine can hold (machines in one room add up)
+# Default: 4000
+# Range: 100 ~ 50000
+capacityPerMachine = 4000
+#Life Support: ticks between full room scans (block changes next to the room also trigger one)
+# Default: 100
+# Range: 20 ~ 1200
+rescanTicks = 100
+#Emergency switch: while a Life Support runs within 64 blocks (anywhere in the level without Sable), everyone there has air
+emergencyAir = false
+#Station Core: FE per tick it draws while running (buffer 200,000 FE; it takes in at most 40,000 FE/t, so higher values could never be paid)
+# Default: 10000
+# Range: 0 ~ 40000
+stationCoreFePerTick = 10000

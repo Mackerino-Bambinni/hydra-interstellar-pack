@@ -1,0 +1,13 @@
+name = "NeoXis"
+filename = "NeoXis_1.21.1-NeoForge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "bdf5de96a8b1f32853ee25eba94d4742cfe98ddd"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9747486
+project-id = 1746887

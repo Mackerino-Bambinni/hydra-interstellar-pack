@@ -1,0 +1,15 @@
+#Loose pieces of a fallen tree with every branch this thin or thinner (px, 8 = a full block) turn into drops.
+#0: they never vanish. Lower values leave more physics bodies: heavier on performance.
+# Default: 4
+# Range: 0 ~ 8
+vanishMaxRadius = 4
+#Side branches this thin or thinner (px, 8 = a full block) snap off when they hit something, splitting the
+#tree into pieces. 0: branches never snap. Higher values make more pieces: heavier on performance.
+# Default: 2
+# Range: 0 ~ 8
+snapMaxRadius = 2
+#Branches stacked straight up this many or more count as trunk and never snap, which keeps thin trunks
+#like birch whole. Higher values let thin trunks break apart: more pieces, heavier on performance.
+# Default: 3
+# Range: 2 ~ 16
+trunkRun = 3

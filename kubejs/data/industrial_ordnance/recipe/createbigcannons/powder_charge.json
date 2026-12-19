@@ -1,0 +1,22 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": false,
+  "category": "misc",
+  "result": {
+    "count": 1,
+    "id": "createbigcannons:powder_charge"
+  },
+  "key": {
+    "A": {
+      "item": "createbigcannons:packed_gunpowder"
+    },
+    "B": {
+      "item": "createbigcannons:empty_powder_charge"
+    }
+  },
+  "pattern": [
+    "AB ",
+    "   ",
+    "   "
+  ]
+}
